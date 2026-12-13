@@ -1,0 +1,11 @@
+baseline/
+docs/
+data/
+checkpoints/
+*.pt
+*.pth
+*.npz
+*.npy
+*.tar.gz
+__pycache__/
+*.pyc
