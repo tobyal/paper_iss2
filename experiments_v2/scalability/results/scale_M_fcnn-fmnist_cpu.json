@@ -1,0 +1,414 @@
+{
+  "model": "fcnn-fmnist",
+  "ratio": 0.0,
+  "device": "cpu",
+  "pool_size": 500,
+  "rows": [
+    {
+      "M": 10,
+      "ms_dm": 0.72,
+      "methods": {
+        "Vanilla": {
+          "time_s": 0.17635,
+          "preprocess_s": 0.01257,
+          "speedup": 1.0,
+          "preproc_share_pct": 7.13
+        },
+        "Mure": {
+          "time_s": 0.20179,
+          "preprocess_s": 0.01759,
+          "speedup": 0.874,
+          "preproc_share_pct": 8.71
+        },
+        "Mure-Opt": {
+          "time_s": 0.21699,
+          "preprocess_s": 0.02579,
+          "speedup": 0.813,
+          "preproc_share_pct": 11.88
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 0.11995,
+          "preprocess_s": 0.03619,
+          "speedup": 1.47,
+          "preproc_share_pct": 30.17
+        },
+        "Mure+Margin-ES": {
+          "time_s": 0.17705,
+          "preprocess_s": 0.01699,
+          "speedup": 0.996,
+          "preproc_share_pct": 9.59
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 0.12916,
+          "preprocess_s": 0.02253,
+          "speedup": 1.365,
+          "preproc_share_pct": 17.44
+        },
+        "SIEVE-Lite": {
+          "time_s": 0.1232,
+          "preprocess_s": 0.0289,
+          "speedup": 1.431,
+          "preproc_share_pct": 23.46
+        },
+        "SIEVE-Score": {
+          "time_s": 0.16625,
+          "preprocess_s": 0.05011,
+          "speedup": 1.061,
+          "preproc_share_pct": 30.14
+        },
+        "SIEVE-Matrix": {
+          "time_s": 0.25625,
+          "preprocess_s": 0.0269,
+          "speedup": 0.688,
+          "preproc_share_pct": 10.5
+        }
+      }
+    },
+    {
+      "M": 30,
+      "ms_dm": 0.80333,
+      "methods": {
+        "Vanilla": {
+          "time_s": 0.4225,
+          "preprocess_s": 0.01191,
+          "speedup": 1.0,
+          "preproc_share_pct": 2.82
+        },
+        "Mure": {
+          "time_s": 0.36848,
+          "preprocess_s": 0.01649,
+          "speedup": 1.147,
+          "preproc_share_pct": 4.47
+        },
+        "Mure-Opt": {
+          "time_s": 0.40137,
+          "preprocess_s": 0.02021,
+          "speedup": 1.053,
+          "preproc_share_pct": 5.04
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 0.24742,
+          "preprocess_s": 0.02994,
+          "speedup": 1.708,
+          "preproc_share_pct": 12.1
+        },
+        "Mure+Margin-ES": {
+          "time_s": 0.20938,
+          "preprocess_s": 0.01971,
+          "speedup": 2.018,
+          "preproc_share_pct": 9.41
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 0.18091,
+          "preprocess_s": 0.0149,
+          "speedup": 2.335,
+          "preproc_share_pct": 8.24
+        },
+        "SIEVE-Lite": {
+          "time_s": 0.16563,
+          "preprocess_s": 0.02599,
+          "speedup": 2.551,
+          "preproc_share_pct": 15.69
+        },
+        "SIEVE-Score": {
+          "time_s": 0.23832,
+          "preprocess_s": 0.04391,
+          "speedup": 1.773,
+          "preproc_share_pct": 18.43
+        },
+        "SIEVE-Matrix": {
+          "time_s": 0.52653,
+          "preprocess_s": 0.02533,
+          "speedup": 0.802,
+          "preproc_share_pct": 4.81
+        }
+      }
+    },
+    {
+      "M": 80,
+      "ms_dm": 0.715,
+      "methods": {
+        "Vanilla": {
+          "time_s": 1.18791,
+          "preprocess_s": 0.01413,
+          "speedup": 1.0,
+          "preproc_share_pct": 1.19
+        },
+        "Mure": {
+          "time_s": 0.85339,
+          "preprocess_s": 0.01727,
+          "speedup": 1.392,
+          "preproc_share_pct": 2.02
+        },
+        "Mure-Opt": {
+          "time_s": 0.6789,
+          "preprocess_s": 0.01955,
+          "speedup": 1.75,
+          "preproc_share_pct": 2.88
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 0.70894,
+          "preprocess_s": 0.01794,
+          "speedup": 1.676,
+          "preproc_share_pct": 2.53
+        },
+        "Mure+Margin-ES": {
+          "time_s": 0.7383,
+          "preprocess_s": 0.03029,
+          "speedup": 1.609,
+          "preproc_share_pct": 4.1
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 0.71786,
+          "preprocess_s": 0.02408,
+          "speedup": 1.655,
+          "preproc_share_pct": 3.35
+        },
+        "SIEVE-Lite": {
+          "time_s": 0.53981,
+          "preprocess_s": 0.03817,
+          "speedup": 2.201,
+          "preproc_share_pct": 7.07
+        },
+        "SIEVE-Score": {
+          "time_s": 0.73752,
+          "preprocess_s": 0.06014,
+          "speedup": 1.611,
+          "preproc_share_pct": 8.15
+        },
+        "SIEVE-Matrix": {
+          "time_s": 1.50546,
+          "preprocess_s": 0.05389,
+          "speedup": 0.789,
+          "preproc_share_pct": 3.58
+        }
+      }
+    },
+    {
+      "M": 100,
+      "ms_dm": 0.716,
+      "methods": {
+        "Vanilla": {
+          "time_s": 1.64731,
+          "preprocess_s": 0.01261,
+          "speedup": 1.0,
+          "preproc_share_pct": 0.77
+        },
+        "Mure": {
+          "time_s": 0.98144,
+          "preprocess_s": 0.01596,
+          "speedup": 1.678,
+          "preproc_share_pct": 1.63
+        },
+        "Mure-Opt": {
+          "time_s": 0.84916,
+          "preprocess_s": 0.02049,
+          "speedup": 1.94,
+          "preproc_share_pct": 2.41
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 0.83134,
+          "preprocess_s": 0.02798,
+          "speedup": 1.982,
+          "preproc_share_pct": 3.37
+        },
+        "Mure+Margin-ES": {
+          "time_s": 0.68511,
+          "preprocess_s": 0.01779,
+          "speedup": 2.404,
+          "preproc_share_pct": 2.6
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 0.65378,
+          "preprocess_s": 0.0195,
+          "speedup": 2.52,
+          "preproc_share_pct": 2.98
+        },
+        "SIEVE-Lite": {
+          "time_s": 0.54002,
+          "preprocess_s": 0.03217,
+          "speedup": 3.05,
+          "preproc_share_pct": 5.96
+        },
+        "SIEVE-Score": {
+          "time_s": 0.70472,
+          "preprocess_s": 0.04943,
+          "speedup": 2.338,
+          "preproc_share_pct": 7.01
+        },
+        "SIEVE-Matrix": {
+          "time_s": 1.41142,
+          "preprocess_s": 0.02888,
+          "speedup": 1.167,
+          "preproc_share_pct": 2.05
+        }
+      }
+    },
+    {
+      "M": 200,
+      "ms_dm": 0.736,
+      "methods": {
+        "Vanilla": {
+          "time_s": 2.79584,
+          "preprocess_s": 0.01329,
+          "speedup": 1.0,
+          "preproc_share_pct": 0.48
+        },
+        "Mure": {
+          "time_s": 1.73678,
+          "preprocess_s": 0.01033,
+          "speedup": 1.61,
+          "preproc_share_pct": 0.59
+        },
+        "Mure-Opt": {
+          "time_s": 1.82719,
+          "preprocess_s": 0.02354,
+          "speedup": 1.53,
+          "preproc_share_pct": 1.29
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 1.41751,
+          "preprocess_s": 0.03279,
+          "speedup": 1.972,
+          "preproc_share_pct": 2.31
+        },
+        "Mure+Margin-ES": {
+          "time_s": 1.38118,
+          "preprocess_s": 0.02206,
+          "speedup": 2.024,
+          "preproc_share_pct": 1.6
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 1.02398,
+          "preprocess_s": 0.02019,
+          "speedup": 2.73,
+          "preproc_share_pct": 1.97
+        },
+        "SIEVE-Lite": {
+          "time_s": 0.74543,
+          "preprocess_s": 0.0271,
+          "speedup": 3.751,
+          "preproc_share_pct": 3.64
+        },
+        "SIEVE-Score": {
+          "time_s": 0.99264,
+          "preprocess_s": 0.04547,
+          "speedup": 2.817,
+          "preproc_share_pct": 4.58
+        },
+        "SIEVE-Matrix": {
+          "time_s": 2.38493,
+          "preprocess_s": 0.02776,
+          "speedup": 1.172,
+          "preproc_share_pct": 1.16
+        }
+      }
+    },
+    {
+      "M": 500,
+      "ms_dm": 0.7266,
+      "methods": {
+        "Vanilla": {
+          "time_s": 7.33814,
+          "preprocess_s": 0.00895,
+          "speedup": 1.0,
+          "preproc_share_pct": 0.12
+        },
+        "Mure": {
+          "time_s": 4.18292,
+          "preprocess_s": 0.01626,
+          "speedup": 1.754,
+          "preproc_share_pct": 0.39
+        },
+        "Mure-Opt": {
+          "time_s": 3.8951,
+          "preprocess_s": 0.02286,
+          "speedup": 1.884,
+          "preproc_share_pct": 0.59
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 3.35789,
+          "preprocess_s": 0.01622,
+          "speedup": 2.185,
+          "preproc_share_pct": 0.48
+        },
+        "Mure+Margin-ES": {
+          "time_s": 2.71988,
+          "preprocess_s": 0.02566,
+          "speedup": 2.698,
+          "preproc_share_pct": 0.94
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 2.55283,
+          "preprocess_s": 0.01886,
+          "speedup": 2.875,
+          "preproc_share_pct": 0.74
+        },
+        "SIEVE-Lite": {
+          "time_s": 1.96168,
+          "preprocess_s": 0.03471,
+          "speedup": 3.741,
+          "preproc_share_pct": 1.77
+        },
+        "SIEVE-Score": {
+          "time_s": 2.48937,
+          "preprocess_s": 0.06167,
+          "speedup": 2.948,
+          "preproc_share_pct": 2.48
+        },
+        "SIEVE-Matrix": {
+          "time_s": 5.81647,
+          "preprocess_s": 0.02188,
+          "speedup": 1.262,
+          "preproc_share_pct": 0.38
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "git": {
+      "commit": "0a4a3f02405f146d75bc3e9f32877b7287aedbcd",
+      "branch": "exp/v2-audit",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-13T20:39:31.940738+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": true,
+      "cuda_version": "11.8",
+      "cudnn_version": 8700,
+      "device": "cpu",
+      "num_threads": 8,
+      "num_interop_threads": 144,
+      "omp_num_threads": "8",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": true,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_deterministic": false,
+      "cudnn_benchmark": false,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    }
+  }
+}

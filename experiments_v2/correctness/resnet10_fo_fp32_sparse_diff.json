@@ -1,0 +1,33 @@
+{
+  "m_idx": 17,
+  "x_idx": 5071,
+  "true_y": 1,
+  "mut_op": "ws",
+  "mut_targets": [
+    [
+      12,
+      43
+    ]
+  ],
+  "mut_mmi": 12,
+  "orig_pred": 1,
+  "orig_margin": 0.242095947265625,
+  "van_batch_pred": 9,
+  "van_batch_margin": 9.5367431640625e-07,
+  "van_single_pred": 9,
+  "max_diff_van_batch_vs_single": 1.71661376953125e-05,
+  "van_killed": true,
+  "sieve_killed": false,
+  "van_batch_logits": [
+    -8.0652847,
+    4.2361345,
+    -9.9284773,
+    -3.3323328,
+    -16.7856064,
+    -12.7142944,
+    -12.1062555,
+    -4.8611259,
+    -8.2816277,
+    4.2361355
+  ]
+}

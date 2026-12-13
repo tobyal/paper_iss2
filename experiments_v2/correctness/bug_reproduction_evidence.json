@@ -1,0 +1,65 @@
+{
+  "bug2_dag_prog_cert": {
+    "resnet10_unsound_prog_nodes": [
+      {
+        "node": 11,
+        "L_suf": 13.465504994814328,
+        "true_cut": [
+          10,
+          11
+        ]
+      },
+      {
+        "node": 12,
+        "L_suf": 3.9369337902411443,
+        "true_cut": [
+          10,
+          12
+        ]
+      },
+      {
+        "node": 13,
+        "L_suf": 3.9369337902411443,
+        "true_cut": [
+          12,
+          13
+        ]
+      },
+      {
+        "node": 15,
+        "L_suf": 0.8632440641522408,
+        "true_cut": [
+          14,
+          15
+        ]
+      },
+      {
+        "node": 16,
+        "L_suf": 0.25,
+        "true_cut": [
+          14,
+          16
+        ]
+      }
+    ],
+    "natural_dag_vanilla_killed": 10,
+    "natural_dag_orig_sieve_matrix_killed": 0,
+    "natural_dag_false_negatives": 10,
+    "natural_dag_prog_certified_skipped": 10,
+    "bug_reproduced": true
+  },
+  "bug1_gpu_phase_b_underscan": {
+    "N": 700,
+    "batch_size": 128,
+    "in_ram_mode": 0,
+    "vanilla_ms_dm": 0.5,
+    "witness_indices": [
+      699
+    ],
+    "orig_sieve_cpu_ms_dm": 0.5,
+    "orig_sieve_cpu_eval_inputs": 700,
+    "orig_sieve_cuda_ms_dm": 0.0,
+    "orig_sieve_cuda_eval_inputs": 508,
+    "bug_reproduced": true
+  }
+}

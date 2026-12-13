@@ -1,0 +1,1066 @@
+{
+  "model": "lenet5-mnist",
+  "ratio": 0.0,
+  "ratio_tag": "FO",
+  "seed": 42,
+  "ms_dm": 0.48625,
+  "ms_classic": 0.9,
+  "num_mutants": 80,
+  "num_classes": 10,
+  "orderings": {
+    "Original": {
+      "n_pairs": 800,
+      "n_killed_pairs": 389,
+      "n_surviving_pairs": 411,
+      "killed_pair_fraction": 0.4863,
+      "killed_conditioned": {
+        "median_rank": 150.0,
+        "p90_rank": 532.2,
+        "p95_rank": 778.0,
+        "p99_rank": 892.0,
+        "mean_rank": 218.74,
+        "mean_rel_rank": 0.21635,
+        "median_first_witness_margin": 0.7446
+      },
+      "all_pairs_cost": {
+        "total_possible_evals": 792720,
+        "total_actual_evals": 490201,
+        "evaluated_input_fraction": 0.61838,
+        "killed_pairs_eval_share": 0.1736,
+        "surviving_pairs_eval_share": 0.8264
+      },
+      "at_K": {
+        "1": {
+          "discovery_rate_killed": 0.0386,
+          "unresolved_pair_ratio_all": 0.9812,
+          "eval_frac_up_to_k": 0.00101,
+          "remaining_verif_cost_frac": 0.61737
+        },
+        "2": {
+          "discovery_rate_killed": 0.0386,
+          "unresolved_pair_ratio_all": 0.9812,
+          "eval_frac_up_to_k": 0.002,
+          "remaining_verif_cost_frac": 0.61638
+        },
+        "4": {
+          "discovery_rate_killed": 0.0437,
+          "unresolved_pair_ratio_all": 0.9788,
+          "eval_frac_up_to_k": 0.00398,
+          "remaining_verif_cost_frac": 0.6144
+        },
+        "8": {
+          "discovery_rate_killed": 0.1234,
+          "unresolved_pair_ratio_all": 0.94,
+          "eval_frac_up_to_k": 0.00789,
+          "remaining_verif_cost_frac": 0.61049
+        },
+        "16": {
+          "discovery_rate_killed": 0.1337,
+          "unresolved_pair_ratio_all": 0.935,
+          "eval_frac_up_to_k": 0.01546,
+          "remaining_verif_cost_frac": 0.60292
+        },
+        "28": {
+          "discovery_rate_killed": 0.2159,
+          "unresolved_pair_ratio_all": 0.895,
+          "eval_frac_up_to_k": 0.02637,
+          "remaining_verif_cost_frac": 0.59201
+        },
+        "32": {
+          "discovery_rate_killed": 0.2674,
+          "unresolved_pair_ratio_all": 0.87,
+          "eval_frac_up_to_k": 0.02998,
+          "remaining_verif_cost_frac": 0.5884
+        },
+        "64": {
+          "discovery_rate_killed": 0.3393,
+          "unresolved_pair_ratio_all": 0.835,
+          "eval_frac_up_to_k": 0.05755,
+          "remaining_verif_cost_frac": 0.56083
+        },
+        "128": {
+          "discovery_rate_killed": 0.4679,
+          "unresolved_pair_ratio_all": 0.7725,
+          "eval_frac_up_to_k": 0.10971,
+          "remaining_verif_cost_frac": 0.50867
+        }
+      },
+      "by_operator": {
+        "gf": {
+          "n_pairs": 190,
+          "n_killed": 112,
+          "killed_frac": 0.5895,
+          "median_rank_killed": 142.5,
+          "p95_rank_killed": 697.7,
+          "eval_input_frac_all": 0.53277
+        },
+        "nai": {
+          "n_pairs": 200,
+          "n_killed": 118,
+          "killed_frac": 0.59,
+          "median_rank_killed": 167.5,
+          "p95_rank_killed": 778.0,
+          "eval_input_frac_all": 0.54787
+        },
+        "neb": {
+          "n_pairs": 200,
+          "n_killed": 78,
+          "killed_frac": 0.39,
+          "median_rank_killed": 142.5,
+          "p95_rank_killed": 576.3,
+          "eval_input_frac_all": 0.69157
+        },
+        "ws": {
+          "n_pairs": 210,
+          "n_killed": 81,
+          "killed_frac": 0.3857,
+          "median_rank_killed": 168.0,
+          "p95_rank_killed": 632.0,
+          "eval_input_frac_all": 0.69328
+        }
+      }
+    },
+    "RawLogitMargin": {
+      "n_pairs": 800,
+      "n_killed_pairs": 389,
+      "n_surviving_pairs": 411,
+      "killed_pair_fraction": 0.4863,
+      "killed_conditioned": {
+        "median_rank": 1.0,
+        "p90_rank": 4.0,
+        "p95_rank": 5.6,
+        "p99_rank": 31.36,
+        "mean_rank": 2.56,
+        "mean_rel_rank": 0.00259,
+        "median_first_witness_margin": 0.1637
+      },
+      "all_pairs_cost": {
+        "total_possible_evals": 792720,
+        "total_actual_evals": 406110,
+        "evaluated_input_fraction": 0.5123,
+        "killed_pairs_eval_share": 0.0025,
+        "surviving_pairs_eval_share": 0.9975
+      },
+      "at_K": {
+        "1": {
+          "discovery_rate_killed": 0.5733,
+          "unresolved_pair_ratio_all": 0.7212,
+          "eval_frac_up_to_k": 0.00101,
+          "remaining_verif_cost_frac": 0.51129
+        },
+        "2": {
+          "discovery_rate_killed": 0.7738,
+          "unresolved_pair_ratio_all": 0.6238,
+          "eval_frac_up_to_k": 0.00174,
+          "remaining_verif_cost_frac": 0.51056
+        },
+        "4": {
+          "discovery_rate_killed": 0.9126,
+          "unresolved_pair_ratio_all": 0.5563,
+          "eval_frac_up_to_k": 0.00296,
+          "remaining_verif_cost_frac": 0.50934
+        },
+        "8": {
+          "discovery_rate_killed": 0.9666,
+          "unresolved_pair_ratio_all": 0.53,
+          "eval_frac_up_to_k": 0.00514,
+          "remaining_verif_cost_frac": 0.50716
+        },
+        "16": {
+          "discovery_rate_killed": 0.9794,
+          "unresolved_pair_ratio_all": 0.5238,
+          "eval_frac_up_to_k": 0.00939,
+          "remaining_verif_cost_frac": 0.50291
+        },
+        "28": {
+          "discovery_rate_killed": 0.9871,
+          "unresolved_pair_ratio_all": 0.52,
+          "eval_frac_up_to_k": 0.0157,
+          "remaining_verif_cost_frac": 0.4966
+        },
+        "32": {
+          "discovery_rate_killed": 0.9897,
+          "unresolved_pair_ratio_all": 0.5188,
+          "eval_frac_up_to_k": 0.0178,
+          "remaining_verif_cost_frac": 0.4945
+        },
+        "64": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.03444,
+          "remaining_verif_cost_frac": 0.47786
+        },
+        "128": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.06762,
+          "remaining_verif_cost_frac": 0.44468
+        }
+      },
+      "by_operator": {
+        "gf": {
+          "n_pairs": 190,
+          "n_killed": 112,
+          "killed_frac": 0.5895,
+          "median_rank_killed": 2.0,
+          "p95_rank_killed": 15.25,
+          "eval_input_frac_all": 0.40815
+        },
+        "nai": {
+          "n_pairs": 200,
+          "n_killed": 118,
+          "killed_frac": 0.59,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 4.0,
+          "eval_input_frac_all": 0.41063
+        },
+        "neb": {
+          "n_pairs": 200,
+          "n_killed": 78,
+          "killed_frac": 0.39,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 5.15,
+          "eval_input_frac_all": 0.60946
+        },
+        "ws": {
+          "n_pairs": 210,
+          "n_killed": 81,
+          "killed_frac": 0.3857,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 4.0,
+          "eval_input_frac_all": 0.61083
+        }
+      }
+    },
+    "SoftmaxMargin": {
+      "n_pairs": 800,
+      "n_killed_pairs": 389,
+      "n_surviving_pairs": 411,
+      "killed_pair_fraction": 0.4863,
+      "killed_conditioned": {
+        "median_rank": 1.0,
+        "p90_rank": 4.0,
+        "p95_rank": 6.0,
+        "p99_rank": 33.24,
+        "mean_rank": 2.53,
+        "mean_rel_rank": 0.00256,
+        "median_first_witness_margin": 0.1637
+      },
+      "all_pairs_cost": {
+        "total_possible_evals": 792720,
+        "total_actual_evals": 406096,
+        "evaluated_input_fraction": 0.51228,
+        "killed_pairs_eval_share": 0.0024,
+        "surviving_pairs_eval_share": 0.9976
+      },
+      "at_K": {
+        "1": {
+          "discovery_rate_killed": 0.5733,
+          "unresolved_pair_ratio_all": 0.7212,
+          "eval_frac_up_to_k": 0.00101,
+          "remaining_verif_cost_frac": 0.51127
+        },
+        "2": {
+          "discovery_rate_killed": 0.7738,
+          "unresolved_pair_ratio_all": 0.6238,
+          "eval_frac_up_to_k": 0.00174,
+          "remaining_verif_cost_frac": 0.51054
+        },
+        "4": {
+          "discovery_rate_killed": 0.9126,
+          "unresolved_pair_ratio_all": 0.5563,
+          "eval_frac_up_to_k": 0.00295,
+          "remaining_verif_cost_frac": 0.50933
+        },
+        "8": {
+          "discovery_rate_killed": 0.9666,
+          "unresolved_pair_ratio_all": 0.53,
+          "eval_frac_up_to_k": 0.00513,
+          "remaining_verif_cost_frac": 0.50715
+        },
+        "16": {
+          "discovery_rate_killed": 0.9794,
+          "unresolved_pair_ratio_all": 0.5238,
+          "eval_frac_up_to_k": 0.00938,
+          "remaining_verif_cost_frac": 0.5029
+        },
+        "28": {
+          "discovery_rate_killed": 0.9871,
+          "unresolved_pair_ratio_all": 0.52,
+          "eval_frac_up_to_k": 0.01569,
+          "remaining_verif_cost_frac": 0.49659
+        },
+        "32": {
+          "discovery_rate_killed": 0.9871,
+          "unresolved_pair_ratio_all": 0.52,
+          "eval_frac_up_to_k": 0.01779,
+          "remaining_verif_cost_frac": 0.49449
+        },
+        "64": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.03442,
+          "remaining_verif_cost_frac": 0.47786
+        },
+        "128": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.0676,
+          "remaining_verif_cost_frac": 0.44468
+        }
+      },
+      "by_operator": {
+        "gf": {
+          "n_pairs": 190,
+          "n_killed": 112,
+          "killed_frac": 0.5895,
+          "median_rank_killed": 2.0,
+          "p95_rank_killed": 15.25,
+          "eval_input_frac_all": 0.40813
+        },
+        "nai": {
+          "n_pairs": 200,
+          "n_killed": 118,
+          "killed_frac": 0.59,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 4.0,
+          "eval_input_frac_all": 0.41061
+        },
+        "neb": {
+          "n_pairs": 200,
+          "n_killed": 78,
+          "killed_frac": 0.39,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 5.15,
+          "eval_input_frac_all": 0.60943
+        },
+        "ws": {
+          "n_pairs": 210,
+          "n_killed": 81,
+          "killed_frac": 0.3857,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 4.0,
+          "eval_input_frac_all": 0.61083
+        }
+      }
+    },
+    "PredictiveEntropy": {
+      "n_pairs": 800,
+      "n_killed_pairs": 389,
+      "n_surviving_pairs": 411,
+      "killed_pair_fraction": 0.4863,
+      "killed_conditioned": {
+        "median_rank": 1.0,
+        "p90_rank": 6.0,
+        "p95_rank": 9.0,
+        "p99_rank": 31.12,
+        "mean_rank": 3.12,
+        "mean_rel_rank": 0.00314,
+        "median_first_witness_margin": 0.4177
+      },
+      "all_pairs_cost": {
+        "total_possible_evals": 792720,
+        "total_actual_evals": 406326,
+        "evaluated_input_fraction": 0.51257,
+        "killed_pairs_eval_share": 0.003,
+        "surviving_pairs_eval_share": 0.997
+      },
+      "at_K": {
+        "1": {
+          "discovery_rate_killed": 0.5013,
+          "unresolved_pair_ratio_all": 0.7562,
+          "eval_frac_up_to_k": 0.00101,
+          "remaining_verif_cost_frac": 0.51156
+        },
+        "2": {
+          "discovery_rate_killed": 0.6478,
+          "unresolved_pair_ratio_all": 0.685,
+          "eval_frac_up_to_k": 0.00177,
+          "remaining_verif_cost_frac": 0.5108
+        },
+        "4": {
+          "discovery_rate_killed": 0.7918,
+          "unresolved_pair_ratio_all": 0.615,
+          "eval_frac_up_to_k": 0.00313,
+          "remaining_verif_cost_frac": 0.50945
+        },
+        "8": {
+          "discovery_rate_killed": 0.9383,
+          "unresolved_pair_ratio_all": 0.5437,
+          "eval_frac_up_to_k": 0.00543,
+          "remaining_verif_cost_frac": 0.50714
+        },
+        "16": {
+          "discovery_rate_killed": 0.982,
+          "unresolved_pair_ratio_all": 0.5225,
+          "eval_frac_up_to_k": 0.00969,
+          "remaining_verif_cost_frac": 0.50288
+        },
+        "28": {
+          "discovery_rate_killed": 0.9871,
+          "unresolved_pair_ratio_all": 0.52,
+          "eval_frac_up_to_k": 0.016,
+          "remaining_verif_cost_frac": 0.49657
+        },
+        "32": {
+          "discovery_rate_killed": 0.9923,
+          "unresolved_pair_ratio_all": 0.5175,
+          "eval_frac_up_to_k": 0.0181,
+          "remaining_verif_cost_frac": 0.49447
+        },
+        "64": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.03471,
+          "remaining_verif_cost_frac": 0.47786
+        },
+        "128": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.06789,
+          "remaining_verif_cost_frac": 0.44468
+        }
+      },
+      "by_operator": {
+        "gf": {
+          "n_pairs": 190,
+          "n_killed": 112,
+          "killed_frac": 0.5895,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 16.15,
+          "eval_input_frac_all": 0.40832
+        },
+        "nai": {
+          "n_pairs": 200,
+          "n_killed": 118,
+          "killed_frac": 0.59,
+          "median_rank_killed": 2.0,
+          "p95_rank_killed": 7.3,
+          "eval_input_frac_all": 0.4111
+        },
+        "neb": {
+          "n_pairs": 200,
+          "n_killed": 78,
+          "killed_frac": 0.39,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 8.15,
+          "eval_input_frac_all": 0.60961
+        },
+        "ws": {
+          "n_pairs": 210,
+          "n_killed": 81,
+          "killed_frac": 0.3857,
+          "median_rank_killed": 2.0,
+          "p95_rank_killed": 6.0,
+          "eval_input_frac_all": 0.61112
+        }
+      }
+    },
+    "MaxConfidence": {
+      "n_pairs": 800,
+      "n_killed_pairs": 389,
+      "n_surviving_pairs": 411,
+      "killed_pair_fraction": 0.4863,
+      "killed_conditioned": {
+        "median_rank": 1.0,
+        "p90_rank": 4.0,
+        "p95_rank": 6.0,
+        "p99_rank": 33.0,
+        "mean_rank": 2.59,
+        "mean_rel_rank": 0.00261,
+        "median_first_witness_margin": 0.1637
+      },
+      "all_pairs_cost": {
+        "total_possible_evals": 792720,
+        "total_actual_evals": 406120,
+        "evaluated_input_fraction": 0.51231,
+        "killed_pairs_eval_share": 0.0025,
+        "surviving_pairs_eval_share": 0.9975
+      },
+      "at_K": {
+        "1": {
+          "discovery_rate_killed": 0.527,
+          "unresolved_pair_ratio_all": 0.7438,
+          "eval_frac_up_to_k": 0.00101,
+          "remaining_verif_cost_frac": 0.5113
+        },
+        "2": {
+          "discovery_rate_killed": 0.7712,
+          "unresolved_pair_ratio_all": 0.625,
+          "eval_frac_up_to_k": 0.00176,
+          "remaining_verif_cost_frac": 0.51055
+        },
+        "4": {
+          "discovery_rate_killed": 0.9075,
+          "unresolved_pair_ratio_all": 0.5587,
+          "eval_frac_up_to_k": 0.00298,
+          "remaining_verif_cost_frac": 0.50933
+        },
+        "8": {
+          "discovery_rate_killed": 0.9666,
+          "unresolved_pair_ratio_all": 0.53,
+          "eval_frac_up_to_k": 0.00517,
+          "remaining_verif_cost_frac": 0.50714
+        },
+        "16": {
+          "discovery_rate_killed": 0.9794,
+          "unresolved_pair_ratio_all": 0.5238,
+          "eval_frac_up_to_k": 0.00942,
+          "remaining_verif_cost_frac": 0.50289
+        },
+        "28": {
+          "discovery_rate_killed": 0.9871,
+          "unresolved_pair_ratio_all": 0.52,
+          "eval_frac_up_to_k": 0.01573,
+          "remaining_verif_cost_frac": 0.49658
+        },
+        "32": {
+          "discovery_rate_killed": 0.9871,
+          "unresolved_pair_ratio_all": 0.52,
+          "eval_frac_up_to_k": 0.01783,
+          "remaining_verif_cost_frac": 0.49448
+        },
+        "64": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.03445,
+          "remaining_verif_cost_frac": 0.47786
+        },
+        "128": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.06763,
+          "remaining_verif_cost_frac": 0.44468
+        }
+      },
+      "by_operator": {
+        "gf": {
+          "n_pairs": 190,
+          "n_killed": 112,
+          "killed_frac": 0.5895,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 15.8,
+          "eval_input_frac_all": 0.40814
+        },
+        "nai": {
+          "n_pairs": 200,
+          "n_killed": 118,
+          "killed_frac": 0.59,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 4.0,
+          "eval_input_frac_all": 0.4107
+        },
+        "neb": {
+          "n_pairs": 200,
+          "n_killed": 78,
+          "killed_frac": 0.39,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 5.0,
+          "eval_input_frac_all": 0.60942
+        },
+        "ws": {
+          "n_pairs": 210,
+          "n_killed": 81,
+          "killed_frac": 0.3857,
+          "median_rank_killed": 2.0,
+          "p95_rank_killed": 4.0,
+          "eval_input_frac_all": 0.61086
+        }
+      }
+    },
+    "NormalizedMargin": {
+      "n_pairs": 800,
+      "n_killed_pairs": 389,
+      "n_surviving_pairs": 411,
+      "killed_pair_fraction": 0.4863,
+      "killed_conditioned": {
+        "median_rank": 1.0,
+        "p90_rank": 5.0,
+        "p95_rank": 6.0,
+        "p99_rank": 39.84,
+        "mean_rank": 3.33,
+        "mean_rel_rank": 0.0034,
+        "median_first_witness_margin": 0.1637
+      },
+      "all_pairs_cost": {
+        "total_possible_evals": 792720,
+        "total_actual_evals": 406408,
+        "evaluated_input_fraction": 0.51268,
+        "killed_pairs_eval_share": 0.0032,
+        "surviving_pairs_eval_share": 0.9968
+      },
+      "at_K": {
+        "1": {
+          "discovery_rate_killed": 0.5733,
+          "unresolved_pair_ratio_all": 0.7212,
+          "eval_frac_up_to_k": 0.00101,
+          "remaining_verif_cost_frac": 0.51167
+        },
+        "2": {
+          "discovery_rate_killed": 0.7686,
+          "unresolved_pair_ratio_all": 0.6262,
+          "eval_frac_up_to_k": 0.00174,
+          "remaining_verif_cost_frac": 0.51094
+        },
+        "4": {
+          "discovery_rate_killed": 0.8972,
+          "unresolved_pair_ratio_all": 0.5637,
+          "eval_frac_up_to_k": 0.00297,
+          "remaining_verif_cost_frac": 0.5097
+        },
+        "8": {
+          "discovery_rate_killed": 0.964,
+          "unresolved_pair_ratio_all": 0.5312,
+          "eval_frac_up_to_k": 0.00517,
+          "remaining_verif_cost_frac": 0.5075
+        },
+        "16": {
+          "discovery_rate_killed": 0.9794,
+          "unresolved_pair_ratio_all": 0.5238,
+          "eval_frac_up_to_k": 0.00942,
+          "remaining_verif_cost_frac": 0.50325
+        },
+        "28": {
+          "discovery_rate_killed": 0.9846,
+          "unresolved_pair_ratio_all": 0.5212,
+          "eval_frac_up_to_k": 0.01575,
+          "remaining_verif_cost_frac": 0.49693
+        },
+        "32": {
+          "discovery_rate_killed": 0.9846,
+          "unresolved_pair_ratio_all": 0.5212,
+          "eval_frac_up_to_k": 0.01785,
+          "remaining_verif_cost_frac": 0.49482
+        },
+        "64": {
+          "discovery_rate_killed": 0.9923,
+          "unresolved_pair_ratio_all": 0.5175,
+          "eval_frac_up_to_k": 0.0346,
+          "remaining_verif_cost_frac": 0.47808
+        },
+        "128": {
+          "discovery_rate_killed": 0.9974,
+          "unresolved_pair_ratio_all": 0.515,
+          "eval_frac_up_to_k": 0.0679,
+          "remaining_verif_cost_frac": 0.44477
+        }
+      },
+      "by_operator": {
+        "gf": {
+          "n_pairs": 190,
+          "n_killed": 112,
+          "killed_frac": 0.5895,
+          "median_rank_killed": 2.0,
+          "p95_rank_killed": 16.25,
+          "eval_input_frac_all": 0.40918
+        },
+        "nai": {
+          "n_pairs": 200,
+          "n_killed": 118,
+          "killed_frac": 0.59,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 4.0,
+          "eval_input_frac_all": 0.41095
+        },
+        "neb": {
+          "n_pairs": 200,
+          "n_killed": 78,
+          "killed_frac": 0.39,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 5.0,
+          "eval_input_frac_all": 0.60964
+        },
+        "ws": {
+          "n_pairs": 210,
+          "n_killed": 81,
+          "killed_frac": 0.3857,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 5.0,
+          "eval_input_frac_all": 0.61084
+        }
+      }
+    },
+    "PenultFeatureDist": {
+      "n_pairs": 800,
+      "n_killed_pairs": 389,
+      "n_surviving_pairs": 411,
+      "killed_pair_fraction": 0.4863,
+      "killed_conditioned": {
+        "median_rank": 7.0,
+        "p90_rank": 84.2,
+        "p95_rank": 126.4,
+        "p99_rank": 235.0,
+        "mean_rank": 27.73,
+        "mean_rel_rank": 0.02745,
+        "median_first_witness_margin": 0.6276
+      },
+      "all_pairs_cost": {
+        "total_possible_evals": 792720,
+        "total_actual_evals": 415900,
+        "evaluated_input_fraction": 0.52465,
+        "killed_pairs_eval_share": 0.0259,
+        "surviving_pairs_eval_share": 0.9741
+      },
+      "at_K": {
+        "1": {
+          "discovery_rate_killed": 0.2519,
+          "unresolved_pair_ratio_all": 0.8775,
+          "eval_frac_up_to_k": 0.00101,
+          "remaining_verif_cost_frac": 0.52364
+        },
+        "2": {
+          "discovery_rate_killed": 0.3162,
+          "unresolved_pair_ratio_all": 0.8462,
+          "eval_frac_up_to_k": 0.00189,
+          "remaining_verif_cost_frac": 0.52275
+        },
+        "4": {
+          "discovery_rate_killed": 0.401,
+          "unresolved_pair_ratio_all": 0.805,
+          "eval_frac_up_to_k": 0.00359,
+          "remaining_verif_cost_frac": 0.52106
+        },
+        "8": {
+          "discovery_rate_killed": 0.5784,
+          "unresolved_pair_ratio_all": 0.7188,
+          "eval_frac_up_to_k": 0.00669,
+          "remaining_verif_cost_frac": 0.51795
+        },
+        "16": {
+          "discovery_rate_killed": 0.6324,
+          "unresolved_pair_ratio_all": 0.6925,
+          "eval_frac_up_to_k": 0.0124,
+          "remaining_verif_cost_frac": 0.51225
+        },
+        "28": {
+          "discovery_rate_killed": 0.7378,
+          "unresolved_pair_ratio_all": 0.6412,
+          "eval_frac_up_to_k": 0.02035,
+          "remaining_verif_cost_frac": 0.5043
+        },
+        "32": {
+          "discovery_rate_killed": 0.7686,
+          "unresolved_pair_ratio_all": 0.6262,
+          "eval_frac_up_to_k": 0.02292,
+          "remaining_verif_cost_frac": 0.50173
+        },
+        "64": {
+          "discovery_rate_killed": 0.892,
+          "unresolved_pair_ratio_all": 0.5663,
+          "eval_frac_up_to_k": 0.04233,
+          "remaining_verif_cost_frac": 0.48232
+        },
+        "128": {
+          "discovery_rate_killed": 0.9486,
+          "unresolved_pair_ratio_all": 0.5387,
+          "eval_frac_up_to_k": 0.07779,
+          "remaining_verif_cost_frac": 0.44686
+        }
+      },
+      "by_operator": {
+        "gf": {
+          "n_pairs": 190,
+          "n_killed": 112,
+          "killed_frac": 0.5895,
+          "median_rank_killed": 7.0,
+          "p95_rank_killed": 87.7,
+          "eval_input_frac_all": 0.41945
+        },
+        "nai": {
+          "n_pairs": 200,
+          "n_killed": 118,
+          "killed_frac": 0.59,
+          "median_rank_killed": 6.0,
+          "p95_rank_killed": 188.0,
+          "eval_input_frac_all": 0.42581
+        },
+        "neb": {
+          "n_pairs": 200,
+          "n_killed": 78,
+          "killed_frac": 0.39,
+          "median_rank_killed": 7.0,
+          "p95_rank_killed": 105.55,
+          "eval_input_frac_all": 0.62036
+        },
+        "ws": {
+          "n_pairs": 210,
+          "n_killed": 81,
+          "killed_frac": 0.3857,
+          "median_rank_killed": 7.0,
+          "p95_rank_killed": 130.0,
+          "eval_input_frac_all": 0.62282
+        }
+      }
+    },
+    "Random(5-seed)": {
+      "n_pairs": 800,
+      "n_killed_pairs": 389,
+      "n_surviving_pairs": 411,
+      "killed_pair_fraction": 0.4863,
+      "killed_conditioned": {
+        "median_rank": 206.0,
+        "p90_rank": 861.0,
+        "p95_rank": 834.04,
+        "p99_rank": 1047.0,
+        "mean_rank": 359.73,
+        "mean_rel_rank": 0.36041,
+        "median_first_witness_margin": 0.8057
+      },
+      "all_pairs_cost": {
+        "total_possible_evals": 792720,
+        "total_actual_evals": 545049,
+        "evaluated_input_fraction": 0.66085,
+        "killed_pairs_eval_share": 0.2567,
+        "surviving_pairs_eval_share": 0.7433
+      },
+      "at_K": {
+        "1": {
+          "discovery_rate_killed": 0.0098,
+          "unresolved_pair_ratio_all": 0.9953,
+          "eval_frac_up_to_k": 0.00101,
+          "remaining_verif_cost_frac": 0.68656
+        },
+        "2": {
+          "discovery_rate_killed": 0.0226,
+          "unresolved_pair_ratio_all": 0.989,
+          "eval_frac_up_to_k": 0.00202,
+          "remaining_verif_cost_frac": 0.68555
+        },
+        "4": {
+          "discovery_rate_killed": 0.0308,
+          "unresolved_pair_ratio_all": 0.985,
+          "eval_frac_up_to_k": 0.00401,
+          "remaining_verif_cost_frac": 0.68356
+        },
+        "8": {
+          "discovery_rate_killed": 0.0396,
+          "unresolved_pair_ratio_all": 0.9807,
+          "eval_frac_up_to_k": 0.00798,
+          "remaining_verif_cost_frac": 0.67958
+        },
+        "16": {
+          "discovery_rate_killed": 0.0797,
+          "unresolved_pair_ratio_all": 0.9613,
+          "eval_frac_up_to_k": 0.01591,
+          "remaining_verif_cost_frac": 0.67166
+        },
+        "28": {
+          "discovery_rate_killed": 0.1023,
+          "unresolved_pair_ratio_all": 0.9502,
+          "eval_frac_up_to_k": 0.0277,
+          "remaining_verif_cost_frac": 0.65987
+        },
+        "32": {
+          "discovery_rate_killed": 0.1116,
+          "unresolved_pair_ratio_all": 0.9457,
+          "eval_frac_up_to_k": 0.03161,
+          "remaining_verif_cost_frac": 0.65596
+        },
+        "64": {
+          "discovery_rate_killed": 0.2308,
+          "unresolved_pair_ratio_all": 0.8878,
+          "eval_frac_up_to_k": 0.06118,
+          "remaining_verif_cost_frac": 0.62639
+        },
+        "128": {
+          "discovery_rate_killed": 0.3671,
+          "unresolved_pair_ratio_all": 0.8215,
+          "eval_frac_up_to_k": 0.11613,
+          "remaining_verif_cost_frac": 0.57144
+        }
+      },
+      "by_operator": {
+        "gf": {
+          "n_pairs": 190,
+          "n_killed": 112,
+          "killed_frac": 0.5895,
+          "median_rank_killed": 161.5,
+          "p95_rank_killed": 865.35,
+          "eval_input_frac_all": 0.59382
+        },
+        "nai": {
+          "n_pairs": 200,
+          "n_killed": 118,
+          "killed_frac": 0.59,
+          "median_rank_killed": 168.5,
+          "p95_rank_killed": 861.0,
+          "eval_input_frac_all": 0.61755
+        },
+        "neb": {
+          "n_pairs": 200,
+          "n_killed": 78,
+          "killed_frac": 0.39,
+          "median_rank_killed": 267.5,
+          "p95_rank_killed": 874.05,
+          "eval_input_frac_all": 0.75455
+        },
+        "ws": {
+          "n_pairs": 210,
+          "n_killed": 81,
+          "killed_frac": 0.3857,
+          "median_rank_killed": 393.0,
+          "p95_rank_killed": 864.0,
+          "eval_input_frac_all": 0.77528
+        }
+      }
+    },
+    "Oracle": {
+      "n_pairs": 800,
+      "n_killed_pairs": 389,
+      "n_surviving_pairs": 411,
+      "killed_pair_fraction": 0.4863,
+      "killed_conditioned": {
+        "median_rank": 1.0,
+        "p90_rank": 1.0,
+        "p95_rank": 1.0,
+        "p99_rank": 1.0,
+        "mean_rank": 1.0,
+        "mean_rel_rank": 0.00101,
+        "median_first_witness_margin": 0.1637
+      },
+      "all_pairs_cost": {
+        "total_possible_evals": 792720,
+        "total_actual_evals": 405502,
+        "evaluated_input_fraction": 0.51153,
+        "killed_pairs_eval_share": 0.001,
+        "surviving_pairs_eval_share": 0.999
+      },
+      "at_K": {
+        "1": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.00101,
+          "remaining_verif_cost_frac": 0.51052
+        },
+        "2": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.00153,
+          "remaining_verif_cost_frac": 0.51
+        },
+        "4": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.00256,
+          "remaining_verif_cost_frac": 0.50897
+        },
+        "8": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.00464,
+          "remaining_verif_cost_frac": 0.50689
+        },
+        "16": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.00879,
+          "remaining_verif_cost_frac": 0.50275
+        },
+        "28": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.01501,
+          "remaining_verif_cost_frac": 0.49652
+        },
+        "32": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.01708,
+          "remaining_verif_cost_frac": 0.49445
+        },
+        "64": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.03367,
+          "remaining_verif_cost_frac": 0.47786
+        },
+        "128": {
+          "discovery_rate_killed": 1.0,
+          "unresolved_pair_ratio_all": 0.5138,
+          "eval_frac_up_to_k": 0.06685,
+          "remaining_verif_cost_frac": 0.44468
+        }
+      },
+      "by_operator": {
+        "gf": {
+          "n_pairs": 190,
+          "n_killed": 112,
+          "killed_frac": 0.5895,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 1.0,
+          "eval_input_frac_all": 0.40634
+        },
+        "nai": {
+          "n_pairs": 200,
+          "n_killed": 118,
+          "killed_frac": 0.59,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 1.0,
+          "eval_input_frac_all": 0.41017
+        },
+        "neb": {
+          "n_pairs": 200,
+          "n_killed": 78,
+          "killed_frac": 0.39,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 1.0,
+          "eval_input_frac_all": 0.60889
+        },
+        "ws": {
+          "n_pairs": 210,
+          "n_killed": 81,
+          "killed_frac": 0.3857,
+          "median_rank_killed": 1.0,
+          "p95_rank_killed": 1.0,
+          "eval_input_frac_all": 0.61052
+        }
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "0a4a3f02405f146d75bc3e9f32877b7287aedbcd",
+      "branch": "exp/v2-audit",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-13T20:26:00.959109+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": true,
+      "cuda_version": "11.8",
+      "cudnn_version": 8700,
+      "device": "cpu",
+      "num_threads": 8,
+      "num_interop_threads": 144,
+      "omp_num_threads": "8",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": true,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_deterministic": false,
+      "cudnn_benchmark": false,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    }
+  }
+}

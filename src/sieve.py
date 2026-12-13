@@ -240,7 +240,10 @@ def _precompile_mutant_plans(
     use_prefix_memo: bool,
     use_sparse_delta: bool,
     use_certified_prune: bool,
-    use_multilayer_cert: bool = True,
+    use_multilayer_cert: bool = False,
+    use_prog_cert: bool = True,
+    use_frontier_cert: bool = False,
+    cert_safety_rel: float = 1e-4,
 ):
     last_idx = model.num_nodes - 1
     penult_idx = deps_list[last_idx][0]
@@ -310,12 +313,25 @@ def _precompile_mutant_plans(
             ml_cert = _build_multilayer_cert_info(model, nodes_list, deps_list, m, oracle, device)
 
         prog_cert_map = {}
-        if use_certified_prune and oracle is not None and max_mut < last_idx:
+        frontier_cert_map = {}
+        if use_certified_prune and use_prog_cert and oracle is not None and max_mut < last_idx:
             for li in range(max_mut, last_idx):
-                if oracle.should_prog_cert.get(li, False):
+                frontier = oracle.active_frontier_after(li, mmi)
+                if frontier == [li] and oracle.should_prog_cert.get(li, False):
                     L_rem = oracle.suffix_bound_from_node(li)
                     if math.isfinite(L_rem) and L_rem > 0:
-                        prog_cert_map[li] = L_rem * (1.0 + 1e-4)
+                        prog_cert_map[li] = L_rem * (1.0 + cert_safety_rel)
+                elif use_frontier_cert and len(frontier) > 1 and oracle.should_frontier_cert.get(li, False):
+                    pairs = []
+                    ok_f = True
+                    for u in frontier:
+                        Lu = oracle.suffix_bound_from_node(u)
+                        if not (math.isfinite(Lu) and Lu > 0):
+                            ok_f = False
+                            break
+                        pairs.append((u, Lu * (1.0 + cert_safety_rel)))
+                    if ok_f:
+                        frontier_cert_map[li] = pairs
 
         plans.append({
             "mmi": mmi,
@@ -329,9 +345,10 @@ def _precompile_mutant_plans(
             "is_fast_penult": is_fast_penult,
             "use_mmi_sparse": use_mmi_sparse,
             "can_rank_s_fuse": can_rank_s_fuse,
-            "L_mmi_eff_safe": L_mmi_eff * (1.0 + 1e-4) if math.isfinite(L_mmi_eff) else float("inf"),
+            "L_mmi_eff_safe": L_mmi_eff * (1.0 + cert_safety_rel) if math.isfinite(L_mmi_eff) else float("inf"),
             "ml_cert": ml_cert,
             "prog_cert_map": prog_cert_map,
+            "frontier_cert_map": frontier_cert_map,
         })
     return plans
 
@@ -353,6 +370,8 @@ def _eval_batch_exact(
     dev_is_cuda: bool,
     enable_cert: bool,
     stats_accum: Optional[Dict[str, int]],
+    use_zero_delta_prune: bool = True,
+    cert_safety_abs: float = 1e-5,
 ) -> torch.Tensor:
     num_nodes = len(nodes_list)
     last_idx = num_nodes - 1
@@ -406,6 +425,7 @@ def _eval_batch_exact(
     use_mmi_cert = is_single and math.isfinite(L_mmi_safe) and (norm_margins_cache is not None)
     ml_cert = plan["ml_cert"] if (enable_cert and norm_margins_cache is not None) else None
     prog_cert_map = plan["prog_cert_map"] if (enable_cert and norm_margins_cache is not None) else {}
+    frontier_cert_map = plan.get("frontier_cert_map", {}) if (enable_cert and norm_margins_cache is not None) else {}
 
     if bi is None:
         acts = {k: (cached_acts[k][s:e].to(device) if dev_is_cuda else cached_acts[k][s:e]) for k in K}
@@ -426,19 +446,25 @@ def _eval_batch_exact(
         if a_s is not None:
             keep_idx = None
             if is_single:
+                finite_d = torch.isfinite(d_sq)
                 if use_mmi_cert:
                     nm = norm_margins_cache[s:e] if bi is None else norm_margins_cache[bi]
                     if dev_is_cuda:
                         nm = nm.to(device)
-                    thresh = ((nm - 1e-5) / L_mmi_safe).clamp(min=0.0)
-                    keep = (d_sq > 0.0) & (d_sq >= (thresh * thresh))
+                    thresh = ((nm - cert_safety_abs) / L_mmi_safe).clamp(min=0.0)
+                    zero_skip = (d_sq == 0.0) if use_zero_delta_prune else torch.zeros_like(finite_d)
+                    cert_skip = finite_d & torch.isfinite(nm) & (d_sq < (thresh * thresh)) & (nm > cert_safety_abs)
+                    keep = (~finite_d) | (~(zero_skip | cert_skip))
                 else:
-                    keep = (d_sq > 0.0)
+                    if use_zero_delta_prune:
+                        keep = (~finite_d) | (d_sq > 0.0)
+                    else:
+                        keep = torch.ones_like(finite_d)
 
                 if stats_accum is not None:
-                    z_cnt = int((d_sq == 0.0).sum().item())
+                    z_cnt = int((finite_d & (d_sq == 0.0)).sum().item()) if use_zero_delta_prune else 0
                     stats_accum["zero_delta_skipped"] += z_cnt
-                    stats_accum["certified_skipped"] += int((~keep).sum().item()) - z_cnt
+                    stats_accum["certified_skipped"] += max(0, int((~keep).sum().item()) - z_cnt)
 
                 if not keep.any():
                     return orig_preds_cache[s:e] if bi is None else orig_preds_cache[bi]
@@ -531,8 +557,10 @@ def _eval_batch_exact(
                 nm = nm.to(device)
             diff = acts[li] - orig_li
             d_sq = (diff * diff).flatten(1).sum(dim=1)
-            thresh = ((nm - 1e-5) / L_rem_safe).clamp(min=0.0)
-            keep = (d_sq > 0.0) & (d_sq >= (thresh * thresh))
+            finite_d = torch.isfinite(d_sq)
+            thresh = ((nm - cert_safety_abs) / L_rem_safe).clamp(min=0.0)
+            cert_skip = finite_d & torch.isfinite(nm) & ((d_sq == 0.0) | ((d_sq < (thresh * thresh)) & (nm > cert_safety_abs)))
+            keep = ~cert_skip
             if not keep.all():
                 if stats_accum is not None:
                     stats_accum["prog_certified_skipped"] += int((~keep).sum().item())
@@ -542,6 +570,39 @@ def _eval_batch_exact(
                 active_local = keep_idx if active_local is None else active_local[keep_idx]
                 for k in list(acts.keys()):
                     acts[k] = acts[k][keep_idx]
+        elif li in frontier_cert_map:
+            f_pairs = frontier_cert_map[li]
+            if all((u in acts and u in cached_acts) for u, _ in f_pairs):
+                if bi is None:
+                    al = None if active_local is None else (active_local.cpu() if dev_is_cuda else active_local)
+                    nm = norm_margins_cache[s:e] if al is None else norm_margins_cache[s:e][al]
+                else:
+                    cur_bi = bi if active_local is None else bi[active_local.cpu() if dev_is_cuda else active_local]
+                    nm = norm_margins_cache[cur_bi]
+                if dev_is_cuda:
+                    nm = nm.to(device)
+                eps_tot = torch.zeros_like(nm)
+                for u, Lu_safe in f_pairs:
+                    if bi is None:
+                        orig_u = cached_acts[u][s:e] if al is None else cached_acts[u][s:e][al]
+                    else:
+                        orig_u = cached_acts[u][cur_bi]
+                    if dev_is_cuda:
+                        orig_u = orig_u.to(device)
+                    du = acts[u] - orig_u
+                    du_norm = torch.sqrt((du * du).flatten(1).sum(dim=1).clamp(min=0.0))
+                    eps_tot = eps_tot + Lu_safe * du_norm
+                cert_skip = torch.isfinite(eps_tot) & torch.isfinite(nm) & ((eps_tot + cert_safety_abs) < nm)
+                keep = ~cert_skip
+                if not keep.all():
+                    if stats_accum is not None:
+                        stats_accum["prog_certified_skipped"] += int((~keep).sum().item())
+                    if not keep.any():
+                        return orig_preds_cache[s:e] if bi is None else orig_preds_cache[bi]
+                    keep_idx = torch.where(keep)[0]
+                    active_local = keep_idx if active_local is None else active_local[keep_idx]
+                    for k in list(acts.keys()):
+                        acts[k] = acts[k][keep_idx]
 
     final_preds = acts[last_idx].argmax(dim=1)
     if dev_is_cuda:
@@ -575,6 +636,9 @@ def _plan_needed_caches(
                 needed_acts.add(p_idx)
         for li in pl["prog_cert_map"]:
             needed_acts.add(li)
+        for li, pairs in pl.get("frontier_cert_map", {}).items():
+            for u, _ in pairs:
+                needed_acts.add(u)
     max_node = max([k for k in (needed_acts | needed_preacts) if k >= 0], default=-1)
     return needed_acts, needed_preacts, max_node
 
@@ -599,11 +663,20 @@ def run_sieve_score(
     use_dead_prune: bool = True,
     use_prefix_memo: bool = True,
     use_sparse_delta: bool = True,
+    use_zero_delta_prune: bool = True,
     use_certified_prune: bool = True,
     use_multilayer_cert: bool = False,
+    use_prog_cert: bool = True,
+    use_frontier_cert: bool = False,
+    lip_threshold: float = 25.0,
+    flops_gate_coeff: float = 12.0,
     use_wave_early_stop: bool = True,
     random_order_waves: bool = False,
     fast_waves: Tuple[int, ...] = (2, 6, 20),
+    tail_mid_wave: int = 96,
+    tail_wave_schedule: Tuple[Optional[int], ...] = (256, 1024, None),
+    use_streaming: bool = True,
+    in_ram_limit_bytes: int = 300 * 1024 * 1024,
     collect_stats: bool = False,
     method_name: str = "SIEVE-Score",
 ) -> EvalResult:
@@ -624,14 +697,20 @@ def run_sieve_score(
     N = x_test.size(0)
     M = len(mutants)
 
-    oracle = SuffixLipschitzOracle(model, x_test[:2].to(device)) if use_certified_prune else None
+    oracle = (
+        SuffixLipschitzOracle(model, x_test[:2].to(device), lip_threshold=lip_threshold, flops_gate_coeff=flops_gate_coeff)
+        if use_certified_prune else None
+    )
     plans = _precompile_mutant_plans(
         model, nodes_list, deps_list, mutants, oracle, device,
-        use_prefix_memo, use_sparse_delta, use_certified_prune, use_multilayer_cert
+        use_prefix_memo, use_sparse_delta, use_certified_prune,
+        use_multilayer_cert=use_multilayer_cert,
+        use_prog_cert=use_prog_cert,
+        use_frontier_cert=use_frontier_cert,
     )
     needed_acts, needed_preacts, max_node = _plan_needed_caches(plans, use_prefix_memo, use_sparse_delta)
     bytes_per_sample = _estimate_bytes_per_sample(model, x_test, oracle, needed_acts | needed_preacts, device)
-    in_ram_mode = (bytes_per_sample * N <= 300 * 1024 * 1024)
+    in_ram_mode = (not use_streaming) or (bytes_per_sample * N <= in_ram_limit_bytes)
 
     stats = {
         "in_ram_mode": int(in_ram_mode),
@@ -727,6 +806,7 @@ def run_sieve_score(
                     nodes_list, deps_list, pl, 0, 0, bi,
                     full_acts, full_pre, orig_logits, orig_preds, None,
                     device, dev_is_cuda, enable_cert=False, stats_accum=stats,
+                    use_zero_delta_prune=use_zero_delta_prune,
                 )
                 sub_y = y_test[bi]
                 killed = (preds != sub_y) if use_dead_prune else (correct_mask[bi] & (preds != sub_y))
@@ -738,29 +818,36 @@ def run_sieve_score(
                             stats["phase_a_killed_pairs"] += 1
                     active_c = [c for c in active_c if c not in kset]
 
-            # Tail verification ONLY for classes surviving fast waves!
+            # Tail verification ONLY for classes surviving fast waves (with per-class early retirement + coverage invariant)!
             if active_c:
                 if stats is not None:
                     stats["phase_b_surviving_pairs_entered"] += len(active_c)
-                t_parts = [tail_idx_by_c[c] for c in active_c if len(tail_idx_by_c[c]) > 0]
-                if t_parts:
-                    bi_tail = t_parts[0] if len(t_parts) == 1 else torch.cat(t_parts, dim=0)
-                    nt = int(bi_tail.numel())
-                    if stats is not None:
-                        stats["total_wave_inputs_evaluated"] += nt
-                    for s in range(0, nt, eval_bs):
-                        e = min(nt, s + eval_bs)
-                        bi_b = bi_tail[s:e]
+                for c in active_c:
+                    ti_c = tail_idx_by_c[c]
+                    nt = int(ti_c.numel())
+                    if nt == 0:
+                        continue
+                    pos = 0
+                    killed_c = False
+                    while pos < nt:
+                        e = min(nt, pos + eval_bs)
+                        bi_b = ti_c[pos:e]
+                        if stats is not None:
+                            stats["total_wave_inputs_evaluated"] += int(bi_b.numel())
                         preds = _eval_batch_exact(
                             nodes_list, deps_list, pl, 0, 0, bi_b,
                             full_acts, full_pre, orig_logits, orig_preds, norm_margins_all,
                             device, dev_is_cuda, enable_cert=use_certified_prune, stats_accum=stats,
+                            use_zero_delta_prune=use_zero_delta_prune,
                         )
-                        sub_y = y_test[bi_b]
-                        killed = (preds != sub_y) if use_dead_prune else (correct_mask[bi_b] & (preds != sub_y))
+                        killed = (preds != c) if use_dead_prune else (correct_mask[bi_b] & (preds != c))
+                        pos = e
                         if killed.any():
-                            for kc in torch.unique(sub_y[killed]).tolist():
-                                killed_classes_mask[m_idx, kc] = True
+                            killed_c = True
+                            killed_classes_mask[m_idx, c] = True
+                            if use_wave_early_stop:
+                                break
+                    assert killed_c or pos == nt, f"In-RAM Phase B coverage invariant violated: pos={pos} < nt={nt}"
 
             restore_patch_inplace(model, backup)
         del full_acts, full_pre
@@ -841,6 +928,7 @@ def run_sieve_score(
                             nodes_list, deps_list, pl, 0, 0, bi,
                             fa, fp, fol, fop, None, device, dev_is_cuda,
                             enable_cert=False, stats_accum=stats,
+                            use_zero_delta_prune=use_zero_delta_prune,
                         )
                         sub_y = fy[bi]
                         killed = (preds != sub_y) if use_dead_prune else (fcorr[bi] & (preds != sub_y))
@@ -864,7 +952,11 @@ def run_sieve_score(
             tail_all_c = class_sorted[c][fast_total:]
             if len(tail_all_c) == 0:
                 continue
-            sub_segments = [tail_all_c[:96], tail_all_c[96:]] if (use_wave_early_stop and len(tail_all_c) > 192) else [tail_all_c]
+            sub_segments = (
+                [tail_all_c[:tail_mid_wave], tail_all_c[tail_mid_wave:]]
+                if (use_wave_early_stop and tail_mid_wave > 0 and len(tail_all_c) > 2 * tail_mid_wave)
+                else [tail_all_c]
+            )
             for seg_idx, tail_idx in enumerate(sub_segments):
                 surv_muts = np.where(active_classes_mask[:, c])[0]
                 if len(surv_muts) == 0:
@@ -892,12 +984,17 @@ def run_sieve_score(
                     backup = apply_patch_inplace(model, m.patches, device=device)
                     pos = 0
                     killed_c = False
-                    sched = (96,) if seg_idx == 0 and len(sub_segments) > 1 else (256, 1024, 10**9)
-                    for step_bs in sched:
+                    # Decouple logical wave size (None => exhaust all remaining tail inputs) from GPU/CPU batch_size!
+                    if seg_idx == 0 and len(sub_segments) > 1:
+                        sched = (None,)
+                    else:
+                        sched = tuple(tail_wave_schedule)
+                        if not sched or sched[-1] is not None:
+                            sched = sched + (None,)
+                    for wave_sz in sched:
                         if pos >= n_tail:
                             break
-                        bs_cur = min(step_bs, batch_size) if dev_is_cuda else step_bs
-                        end = min(n_tail, pos + bs_cur)
+                        end = n_tail if wave_sz is None else min(n_tail, pos + wave_sz)
                         while pos < end:
                             sub_e = min(end, pos + batch_size)
                             if stats is not None:
@@ -907,13 +1004,17 @@ def run_sieve_score(
                                 ta, tp, tol, top, tnm, device, dev_is_cuda,
                                 enable_cert=(use_certified_prune and (seg_idx > 0 or len(sub_segments) == 1)),
                                 stats_accum=stats,
+                                use_zero_delta_prune=use_zero_delta_prune,
                             )
-                            if (preds_b != c).any() if use_dead_prune else (tcorr[pos:sub_e] & (preds_b != c)).any():
-                                killed_c = True
-                                break
+                            pos_prev = pos
                             pos = sub_e
-                        if killed_c:
+                            if (preds_b != c).any() if use_dead_prune else (tcorr[pos_prev:sub_e] & (preds_b != c)).any():
+                                killed_c = True
+                                if use_wave_early_stop:
+                                    break
+                        if killed_c and use_wave_early_stop:
                             break
+                    assert killed_c or pos == n_tail, f"Streaming Phase B coverage invariant violated: pos={pos} < n_tail={n_tail}"
                     restore_patch_inplace(model, backup)
                     if killed_c:
                         killed_classes_mask[m_idx, c] = True
@@ -921,8 +1022,9 @@ def run_sieve_score(
                 del ta, tp
 
     per_mut_kc = killed_classes_mask.sum(axis=1).astype(np.int32)
+    mut_kill_vec = killed_classes_mask.any(axis=1)
     killed_classes_sum = int(per_mut_kc.sum())
-    killed_muts = int((per_mut_kc > 0).sum())
+    killed_muts = int(mut_kill_vec.sum())
 
     _sync(device)
     dt = time.perf_counter() - t0
@@ -933,6 +1035,8 @@ def run_sieve_score(
         time_s=dt,
         preprocess_s=t_pre,
         per_mutant_killed_classes=per_mut_kc,
+        class_kill_matrix=killed_classes_mask,
+        mutant_kill_vector=mut_kill_vec,
         extra=stats,
     )
 
@@ -949,8 +1053,14 @@ def run_sieve_matrix(
     use_dead_prune: bool = True,
     use_prefix_memo: bool = True,
     use_sparse_delta: bool = True,
+    use_zero_delta_prune: bool = True,
     use_certified_prune: bool = True,
     use_multilayer_cert: bool = False,
+    use_prog_cert: bool = True,
+    use_frontier_cert: bool = False,
+    lip_threshold: float = 25.0,
+    flops_gate_coeff: float = 12.0,
+    max_cache_bytes: int = 512 * 1024 * 1024,
     collect_stats: bool = False,
     method_name: str = "SIEVE-Matrix",
 ) -> EvalResult:
@@ -967,17 +1077,26 @@ def run_sieve_matrix(
     M = len(mutants)
     last_idx = model.num_nodes - 1
 
-    oracle = SuffixLipschitzOracle(model, x_test[:2].to(device)) if use_certified_prune else None
+    oracle = (
+        SuffixLipschitzOracle(model, x_test[:2].to(device), lip_threshold=lip_threshold, flops_gate_coeff=flops_gate_coeff)
+        if use_certified_prune else None
+    )
     plans = _precompile_mutant_plans(
         model, nodes_list, deps_list, mutants, oracle, device,
-        use_prefix_memo, use_sparse_delta, use_certified_prune, use_multilayer_cert
+        use_prefix_memo, use_sparse_delta, use_certified_prune,
+        use_multilayer_cert=use_multilayer_cert,
+        use_prog_cert=use_prog_cert,
+        use_frontier_cert=use_frontier_cert,
     )
     needed_acts, needed_preacts, _ = _plan_needed_caches(plans, use_prefix_memo, use_sparse_delta)
     needed_acts_with_out = set(needed_acts) | {last_idx}
 
     bytes_per_sample = _estimate_bytes_per_sample(model, x_test, oracle, needed_acts_with_out | needed_preacts, device)
-    max_cache_bytes = 512 * 1024 * 1024
-    chunk_size = N if bytes_per_sample == 0 else max(1000, min(N, max_cache_bytes // max(bytes_per_sample, 1)))
+    # Strictly respect max_cache_bytes (no hardcoded 1000-sample floor that could exceed budget on ResNet-10!)
+    if bytes_per_sample == 0:
+        chunk_size = N
+    else:
+        chunk_size = max(1, min(N, max_cache_bytes // max(bytes_per_sample, 1)))
 
     kill_mat = np.zeros((M, N), dtype=np.bool_)
     stats = {
@@ -1041,6 +1160,7 @@ def run_sieve_matrix(
                         nodes_list, deps_list, pl, s, e, None,
                         c_acts, c_pre, c_orig_l, c_orig_p, c_nm,
                         device, dev_is_cuda, enable_cert=use_certified_prune, stats_accum=stats,
+                        use_zero_delta_prune=use_zero_delta_prune,
                     ))
                 restore_patch_inplace(model, backup)
                 preds_c = (preds_parts[0] if len(preds_parts) == 1 else torch.cat(preds_parts, dim=0)).numpy()
@@ -1107,6 +1227,7 @@ def run_sieve_matrix(
                         nodes_list, deps_list, pl, s, e, None,
                         c_acts, c_pre, c_orig_l, c_orig_p, c_nm,
                         device, dev_is_cuda, enable_cert=use_certified_prune, stats_accum=stats,
+                        use_zero_delta_prune=use_zero_delta_prune,
                     ))
                 restore_patch_inplace(model, backup)
                 preds_c = (preds_parts[0] if len(preds_parts) == 1 else torch.cat(preds_parts, dim=0)).numpy()
@@ -1115,13 +1236,15 @@ def run_sieve_matrix(
             del c_acts_raw, c_pre_raw, c_acts, c_pre
 
     y_np = y_test.numpy()
-    per_mut_kc = np.zeros(M, dtype=np.int32)
+    class_kill_mat = np.zeros((M, num_classes), dtype=np.bool_)
     for m_idx in range(M):
         mask = kill_mat[m_idx]
         if mask.any():
-            per_mut_kc[m_idx] = len(np.unique(y_np[mask]))
+            class_kill_mat[m_idx, np.unique(y_np[mask])] = True
+    per_mut_kc = class_kill_mat.sum(axis=1).astype(np.int32)
+    mut_kill_vec = class_kill_mat.any(axis=1)
     killed_classes_sum = int(per_mut_kc.sum())
-    killed_muts = int((per_mut_kc > 0).sum())
+    killed_muts = int(mut_kill_vec.sum())
 
     _sync(device)
     dt = time.perf_counter() - t0
@@ -1132,6 +1255,8 @@ def run_sieve_matrix(
         time_s=dt,
         preprocess_s=t_pre_total,
         per_mutant_killed_classes=per_mut_kc,
+        class_kill_matrix=class_kill_mat,
+        mutant_kill_vector=mut_kill_vec,
         kill_matrix=kill_mat,
         extra=stats,
     )

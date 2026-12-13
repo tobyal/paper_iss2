@@ -1,0 +1,278 @@
+{
+  "fp64_vs_fp32": [
+    {
+      "model": "fcnn-fmnist",
+      "num_mutants": 20,
+      "num_inputs": 10000,
+      "max_orig_fp32_vs_fp64_logit_diff": 1.5487800844482535e-05,
+      "max_mut_fp32_vs_fp64_logit_diff": 2.6880819049779348e-05,
+      "sieve_mat_vs_van32_K_diff": 0,
+      "sieve_mat_vs_van32_D_diff": 0,
+      "sieve_score_vs_van32_D_diff": 0,
+      "van32_vs_van64_K_diff": 0,
+      "van32_vs_van64_D_diff": 0,
+      "sieve_mat32_vs_van64_K_diff": 0,
+      "sieve_score32_vs_van64_D_diff": 0
+    },
+    {
+      "model": "lenet5-mnist",
+      "num_mutants": 20,
+      "num_inputs": 10000,
+      "max_orig_fp32_vs_fp64_logit_diff": 1.3391922554006896e-05,
+      "max_mut_fp32_vs_fp64_logit_diff": 2.012682564611623e-05,
+      "sieve_mat_vs_van32_K_diff": 0,
+      "sieve_mat_vs_van32_D_diff": 0,
+      "sieve_score_vs_van32_D_diff": 0,
+      "van32_vs_van64_K_diff": 0,
+      "van32_vs_van64_D_diff": 0,
+      "sieve_mat32_vs_van64_K_diff": 0,
+      "sieve_score32_vs_van64_D_diff": 0
+    }
+  ],
+  "tf32_guard_and_strict_fp32": [
+    {
+      "model": "lenet5-emnist",
+      "ratio": "FO",
+      "seed": 42,
+      "num_mutants": 60,
+      "tf32": {
+        "vanilla_s": 15.3554,
+        "sieve_mat_s": 71.2388,
+        "sieve_score_s": 28.6173,
+        "sieve_mat_K_diff": 1,
+        "sieve_mat_D_diff": 0,
+        "sieve_score_D_diff": 0,
+        "diff_cell_margins": [
+          0.000686
+        ],
+        "max_diff_cell_margin": 0.000686
+      },
+      "strict_fp32": {
+        "vanilla_s": 14.3633,
+        "sieve_mat_s": 67.6738,
+        "sieve_score_s": 29.2432,
+        "sieve_mat_K_diff": 0,
+        "sieve_mat_D_diff": 0,
+        "sieve_score_D_diff": 0,
+        "strict_vs_tf32_vanilla_ratio": 0.935,
+        "strict_vs_tf32_sieve_mat_ratio": 0.95,
+        "strict_vs_tf32_sieve_score_ratio": 1.022
+      },
+      "guard_sweep": [
+        {
+          "tau_guard": 0.0001,
+          "fallback_cells": 7,
+          "fallback_rate_pct": 0.0006,
+          "remaining_K_diffs": 1,
+          "est_fallback_time_s": 0.0001,
+          "est_overhead_pct_of_sieve_mat": 0.0
+        },
+        {
+          "tau_guard": 0.001,
+          "fallback_cells": 42,
+          "fallback_rate_pct": 0.0036,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.0003,
+          "est_overhead_pct_of_sieve_mat": 0.0
+        },
+        {
+          "tau_guard": 0.005,
+          "fallback_cells": 334,
+          "fallback_rate_pct": 0.0287,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.0025,
+          "est_overhead_pct_of_sieve_mat": 0.0
+        },
+        {
+          "tau_guard": 0.01,
+          "fallback_cells": 590,
+          "fallback_rate_pct": 0.0506,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.0044,
+          "est_overhead_pct_of_sieve_mat": 0.01
+        },
+        {
+          "tau_guard": 0.02,
+          "fallback_cells": 1167,
+          "fallback_rate_pct": 0.1002,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.0087,
+          "est_overhead_pct_of_sieve_mat": 0.01
+        },
+        {
+          "tau_guard": 0.05,
+          "fallback_cells": 2874,
+          "fallback_rate_pct": 0.2467,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.0215,
+          "est_overhead_pct_of_sieve_mat": 0.03
+        }
+      ]
+    },
+    {
+      "model": "mobilenetv2-cifar10",
+      "ratio": "1%",
+      "seed": 43,
+      "num_mutants": 40,
+      "tf32": {
+        "vanilla_s": 23.201,
+        "sieve_mat_s": 82.5393,
+        "sieve_score_s": 11.948,
+        "sieve_mat_K_diff": 8,
+        "sieve_mat_D_diff": 0,
+        "sieve_score_D_diff": 0,
+        "diff_cell_margins": [
+          0.000705,
+          0.001093,
+          0.00298,
+          0.003266,
+          0.003346,
+          0.003896,
+          0.006831,
+          0.007549
+        ],
+        "max_diff_cell_margin": 0.007549
+      },
+      "strict_fp32": {
+        "vanilla_s": 29.6994,
+        "sieve_mat_s": 83.2239,
+        "sieve_score_s": 12.9205,
+        "sieve_mat_K_diff": 0,
+        "sieve_mat_D_diff": 0,
+        "sieve_score_D_diff": 0,
+        "strict_vs_tf32_vanilla_ratio": 1.28,
+        "strict_vs_tf32_sieve_mat_ratio": 1.008,
+        "strict_vs_tf32_sieve_score_ratio": 1.081
+      },
+      "guard_sweep": [
+        {
+          "tau_guard": 0.0001,
+          "fallback_cells": 2,
+          "fallback_rate_pct": 0.0006,
+          "remaining_K_diffs": 8,
+          "est_fallback_time_s": 0.0,
+          "est_overhead_pct_of_sieve_mat": 0.0
+        },
+        {
+          "tau_guard": 0.001,
+          "fallback_cells": 23,
+          "fallback_rate_pct": 0.0073,
+          "remaining_K_diffs": 7,
+          "est_fallback_time_s": 0.0004,
+          "est_overhead_pct_of_sieve_mat": 0.0
+        },
+        {
+          "tau_guard": 0.005,
+          "fallback_cells": 150,
+          "fallback_rate_pct": 0.0473,
+          "remaining_K_diffs": 2,
+          "est_fallback_time_s": 0.0027,
+          "est_overhead_pct_of_sieve_mat": 0.0
+        },
+        {
+          "tau_guard": 0.01,
+          "fallback_cells": 289,
+          "fallback_rate_pct": 0.0912,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.0051,
+          "est_overhead_pct_of_sieve_mat": 0.01
+        },
+        {
+          "tau_guard": 0.02,
+          "fallback_cells": 535,
+          "fallback_rate_pct": 0.1688,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.0095,
+          "est_overhead_pct_of_sieve_mat": 0.01
+        },
+        {
+          "tau_guard": 0.05,
+          "fallback_cells": 1406,
+          "fallback_rate_pct": 0.4436,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.025,
+          "est_overhead_pct_of_sieve_mat": 0.03
+        }
+      ]
+    },
+    {
+      "model": "resnet10-cifar10",
+      "ratio": "1%",
+      "seed": 43,
+      "num_mutants": 30,
+      "tf32": {
+        "vanilla_s": 59.2085,
+        "sieve_mat_s": 236.2834,
+        "sieve_score_s": 20.3455,
+        "sieve_mat_K_diff": 1,
+        "sieve_mat_D_diff": 0,
+        "sieve_score_D_diff": 0,
+        "diff_cell_margins": [
+          0.000116
+        ],
+        "max_diff_cell_margin": 0.000116
+      },
+      "strict_fp32": {
+        "vanilla_s": 67.7106,
+        "sieve_mat_s": 266.953,
+        "sieve_score_s": 20.2139,
+        "sieve_mat_K_diff": 0,
+        "sieve_mat_D_diff": 0,
+        "sieve_score_D_diff": 0,
+        "strict_vs_tf32_vanilla_ratio": 1.144,
+        "strict_vs_tf32_sieve_mat_ratio": 1.13,
+        "strict_vs_tf32_sieve_score_ratio": 0.994
+      },
+      "guard_sweep": [
+        {
+          "tau_guard": 0.0001,
+          "fallback_cells": 0,
+          "fallback_rate_pct": 0.0,
+          "remaining_K_diffs": 1,
+          "est_fallback_time_s": 0.0,
+          "est_overhead_pct_of_sieve_mat": 0.0
+        },
+        {
+          "tau_guard": 0.001,
+          "fallback_cells": 10,
+          "fallback_rate_pct": 0.0038,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.0017,
+          "est_overhead_pct_of_sieve_mat": 0.0
+        },
+        {
+          "tau_guard": 0.005,
+          "fallback_cells": 50,
+          "fallback_rate_pct": 0.0189,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.0084,
+          "est_overhead_pct_of_sieve_mat": 0.0
+        },
+        {
+          "tau_guard": 0.01,
+          "fallback_cells": 97,
+          "fallback_rate_pct": 0.0366,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.0164,
+          "est_overhead_pct_of_sieve_mat": 0.01
+        },
+        {
+          "tau_guard": 0.02,
+          "fallback_cells": 201,
+          "fallback_rate_pct": 0.0759,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.0339,
+          "est_overhead_pct_of_sieve_mat": 0.01
+        },
+        {
+          "tau_guard": 0.05,
+          "fallback_cells": 524,
+          "fallback_rate_pct": 0.1979,
+          "remaining_K_diffs": 0,
+          "est_fallback_time_s": 0.0885,
+          "est_overhead_pct_of_sieve_mat": 0.04
+        }
+      ]
+    }
+  ]
+}

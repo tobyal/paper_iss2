@@ -9,3 +9,9 @@ checkpoints/
 *.tar.gz
 __pycache__/
 *.pyc
+
+# v2 trained checkpoints (reproducible via scripts)
+experiments_v2/statistics/results/ckpts/
+experiments_v2/scalability/large_models/ckpts/
+*.pt
+*.tmp

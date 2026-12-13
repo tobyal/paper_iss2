@@ -1,0 +1,354 @@
+{
+  "model": "lenet5-mnist",
+  "ratio": 0.01,
+  "device": "cpu",
+  "num_mutants": 80,
+  "rows": [
+    {
+      "N": 500,
+      "ms_dm": 0.19125,
+      "methods": {
+        "Vanilla": {
+          "time_s": 0.67252,
+          "preprocess_s": 0.00952,
+          "speedup": 1.0,
+          "eval_inputs": null
+        },
+        "Mure": {
+          "time_s": 0.17835,
+          "preprocess_s": 0.00707,
+          "speedup": 3.771,
+          "eval_inputs": null
+        },
+        "Mure-Opt": {
+          "time_s": 0.20412,
+          "preprocess_s": 0.01018,
+          "speedup": 3.295,
+          "eval_inputs": null
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 1.26876,
+          "preprocess_s": 0.01314,
+          "speedup": 0.53,
+          "eval_inputs": 32545
+        },
+        "Mure+Margin-ES": {
+          "time_s": 0.68707,
+          "preprocess_s": 0.01836,
+          "speedup": 0.979,
+          "eval_inputs": 32545
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 0.74396,
+          "preprocess_s": 0.0229,
+          "speedup": 0.904,
+          "eval_inputs": 32545
+        },
+        "SIEVE-Lite": {
+          "time_s": 0.47568,
+          "preprocess_s": 0.02532,
+          "speedup": 1.414,
+          "eval_inputs": 32545
+        },
+        "SIEVE-Score": {
+          "time_s": 0.55271,
+          "preprocess_s": 0.0314,
+          "speedup": 1.217,
+          "eval_inputs": 32545
+        },
+        "SIEVE-Matrix": {
+          "time_s": 0.17584,
+          "preprocess_s": 0.01001,
+          "speedup": 3.825,
+          "eval_inputs": null
+        }
+      }
+    },
+    {
+      "N": 1000,
+      "ms_dm": 0.2675,
+      "methods": {
+        "Vanilla": {
+          "time_s": 1.27731,
+          "preprocess_s": 0.01937,
+          "speedup": 1.0,
+          "eval_inputs": null
+        },
+        "Mure": {
+          "time_s": 0.36405,
+          "preprocess_s": 0.01747,
+          "speedup": 3.509,
+          "eval_inputs": null
+        },
+        "Mure-Opt": {
+          "time_s": 0.29556,
+          "preprocess_s": 0.01931,
+          "speedup": 4.322,
+          "eval_inputs": null
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 1.40185,
+          "preprocess_s": 0.0185,
+          "speedup": 0.911,
+          "eval_inputs": 59288
+        },
+        "Mure+Margin-ES": {
+          "time_s": 0.9179,
+          "preprocess_s": 0.01818,
+          "speedup": 1.392,
+          "eval_inputs": 59288
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 0.88787,
+          "preprocess_s": 0.02856,
+          "speedup": 1.439,
+          "eval_inputs": 59288
+        },
+        "SIEVE-Lite": {
+          "time_s": 0.41644,
+          "preprocess_s": 0.02316,
+          "speedup": 3.067,
+          "eval_inputs": 59322
+        },
+        "SIEVE-Score": {
+          "time_s": 0.59203,
+          "preprocess_s": 0.03121,
+          "speedup": 2.158,
+          "eval_inputs": 59322
+        },
+        "SIEVE-Matrix": {
+          "time_s": 0.29161,
+          "preprocess_s": 0.01704,
+          "speedup": 4.38,
+          "eval_inputs": null
+        }
+      }
+    },
+    {
+      "N": 2500,
+      "ms_dm": 0.40375,
+      "methods": {
+        "Vanilla": {
+          "time_s": 3.31663,
+          "preprocess_s": 0.03767,
+          "speedup": 1.0,
+          "eval_inputs": null
+        },
+        "Mure": {
+          "time_s": 0.80249,
+          "preprocess_s": 0.04323,
+          "speedup": 4.133,
+          "eval_inputs": null
+        },
+        "Mure-Opt": {
+          "time_s": 0.59954,
+          "preprocess_s": 0.03883,
+          "speedup": 5.532,
+          "eval_inputs": null
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 2.46114,
+          "preprocess_s": 0.04798,
+          "speedup": 1.348,
+          "eval_inputs": 119035
+        },
+        "Mure+Margin-ES": {
+          "time_s": 1.11617,
+          "preprocess_s": 0.04557,
+          "speedup": 2.971,
+          "eval_inputs": 119035
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 0.98309,
+          "preprocess_s": 0.04992,
+          "speedup": 3.374,
+          "eval_inputs": 119035
+        },
+        "SIEVE-Lite": {
+          "time_s": 0.61013,
+          "preprocess_s": 0.06083,
+          "speedup": 5.436,
+          "eval_inputs": 119300
+        },
+        "SIEVE-Score": {
+          "time_s": 0.71097,
+          "preprocess_s": 0.07249,
+          "speedup": 4.665,
+          "eval_inputs": 119300
+        },
+        "SIEVE-Matrix": {
+          "time_s": 0.77335,
+          "preprocess_s": 0.05413,
+          "speedup": 4.289,
+          "eval_inputs": null
+        }
+      }
+    },
+    {
+      "N": 5000,
+      "ms_dm": 0.53125,
+      "methods": {
+        "Vanilla": {
+          "time_s": 6.08039,
+          "preprocess_s": 0.10425,
+          "speedup": 1.0,
+          "eval_inputs": null
+        },
+        "Mure": {
+          "time_s": 1.53543,
+          "preprocess_s": 0.08356,
+          "speedup": 3.96,
+          "eval_inputs": null
+        },
+        "Mure-Opt": {
+          "time_s": 1.35525,
+          "preprocess_s": 0.10087,
+          "speedup": 4.487,
+          "eval_inputs": null
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 4.1666,
+          "preprocess_s": 0.10003,
+          "speedup": 1.459,
+          "eval_inputs": 187300
+        },
+        "Mure+Margin-ES": {
+          "time_s": 1.4721,
+          "preprocess_s": 0.08753,
+          "speedup": 4.13,
+          "eval_inputs": 187300
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 1.21628,
+          "preprocess_s": 0.09426,
+          "speedup": 4.999,
+          "eval_inputs": 187300
+        },
+        "SIEVE-Lite": {
+          "time_s": 0.84306,
+          "preprocess_s": 0.14842,
+          "speedup": 7.212,
+          "eval_inputs": 188043
+        },
+        "SIEVE-Score": {
+          "time_s": 0.77522,
+          "preprocess_s": 0.12382,
+          "speedup": 7.843,
+          "eval_inputs": 188043
+        },
+        "SIEVE-Matrix": {
+          "time_s": 1.31521,
+          "preprocess_s": 0.12051,
+          "speedup": 4.623,
+          "eval_inputs": null
+        }
+      }
+    },
+    {
+      "N": 10000,
+      "ms_dm": 0.64125,
+      "methods": {
+        "Vanilla": {
+          "time_s": 12.20109,
+          "preprocess_s": 0.15683,
+          "speedup": 1.0,
+          "eval_inputs": null
+        },
+        "Mure": {
+          "time_s": 2.85125,
+          "preprocess_s": 0.18316,
+          "speedup": 4.279,
+          "eval_inputs": null
+        },
+        "Mure-Opt": {
+          "time_s": 3.13789,
+          "preprocess_s": 0.23792,
+          "speedup": 3.888,
+          "eval_inputs": null
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 4.94431,
+          "preprocess_s": 0.16415,
+          "speedup": 2.468,
+          "eval_inputs": 286593
+        },
+        "Mure+Margin-ES": {
+          "time_s": 1.81415,
+          "preprocess_s": 0.17953,
+          "speedup": 6.726,
+          "eval_inputs": 286593
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 1.4064,
+          "preprocess_s": 0.16815,
+          "speedup": 8.675,
+          "eval_inputs": 286593
+        },
+        "SIEVE-Lite": {
+          "time_s": 0.86506,
+          "preprocess_s": 0.20026,
+          "speedup": 14.104,
+          "eval_inputs": 289729
+        },
+        "SIEVE-Score": {
+          "time_s": 1.06612,
+          "preprocess_s": 0.20457,
+          "speedup": 11.444,
+          "eval_inputs": 289729
+        },
+        "SIEVE-Matrix": {
+          "time_s": 2.53707,
+          "preprocess_s": 0.14897,
+          "speedup": 4.809,
+          "eval_inputs": null
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "git": {
+      "commit": "0a4a3f02405f146d75bc3e9f32877b7287aedbcd",
+      "branch": "exp/v2-audit",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-13T20:36:39.737313+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": true,
+      "cuda_version": "11.8",
+      "cudnn_version": 8700,
+      "device": "cpu",
+      "num_threads": 8,
+      "num_interop_threads": 144,
+      "omp_num_threads": "8",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": true,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_deterministic": false,
+      "cudnn_benchmark": false,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    }
+  }
+}

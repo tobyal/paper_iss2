@@ -1,0 +1,211 @@
+{
+  "arch": "resnet18",
+  "dataset": "cifar10",
+  "device": "cuda",
+  "params": 11178762,
+  "flops": 555422720.0,
+  "num_nodes": 30,
+  "mutable_layers": 21,
+  "mutable_units": 4810,
+  "test_acc": 0.8754,
+  "total_act_mb_10k": 32949.6,
+  "sound_prog_cert_cuts": {},
+  "results": [
+    {
+      "ratio": 0.0,
+      "ratio_tag": "FO",
+      "num_mutants": 24,
+      "op_counts": {
+        "gf": 6,
+        "ws": 6,
+        "nai": 6,
+        "neb": 6
+      },
+      "ms_dm": 0.7458333333333333,
+      "ms_classic": 1.0,
+      "methods": {
+        "Vanilla": {
+          "time_s": 61.5749,
+          "speedup": 1.0,
+          "exact_ok": true
+        },
+        "Mure-Opt": {
+          "time_s": 34.4038,
+          "preprocess_s": 8.0178,
+          "speedup": 1.79,
+          "exact_ok": true
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 19.3514,
+          "preprocess_s": 2.8139,
+          "speedup": 3.182,
+          "exact_ok": true
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 18.3031,
+          "preprocess_s": 2.9537,
+          "speedup": 3.364,
+          "exact_ok": true
+        },
+        "SIEVE-Lite": {
+          "time_s": 16.9054,
+          "preprocess_s": 2.7758,
+          "speedup": 3.642,
+          "exact_ok": true
+        },
+        "SIEVE-NoCert": {
+          "time_s": 24.5108,
+          "preprocess_s": 2.562,
+          "speedup": 2.512,
+          "exact_ok": true
+        },
+        "SIEVE-Score": {
+          "time_s": 28.5686,
+          "preprocess_s": 5.7482,
+          "speedup": 2.155,
+          "exact_ok": true
+        },
+        "SIEVE-Matrix": {
+          "time_s": 79.0299,
+          "preprocess_s": 7.3544,
+          "speedup": 0.779,
+          "exact_ok": true
+        },
+        "Mure-Opt-GPU-Res(2GB)": {
+          "time_s": 31.269,
+          "preprocess_s": 2.8234,
+          "speedup": 1.969,
+          "exact_ok": true
+        },
+        "Mure-GPU+Margin-ES(2GB)": {
+          "time_s": 16.3758,
+          "preprocess_s": 2.8729,
+          "speedup": 3.76,
+          "exact_ok": true
+        }
+      }
+    },
+    {
+      "ratio": 0.01,
+      "ratio_tag": "1%",
+      "num_mutants": 24,
+      "op_counts": {
+        "gf": 0,
+        "ws": 10,
+        "nai": 5,
+        "neb": 9
+      },
+      "ms_dm": 0.9833333333333333,
+      "ms_classic": 1.0,
+      "methods": {
+        "Vanilla": {
+          "time_s": 77.9113,
+          "speedup": 1.0,
+          "exact_ok": true
+        },
+        "Mure-Opt": {
+          "time_s": 82.9385,
+          "preprocess_s": 8.1218,
+          "speedup": 0.939,
+          "exact_ok": true
+        },
+        "Vanilla+Margin-ES": {
+          "time_s": 14.8216,
+          "preprocess_s": 2.8481,
+          "speedup": 5.257,
+          "exact_ok": true
+        },
+        "Mure-Opt+Margin-ES": {
+          "time_s": 20.2813,
+          "preprocess_s": 2.8583,
+          "speedup": 3.842,
+          "exact_ok": true
+        },
+        "SIEVE-Lite": {
+          "time_s": 18.6453,
+          "preprocess_s": 2.9512,
+          "speedup": 4.179,
+          "exact_ok": true
+        },
+        "SIEVE-NoCert": {
+          "time_s": 20.1763,
+          "preprocess_s": 2.7486,
+          "speedup": 3.862,
+          "exact_ok": true
+        },
+        "SIEVE-Score": {
+          "time_s": 22.0749,
+          "preprocess_s": 5.9711,
+          "speedup": 3.529,
+          "exact_ok": true
+        },
+        "SIEVE-Matrix": {
+          "time_s": 299.5178,
+          "preprocess_s": 6.8179,
+          "speedup": 0.26,
+          "exact_ok": true
+        },
+        "Mure-Opt-GPU-Res(2GB)": {
+          "time_s": 118.0873,
+          "preprocess_s": 2.8038,
+          "speedup": 0.66,
+          "exact_ok": true
+        },
+        "Mure-GPU+Margin-ES(2GB)": {
+          "time_s": 22.6069,
+          "preprocess_s": 2.8544,
+          "speedup": 3.446,
+          "exact_ok": true
+        }
+      }
+    }
+  ],
+  "provenance": {
+    "git": {
+      "commit": "0a4a3f02405f146d75bc3e9f32877b7287aedbcd",
+      "branch": "exp/v2-audit",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-13T21:39:46.555614+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": true,
+      "cuda_version": "11.8",
+      "cudnn_version": 8700,
+      "device": "cuda",
+      "num_threads": 8,
+      "num_interop_threads": 144,
+      "omp_num_threads": "8",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": false,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_deterministic": true,
+      "cudnn_benchmark": false,
+      "gpu_name": "NVIDIA RTX A6000",
+      "gpu_total_mem_mb": 48541.4,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    }
+  }
+}

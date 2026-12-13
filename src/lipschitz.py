@@ -85,10 +85,18 @@ class SuffixLipschitzOracle:
     from every node to the penultimate representation, exact normalized penultimate margins,
     and analytical FLOP counts for cost-aware certification gating.
     """
-    def __init__(self, model: MutationDAGModel, sample_input: torch.Tensor):
+    def __init__(
+        self,
+        model: MutationDAGModel,
+        sample_input: torch.Tensor,
+        lip_threshold: float = 25.0,
+        flops_gate_coeff: float = 12.0,
+    ):
         self.model = model
         self.num_nodes = model.num_nodes
         self.last_idx = self.num_nodes - 1
+        self.lip_threshold = float(lip_threshold)
+        self.flops_gate_coeff = float(flops_gate_coeff)
         assert isinstance(model.nodes[self.last_idx], LinearReluNode) and not model.nodes[self.last_idx].activation
 
         model.eval()
@@ -155,15 +163,44 @@ class SuffixLipschitzOracle:
         diff = W_last.unsqueeze(1) - W_last.unsqueeze(0)
         self.margin_row_norms = torch.linalg.vector_norm(diff, ord=2, dim=-1)
 
-        # Cost-aware & tightness-aware progressive certification gate per node:
-        # Certify at full node li only if L_rem <= 25.0 (tight enough to prune) AND rem_flops > 12 * act_dim!
-        self.should_prog_cert: Dict[int, bool] = {}
+        # Exact DAG vertex cuts: dag_cut_after[i] = all nodes u <= i consumed by any future node v > i.
+        # Single-node progressive certification at node i is provably sound ONLY if no parallel/skip branch
+        # carrying perturbation from [mmi..i] bypasses node i (i.e. active_frontier_after(i, mmi) == [i]).
+        self.dag_cut_after: Dict[int, List[int]] = {}
+        self.is_single_node_cut: Dict[int, bool] = {}
         for i in range(self.num_nodes - 1):
-            self.should_prog_cert[i] = (
+            cut = sorted({
+                p
+                for v in range(i + 1, self.num_nodes)
+                for p in model.dep_graph[v]
+                if p <= i
+            })
+            self.dag_cut_after[i] = cut
+            self.is_single_node_cut[i] = (cut == [i])
+
+        # Cost-aware, tightness-aware, AND DAG-cut-sound progressive certification gate per node:
+        self.should_prog_cert: Dict[int, bool] = {}
+        self.should_frontier_cert: Dict[int, bool] = {}
+        for i in range(self.num_nodes - 1):
+            cost_ok = self.rem_flops[i] > self.flops_gate_coeff * self.act_dims[i]
+            tight_ok = (
                 math.isfinite(self.suffix_to_penult[i])
-                and self.suffix_to_penult[i] <= 25.0
-                and self.rem_flops[i] > 12 * self.act_dims[i]
+                and self.suffix_to_penult[i] <= self.lip_threshold
             )
+            self.should_prog_cert[i] = bool(self.is_single_node_cut[i] and tight_ok and cost_ok)
+            cut_tight = (
+                len(self.dag_cut_after[i]) >= 1
+                and all(
+                    u >= 0 and math.isfinite(self.suffix_to_penult.get(u, float("inf")))
+                    and self.suffix_to_penult[u] <= self.lip_threshold
+                    for u in self.dag_cut_after[i]
+                )
+            )
+            self.should_frontier_cert[i] = bool(cut_tight and cost_ok)
+
+    def active_frontier_after(self, node_idx: int, mmi: int) -> List[int]:
+        """Nodes u in dag_cut_after[node_idx] that may carry nonzero perturbation (u >= mmi)."""
+        return [u for u in self.dag_cut_after.get(node_idx, []) if u >= mmi]
 
     @torch.no_grad()
     def compute_normalized_margins(self, orig_logits: torch.Tensor, y_true: torch.Tensor) -> torch.Tensor:

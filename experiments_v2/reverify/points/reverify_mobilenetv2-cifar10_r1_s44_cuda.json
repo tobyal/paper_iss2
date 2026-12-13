@@ -1,0 +1,187 @@
+{
+  "status": "completed",
+  "source_provenance": "fresh_reexecution_replacing_v1_stdout_reconstruction",
+  "model": "mobilenetv2-cifar10",
+  "ratio": 0.01,
+  "ratio_tag": "r1",
+  "seed": 44,
+  "device": "cuda",
+  "num_mutants": 40,
+  "num_classes": 10,
+  "methods": {
+    "Vanilla": {
+      "time_s": 33.36189,
+      "preprocess_s": 0.51477,
+      "speedup": 1.0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "exactness": {
+        "ms_dm_diff": 0.0,
+        "ms_classic_diff": 0.0,
+        "per_mutant_count_diff": 0,
+        "mutant_kill_vector_diff": 0,
+        "class_matrix_diff": 0,
+        "class_fp": 0,
+        "class_fn": 0,
+        "kill_matrix_diff": 0,
+        "kill_fp": 0,
+        "kill_fn": 0,
+        "exact_class_ok": true,
+        "exact_ok": true
+      }
+    },
+    "Mure-Opt": {
+      "time_s": 27.70512,
+      "preprocess_s": 1.15121,
+      "speedup": 1.2042,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "exactness": {
+        "ms_dm_diff": 0.0,
+        "ms_classic_diff": 0.0,
+        "per_mutant_count_diff": 0,
+        "mutant_kill_vector_diff": 0,
+        "class_matrix_diff": 0,
+        "class_fp": 0,
+        "class_fn": 0,
+        "kill_matrix_diff": 0,
+        "kill_fp": 0,
+        "kill_fn": 0,
+        "exact_class_ok": true,
+        "exact_ok": true
+      }
+    },
+    "Mure-Opt+Margin-ES": {
+      "time_s": 13.96061,
+      "preprocess_s": 0.5121,
+      "speedup": 2.3897,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "exactness": {
+        "ms_dm_diff": 0.0,
+        "ms_classic_diff": 0.0,
+        "per_mutant_count_diff": 0,
+        "mutant_kill_vector_diff": 0,
+        "class_matrix_diff": 0,
+        "class_fp": 0,
+        "class_fn": 0,
+        "kill_matrix_diff": null,
+        "kill_fp": null,
+        "kill_fn": null,
+        "exact_class_ok": true,
+        "exact_ok": true
+      }
+    },
+    "SIEVE-Lite": {
+      "time_s": 13.97377,
+      "preprocess_s": 0.6993,
+      "speedup": 2.3875,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "exactness": {
+        "ms_dm_diff": 0.0,
+        "ms_classic_diff": 0.0,
+        "per_mutant_count_diff": 0,
+        "mutant_kill_vector_diff": 0,
+        "class_matrix_diff": 0,
+        "class_fp": 0,
+        "class_fn": 0,
+        "kill_matrix_diff": null,
+        "kill_fp": null,
+        "kill_fn": null,
+        "exact_class_ok": true,
+        "exact_ok": true
+      }
+    },
+    "SIEVE-Score": {
+      "time_s": 14.21925,
+      "preprocess_s": 0.79627,
+      "speedup": 2.3462,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "exactness": {
+        "ms_dm_diff": 0.0,
+        "ms_classic_diff": 0.0,
+        "per_mutant_count_diff": 0,
+        "mutant_kill_vector_diff": 0,
+        "class_matrix_diff": 0,
+        "class_fp": 0,
+        "class_fn": 0,
+        "kill_matrix_diff": null,
+        "kill_fp": null,
+        "kill_fn": null,
+        "exact_class_ok": true,
+        "exact_ok": true
+      }
+    },
+    "SIEVE-Matrix": {
+      "time_s": 90.90984,
+      "preprocess_s": 2.22624,
+      "speedup": 0.367,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "exactness": {
+        "ms_dm_diff": 0.0,
+        "ms_classic_diff": 0.0,
+        "per_mutant_count_diff": 0,
+        "mutant_kill_vector_diff": 0,
+        "class_matrix_diff": 0,
+        "class_fp": 0,
+        "class_fn": 0,
+        "kill_matrix_diff": 0,
+        "kill_fp": 0,
+        "kill_fn": 0,
+        "exact_class_ok": true,
+        "exact_ok": true
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "0a4a3f02405f146d75bc3e9f32877b7287aedbcd",
+      "branch": "exp/v2-audit",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-13T22:05:46.142585+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": true,
+      "cuda_version": "11.8",
+      "cudnn_version": 8700,
+      "device": "cuda",
+      "num_threads": 8,
+      "num_interop_threads": 144,
+      "omp_num_threads": "8",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": false,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_deterministic": true,
+      "cudnn_benchmark": false,
+      "gpu_name": "NVIDIA RTX A6000",
+      "gpu_total_mem_mb": 48541.4,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    }
+  }
+}

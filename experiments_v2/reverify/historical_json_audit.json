@@ -1,0 +1,635 @@
+{
+  "files_scanned": 20,
+  "file_reports": {
+    "audit_pilot2.json": {
+      "type": "dict",
+      "keys": [
+        "fcnn-fmnist",
+        "lenet5-mnist"
+      ]
+    },
+    "bottleneck_audit_all.json": {
+      "type": "dict",
+      "keys": [
+        "fcnn-fmnist",
+        "fcnn-kmnist",
+        "lenet5-mnist",
+        "lenet5-emnist",
+        "mobilenetv2-cifar10",
+        "resnet10-cifar10",
+        "rnn-imdb",
+        "vit-cifar10"
+      ]
+    },
+    "pilot_bench_cpu.json": {
+      "type": "dict",
+      "keys": [
+        "fcnn-fmnist",
+        "lenet5-mnist"
+      ]
+    },
+    "rq1_locked_cpu.json": {
+      "num_rows": 456,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "fcnn-mnist": 48,
+        "fcnn-fmnist": 48,
+        "fcnn-kmnist": 48,
+        "lenet5-mnist": 48,
+        "lenet5-fmnist": 48,
+        "lenet5-emnist": 48,
+        "rnn-imdb": 48,
+        "vit-cifar10": 48,
+        "resnet10-cifar10": 24,
+        "mobilenetv2-cifar10": 48
+      },
+      "ratios": {
+        "FO": 232,
+        "1%": 224
+      },
+      "methods": {
+        "Vanilla": 57,
+        "Mure": 57,
+        "Mure-Opt": 57,
+        "DM#": 57,
+        "BSS": 57,
+        "RMS(30%)": 57,
+        "SIEVE-Matrix": 57,
+        "SIEVE-Score": 57
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 73,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq1_part1a_fcnn_clean.json": {
+      "num_rows": 144,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "fcnn-mnist": 48,
+        "fcnn-fmnist": 48,
+        "fcnn-kmnist": 48
+      },
+      "ratios": {
+        "FO": 72,
+        "1%": 72
+      },
+      "methods": {
+        "Vanilla": 18,
+        "Mure": 18,
+        "Mure-Opt": 18,
+        "DM#": 18,
+        "BSS": 18,
+        "RMS(30%)": 18,
+        "SIEVE-Matrix": 18,
+        "SIEVE-Score": 18
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 18,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq1_part1a_mlplenet.json": {
+      "num_rows": 240,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "fcnn-mnist": 48,
+        "fcnn-fmnist": 48,
+        "fcnn-kmnist": 48,
+        "lenet5-mnist": 48,
+        "lenet5-fmnist": 48
+      },
+      "ratios": {
+        "FO": 120,
+        "1%": 120
+      },
+      "methods": {
+        "Vanilla": 30,
+        "Mure": 30,
+        "Mure-Opt": 30,
+        "DM#": 30,
+        "BSS": 30,
+        "RMS(30%)": 30,
+        "SIEVE-Matrix": 30,
+        "SIEVE-Score": 30
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 30,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq1_part1b_emnist.json": {
+      "num_rows": 48,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "lenet5-emnist": 48
+      },
+      "ratios": {
+        "FO": 24,
+        "1%": 24
+      },
+      "methods": {
+        "Vanilla": 6,
+        "Mure": 6,
+        "Mure-Opt": 6,
+        "DM#": 6,
+        "BSS": 6,
+        "RMS(30%)": 6,
+        "SIEVE-Matrix": 6,
+        "SIEVE-Score": 6
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 6,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq1_part2b_rnn.json": {
+      "num_rows": 48,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "rnn-imdb": 48
+      },
+      "ratios": {
+        "FO": 24,
+        "1%": 24
+      },
+      "methods": {
+        "Vanilla": 6,
+        "Mure": 6,
+        "Mure-Opt": 6,
+        "DM#": 6,
+        "BSS": 6,
+        "RMS(30%)": 6,
+        "SIEVE-Matrix": 6,
+        "SIEVE-Score": 6
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 6,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq1_part2c_vit.json": {
+      "num_rows": 48,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "vit-cifar10": 48
+      },
+      "ratios": {
+        "FO": 24,
+        "1%": 24
+      },
+      "methods": {
+        "Vanilla": 6,
+        "Mure": 6,
+        "Mure-Opt": 6,
+        "DM#": 6,
+        "BSS": 6,
+        "RMS(30%)": 6,
+        "SIEVE-Matrix": 6,
+        "SIEVE-Score": 6
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 6,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq1_part3_resnet_r1_s42.json": {
+      "num_rows": 8,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "resnet10-cifar10": 8
+      },
+      "ratios": {
+        "1%": 8
+      },
+      "methods": {
+        "Vanilla": 1,
+        "Mure": 1,
+        "Mure-Opt": 1,
+        "DM#": 1,
+        "BSS": 1,
+        "RMS(30%)": 1,
+        "SIEVE-Matrix": 1,
+        "SIEVE-Score": 1
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 1,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq2_part2_scaling.json": {
+      "num_rows": 216,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "fcnn-kmnist": 72,
+        "lenet5-mnist": 72,
+        "lenet5-fmnist": 72
+      },
+      "ratios": {
+        "FO": 54,
+        "1%": 54,
+        "3%": 54,
+        "5%": 54
+      },
+      "methods": {
+        "Vanilla": 36,
+        "Mure": 36,
+        "Mure-Opt": 36,
+        "DM#": 12,
+        "BSS": 12,
+        "RMS(30%)": 12,
+        "SIEVE-Matrix": 36,
+        "SIEVE-Score": 36
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 12,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq2_scaling_cpu.json": {
+      "num_rows": 432,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "fcnn-kmnist": 72,
+        "lenet5-mnist": 72,
+        "lenet5-fmnist": 72,
+        "fcnn-fmnist": 72,
+        "rnn-imdb": 72,
+        "vit-cifar10": 72
+      },
+      "ratios": {
+        "FO": 108,
+        "1%": 108,
+        "3%": 108,
+        "5%": 108
+      },
+      "methods": {
+        "Vanilla": 72,
+        "Mure": 72,
+        "Mure-Opt": 72,
+        "DM#": 24,
+        "BSS": 24,
+        "RMS(30%)": 24,
+        "SIEVE-Matrix": 72,
+        "SIEVE-Score": 72
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 48,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq3_ablation_cpu.json": {
+      "num_rows": 264,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "fcnn-fmnist": 48,
+        "lenet5-mnist": 48,
+        "vit-cifar10": 48,
+        "lenet5-emnist": 48,
+        "rnn-imdb": 48,
+        "mobilenetv2-cifar10": 24
+      },
+      "ratios": {
+        "FO": 88,
+        "1%": 88,
+        "3%": 88
+      },
+      "methods": {
+        "Vanilla": 33,
+        "A1:+DeadPrune": 33,
+        "A2:+PrefixMemo": 33,
+        "A3:+SparseDelta": 33,
+        "A4:SIEVE-Matrix": 33,
+        "A4b:+MLCert(Neg)": 33,
+        "A5r:+RandWaves": 33,
+        "A5:SIEVE-Score": 33
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 0,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq3_part1_abl.json": {
+      "num_rows": 144,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "fcnn-fmnist": 48,
+        "lenet5-mnist": 48,
+        "vit-cifar10": 48
+      },
+      "ratios": {
+        "FO": 48,
+        "1%": 48,
+        "3%": 48
+      },
+      "methods": {
+        "Vanilla": 18,
+        "A1:+DeadPrune": 18,
+        "A2:+PrefixMemo": 18,
+        "A3:+SparseDelta": 18,
+        "A4:SIEVE-Matrix": 18,
+        "A4b:+MLCert(Neg)": 18,
+        "A5r:+RandWaves": 18,
+        "A5:SIEVE-Score": 18
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 0,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq3_part1_mlplenet.json": {
+      "num_rows": 96,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "fcnn-fmnist": 48,
+        "lenet5-mnist": 48
+      },
+      "ratios": {
+        "FO": 32,
+        "1%": 32,
+        "3%": 32
+      },
+      "methods": {
+        "Vanilla": 12,
+        "A1:+DeadPrune": 12,
+        "A2:+PrefixMemo": 12,
+        "A3:+SparseDelta": 12,
+        "A4:SIEVE-Matrix": 12,
+        "A4b:+MLCert(Neg)": 12,
+        "A5r:+RandWaves": 12,
+        "A5:SIEVE-Score": 12
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 0,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq3_part2_abl.json": {
+      "num_rows": 96,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "lenet5-emnist": 48,
+        "rnn-imdb": 48
+      },
+      "ratios": {
+        "FO": 32,
+        "1%": 32,
+        "3%": 32
+      },
+      "methods": {
+        "Vanilla": 12,
+        "A1:+DeadPrune": 12,
+        "A2:+PrefixMemo": 12,
+        "A3:+SparseDelta": 12,
+        "A4:SIEVE-Matrix": 12,
+        "A4b:+MLCert(Neg)": 12,
+        "A5r:+RandWaves": 12,
+        "A5:SIEVE-Score": 12
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 0,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq3_part3_mob_abl.json": {
+      "num_rows": 24,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "mobilenetv2-cifar10": 24
+      },
+      "ratios": {
+        "FO": 8,
+        "1%": 8,
+        "3%": 8
+      },
+      "methods": {
+        "Vanilla": 3,
+        "A1:+DeadPrune": 3,
+        "A2:+PrefixMemo": 3,
+        "A3:+SparseDelta": 3,
+        "A4:SIEVE-Matrix": 3,
+        "A4b:+MLCert(Neg)": 3,
+        "A5r:+RandWaves": 3,
+        "A5:SIEVE-Score": 3
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 0,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "rq4_gpu.json": {
+      "num_rows": 160,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "lenet5-emnist": 32,
+        "mobilenetv2-cifar10": 32,
+        "resnet10-cifar10": 32,
+        "rnn-imdb": 32,
+        "vit-cifar10": 32
+      },
+      "ratios": {
+        "FO": 80,
+        "1%": 80
+      },
+      "methods": {
+        "Vanilla": 20,
+        "Mure": 20,
+        "Mure-Opt": 20,
+        "DM#": 20,
+        "BSS": 20,
+        "RMS(30%)": 20,
+        "SIEVE-Matrix": 20,
+        "SIEVE-Score": 20
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 0,
+      "sentinel_neg1_per_mut_kc_diff": 20,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": [
+        {
+          "key": [
+            "lenet5-emnist",
+            "FO",
+            42,
+            "cuda",
+            "SIEVE-Matrix"
+          ],
+          "val": 1
+        },
+        {
+          "key": [
+            "mobilenetv2-cifar10",
+            "FO",
+            42,
+            "cuda",
+            "SIEVE-Matrix"
+          ],
+          "val": 3
+        },
+        {
+          "key": [
+            "mobilenetv2-cifar10",
+            "1%",
+            42,
+            "cuda",
+            "SIEVE-Matrix"
+          ],
+          "val": 6
+        },
+        {
+          "key": [
+            "mobilenetv2-cifar10",
+            "1%",
+            43,
+            "cuda",
+            "SIEVE-Matrix"
+          ],
+          "val": 8
+        },
+        {
+          "key": [
+            "resnet10-cifar10",
+            "1%",
+            43,
+            "cuda",
+            "SIEVE-Matrix"
+          ],
+          "val": 1
+        }
+      ]
+    },
+    "rq5_memory_audit.json": {
+      "num_rows": 10,
+      "duplicate_keys_count": 0,
+      "duplicate_keys_sample": [],
+      "models": {
+        "fcnn-mnist": 1,
+        "fcnn-fmnist": 1,
+        "fcnn-kmnist": 1,
+        "lenet5-mnist": 1,
+        "lenet5-fmnist": 1,
+        "lenet5-emnist": 1,
+        "mobilenetv2-cifar10": 1,
+        "resnet10-cifar10": 1,
+        "rnn-imdb": 1,
+        "vit-cifar10": 1
+      },
+      "ratios": {
+        "null": 10
+      },
+      "methods": {
+        "null": 10
+      },
+      "has_class_matrix_diff_field": 0,
+      "missing_per_mut_kc_diff": 10,
+      "sentinel_neg1_per_mut_kc_diff": 0,
+      "nonzero_lossless_pm_diff": [],
+      "nonzero_kill_matrix_diff": []
+    },
+    "statistical_summary.json": {
+      "type": "dict",
+      "keys": [
+        "rq1_locked_cpu.json",
+        "rq2_scaling_cpu.json",
+        "rq3_ablation_cpu.json",
+        "rq4_gpu.json"
+      ]
+    }
+  },
+  "known_reconstructed_points_in_v1": {
+    "rq1_stdout_reconstructed_count": 8,
+    "rq1_points": [
+      [
+        "mobilenetv2-cifar10",
+        "FO",
+        42
+      ],
+      [
+        "mobilenetv2-cifar10",
+        "FO",
+        43
+      ],
+      [
+        "mobilenetv2-cifar10",
+        "FO",
+        44
+      ],
+      [
+        "mobilenetv2-cifar10",
+        "1%",
+        42
+      ],
+      [
+        "mobilenetv2-cifar10",
+        "1%",
+        43
+      ],
+      [
+        "mobilenetv2-cifar10",
+        "1%",
+        44
+      ],
+      [
+        "resnet10-cifar10",
+        "FO",
+        43
+      ],
+      [
+        "resnet10-cifar10",
+        "FO",
+        44
+      ]
+    ],
+    "rq2_stdout_reconstructed_count": 36,
+    "rq2_models": [
+      "fcnn-fmnist",
+      "rnn-imdb",
+      "vit-cifar10"
+    ],
+    "rq2_ratios": [
+      "FO",
+      "1%",
+      "3%",
+      "5%"
+    ],
+    "rq2_seeds": [
+      42,
+      43,
+      44
+    ],
+    "v1_merge_defects": [
+      "per_mut_kc_diff was inferred as 0 from stdout L=0.00% rather than verified from exact D matrix",
+      "Vanilla MS_DM was used to backfill unlogged SIEVE-Score MS_DM when L=0.00%",
+      "Full class_kill_matrix [M, C] identity was never checked in v1 (only per-mutant killed class count)"
+    ]
+  }
+}

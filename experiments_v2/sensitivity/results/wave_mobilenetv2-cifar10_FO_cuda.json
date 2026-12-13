@@ -1,0 +1,266 @@
+{
+  "model": "mobilenetv2-cifar10",
+  "ratio": 0.0,
+  "ratio_tag": "FO",
+  "device": "cuda",
+  "vanilla_time_s": 13.96644220687449,
+  "ms_dm": 0.9075,
+  "rows": [
+    {
+      "schedule": "Fixed_1",
+      "fast_waves": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "tail_mid_wave": 0,
+      "time_s": 8.02118,
+      "preprocess_s": 0.53676,
+      "speedup": 1.7412,
+      "wave_inputs_evaluated": 33975,
+      "phase_a_killed": 350,
+      "phase_b_entered": 50,
+      "exact_ok": true
+    },
+    {
+      "schedule": "Fixed_2",
+      "fast_waves": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "tail_mid_wave": 0,
+      "time_s": 5.82399,
+      "preprocess_s": 0.50493,
+      "speedup": 2.3981,
+      "wave_inputs_evaluated": 33244,
+      "phase_a_killed": 356,
+      "phase_b_entered": 44,
+      "exact_ok": true
+    },
+    {
+      "schedule": "Fixed_4",
+      "fast_waves": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "tail_mid_wave": 0,
+      "time_s": 5.38033,
+      "preprocess_s": 0.53673,
+      "speedup": 2.5958,
+      "wave_inputs_evaluated": 33582,
+      "phase_a_killed": 360,
+      "phase_b_entered": 40,
+      "exact_ok": true
+    },
+    {
+      "schedule": "Fixed_8",
+      "fast_waves": [
+        8,
+        8,
+        8
+      ],
+      "tail_mid_wave": 0,
+      "time_s": 4.62918,
+      "preprocess_s": 0.51483,
+      "speedup": 3.017,
+      "wave_inputs_evaluated": 34914,
+      "phase_a_killed": 361,
+      "phase_b_entered": 39,
+      "exact_ok": true
+    },
+    {
+      "schedule": "Fixed_16",
+      "fast_waves": [
+        16,
+        16
+      ],
+      "tail_mid_wave": 0,
+      "time_s": 4.2228,
+      "preprocess_s": 0.42321,
+      "speedup": 3.3074,
+      "wave_inputs_evaluated": 37498,
+      "phase_a_killed": 361,
+      "phase_b_entered": 39,
+      "exact_ok": true
+    },
+    {
+      "schedule": "Fixed_28",
+      "fast_waves": [
+        28
+      ],
+      "tail_mid_wave": 0,
+      "time_s": 4.6618,
+      "preprocess_s": 0.43841,
+      "speedup": 2.9959,
+      "wave_inputs_evaluated": 41814,
+      "phase_a_killed": 361,
+      "phase_b_entered": 39,
+      "exact_ok": true
+    },
+    {
+      "schedule": "Fixed_32",
+      "fast_waves": [
+        32
+      ],
+      "tail_mid_wave": 0,
+      "time_s": 4.04342,
+      "preprocess_s": 0.51035,
+      "speedup": 3.4541,
+      "wave_inputs_evaluated": 43274,
+      "phase_a_killed": 361,
+      "phase_b_entered": 39,
+      "exact_ok": true
+    },
+    {
+      "schedule": "Fixed_64",
+      "fast_waves": [
+        64
+      ],
+      "tail_mid_wave": 0,
+      "time_s": 4.70343,
+      "preprocess_s": 0.51083,
+      "speedup": 2.9694,
+      "wave_inputs_evaluated": 54890,
+      "phase_a_killed": 362,
+      "phase_b_entered": 38,
+      "exact_ok": true
+    },
+    {
+      "schedule": "Fixed_128",
+      "fast_waves": [
+        128
+      ],
+      "tail_mid_wave": 0,
+      "time_s": 6.66548,
+      "preprocess_s": 0.51257,
+      "speedup": 2.0953,
+      "wave_inputs_evaluated": 77930,
+      "phase_a_killed": 362,
+      "phase_b_entered": 38,
+      "exact_ok": true
+    },
+    {
+      "schedule": "Fixed_256",
+      "fast_waves": [
+        256
+      ],
+      "tail_mid_wave": 0,
+      "time_s": 8.10282,
+      "preprocess_s": 0.40776,
+      "speedup": 1.7237,
+      "wave_inputs_evaluated": 124266,
+      "phase_a_killed": 363,
+      "phase_b_entered": 37,
+      "exact_ok": true
+    },
+    {
+      "schedule": "Geom_1_2_4_8_16",
+      "fast_waves": [
+        1,
+        2,
+        4,
+        8,
+        16
+      ],
+      "tail_mid_wave": 64,
+      "time_s": 5.50587,
+      "preprocess_s": 0.47668,
+      "speedup": 2.5366,
+      "wave_inputs_evaluated": 32639,
+      "phase_a_killed": 361,
+      "phase_b_entered": 39,
+      "exact_ok": true
+    },
+    {
+      "schedule": "Default_2_6_20",
+      "fast_waves": [
+        2,
+        6,
+        20
+      ],
+      "tail_mid_wave": 96,
+      "time_s": 5.2974,
+      "preprocess_s": 0.50514,
+      "speedup": 2.6365,
+      "wave_inputs_evaluated": 33402,
+      "phase_a_killed": 361,
+      "phase_b_entered": 39,
+      "exact_ok": true
+    },
+    {
+      "schedule": "Wide_4_12_32",
+      "fast_waves": [
+        4,
+        12,
+        32
+      ],
+      "tail_mid_wave": 128,
+      "time_s": 5.24617,
+      "preprocess_s": 0.47566,
+      "speedup": 2.6622,
+      "wave_inputs_evaluated": 33554,
+      "phase_a_killed": 362,
+      "phase_b_entered": 38,
+      "exact_ok": true
+    }
+  ],
+  "provenance": {
+    "git": {
+      "commit": "0a4a3f02405f146d75bc3e9f32877b7287aedbcd",
+      "branch": "exp/v2-audit",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-13T22:38:50.505782+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": true,
+      "cuda_version": "11.8",
+      "cudnn_version": 8700,
+      "device": "cuda",
+      "num_threads": 8,
+      "num_interop_threads": 144,
+      "omp_num_threads": "8",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": false,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_deterministic": true,
+      "cudnn_benchmark": false,
+      "gpu_name": "NVIDIA RTX A6000",
+      "gpu_total_mem_mb": 48541.4,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    }
+  }
+}

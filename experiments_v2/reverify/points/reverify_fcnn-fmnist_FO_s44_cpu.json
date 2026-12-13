@@ -1,0 +1,185 @@
+{
+  "status": "completed",
+  "source_provenance": "fresh_reexecution_replacing_v1_stdout_reconstruction",
+  "model": "fcnn-fmnist",
+  "ratio": 0.0,
+  "ratio_tag": "FO",
+  "seed": 44,
+  "device": "cpu",
+  "num_mutants": 80,
+  "num_classes": 10,
+  "methods": {
+    "Vanilla": {
+      "time_s": 1.13958,
+      "preprocess_s": 0.0153,
+      "speedup": 1.0,
+      "ms_dm": 0.70125,
+      "ms_classic": 0.9375,
+      "exactness": {
+        "ms_dm_diff": 0.0,
+        "ms_classic_diff": 0.0,
+        "per_mutant_count_diff": 0,
+        "mutant_kill_vector_diff": 0,
+        "class_matrix_diff": 0,
+        "class_fp": 0,
+        "class_fn": 0,
+        "kill_matrix_diff": 0,
+        "kill_fp": 0,
+        "kill_fn": 0,
+        "exact_class_ok": true,
+        "exact_ok": true
+      }
+    },
+    "Mure-Opt": {
+      "time_s": 0.69496,
+      "preprocess_s": 0.01679,
+      "speedup": 1.6398,
+      "ms_dm": 0.70125,
+      "ms_classic": 0.9375,
+      "exactness": {
+        "ms_dm_diff": 0.0,
+        "ms_classic_diff": 0.0,
+        "per_mutant_count_diff": 0,
+        "mutant_kill_vector_diff": 0,
+        "class_matrix_diff": 0,
+        "class_fp": 0,
+        "class_fn": 0,
+        "kill_matrix_diff": 0,
+        "kill_fp": 0,
+        "kill_fn": 0,
+        "exact_class_ok": true,
+        "exact_ok": true
+      }
+    },
+    "Mure-Opt+Margin-ES": {
+      "time_s": 0.54413,
+      "preprocess_s": 0.03327,
+      "speedup": 2.0943,
+      "ms_dm": 0.70125,
+      "ms_classic": 0.9375,
+      "exactness": {
+        "ms_dm_diff": 0.0,
+        "ms_classic_diff": 0.0,
+        "per_mutant_count_diff": 0,
+        "mutant_kill_vector_diff": 0,
+        "class_matrix_diff": 0,
+        "class_fp": 0,
+        "class_fn": 0,
+        "kill_matrix_diff": null,
+        "kill_fp": null,
+        "kill_fn": null,
+        "exact_class_ok": true,
+        "exact_ok": true
+      }
+    },
+    "SIEVE-Lite": {
+      "time_s": 0.3515,
+      "preprocess_s": 0.02637,
+      "speedup": 3.2421,
+      "ms_dm": 0.70125,
+      "ms_classic": 0.9375,
+      "exactness": {
+        "ms_dm_diff": 0.0,
+        "ms_classic_diff": 0.0,
+        "per_mutant_count_diff": 0,
+        "mutant_kill_vector_diff": 0,
+        "class_matrix_diff": 0,
+        "class_fp": 0,
+        "class_fn": 0,
+        "kill_matrix_diff": null,
+        "kill_fp": null,
+        "kill_fn": null,
+        "exact_class_ok": true,
+        "exact_ok": true
+      }
+    },
+    "SIEVE-Score": {
+      "time_s": 0.47101,
+      "preprocess_s": 0.05266,
+      "speedup": 2.4194,
+      "ms_dm": 0.70125,
+      "ms_classic": 0.9375,
+      "exactness": {
+        "ms_dm_diff": 0.0,
+        "ms_classic_diff": 0.0,
+        "per_mutant_count_diff": 0,
+        "mutant_kill_vector_diff": 0,
+        "class_matrix_diff": 0,
+        "class_fp": 0,
+        "class_fn": 0,
+        "kill_matrix_diff": null,
+        "kill_fp": null,
+        "kill_fn": null,
+        "exact_class_ok": true,
+        "exact_ok": true
+      }
+    },
+    "SIEVE-Matrix": {
+      "time_s": 1.09531,
+      "preprocess_s": 0.02986,
+      "speedup": 1.0404,
+      "ms_dm": 0.70125,
+      "ms_classic": 0.9375,
+      "exactness": {
+        "ms_dm_diff": 0.0,
+        "ms_classic_diff": 0.0,
+        "per_mutant_count_diff": 0,
+        "mutant_kill_vector_diff": 0,
+        "class_matrix_diff": 0,
+        "class_fp": 0,
+        "class_fn": 0,
+        "kill_matrix_diff": 0,
+        "kill_fp": 0,
+        "kill_fn": 0,
+        "exact_class_ok": true,
+        "exact_ok": true
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "0a4a3f02405f146d75bc3e9f32877b7287aedbcd",
+      "branch": "exp/v2-audit",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-13T20:35:30.486417+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": true,
+      "cuda_version": "11.8",
+      "cudnn_version": 8700,
+      "device": "cpu",
+      "num_threads": 8,
+      "num_interop_threads": 144,
+      "omp_num_threads": "8",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": true,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_deterministic": false,
+      "cudnn_benchmark": false,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    }
+  }
+}

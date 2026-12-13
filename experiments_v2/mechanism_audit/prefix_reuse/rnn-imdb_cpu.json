@@ -1,0 +1,426 @@
+{
+  "model": "rnn-imdb",
+  "device": "cpu",
+  "orig_acc": 0.83144,
+  "total_mutable_units": 130,
+  "mutable_nodes": [
+    {
+      "node_idx": 1,
+      "kind": "lstm",
+      "units": 64
+    },
+    {
+      "node_idx": 2,
+      "kind": "lstm",
+      "units": 64
+    },
+    {
+      "node_idx": 3,
+      "kind": "linear",
+      "units": 2
+    }
+  ],
+  "full_lat_ms": 38.5298,
+  "total_flops": 128.0,
+  "node_stats": {
+    "1": {
+      "mmi": 1,
+      "boundary_K": [
+        0
+      ],
+      "node_reuse_frac": 0.25,
+      "flops_reuse_frac": 0.0,
+      "latency_reuse_frac": 0.0089,
+      "full_lat_ms": 38.5298,
+      "suffix_lat_ms": 38.1875,
+      "d2h_ms": 0.0,
+      "h2d_ms": 0.0,
+      "cache_bytes_per_sample": 40960,
+      "cache_mb_10k": 390.62
+    },
+    "2": {
+      "mmi": 2,
+      "boundary_K": [
+        1
+      ],
+      "node_reuse_frac": 0.5,
+      "flops_reuse_frac": 0.0,
+      "latency_reuse_frac": 0.6062,
+      "full_lat_ms": 38.5298,
+      "suffix_lat_ms": 15.1719,
+      "d2h_ms": 0.0,
+      "h2d_ms": 0.0,
+      "cache_bytes_per_sample": 20480,
+      "cache_mb_10k": 195.31
+    },
+    "3": {
+      "mmi": 3,
+      "boundary_K": [
+        2
+      ],
+      "node_reuse_frac": 0.75,
+      "flops_reuse_frac": 0.0,
+      "latency_reuse_frac": 0.9974,
+      "full_lat_ms": 38.5298,
+      "suffix_lat_ms": 0.1013,
+      "d2h_ms": 0.0,
+      "h2d_ms": 0.0,
+      "cache_bytes_per_sample": 256,
+      "cache_mb_10k": 2.44
+    }
+  },
+  "ratios": [
+    {
+      "ratio": 0.0,
+      "ratio_tag": "FO",
+      "sample_size_units": 1,
+      "total_mutable_units": 130,
+      "theoretical_first_layer_hit": 0.4923,
+      "theoretical_mmi_dist": {
+        "1": 0.4923,
+        "2": 0.4923,
+        "3": 0.0154
+      },
+      "overall_acceptance_rate": 0.9917,
+      "per_op_acceptance_rate": {
+        "gf": 1.0,
+        "ws": 1.0,
+        "nai": 0.9667,
+        "neb": 1.0
+      },
+      "pre_filter": {
+        "count": 120,
+        "first_layer_hit_rate": 0.6667,
+        "mean_mmi": 1.367,
+        "mmi_dist": {
+          "1": 0.6667,
+          "2": 0.3,
+          "3": 0.0333
+        },
+        "node_weighted_prefix_reuse": 0.3417,
+        "flops_weighted_prefix_reuse": 0.0,
+        "latency_weighted_prefix_reuse": 0.221,
+        "mean_cache_mb_10k": 319.09
+      },
+      "post_filter": {
+        "count": 119,
+        "first_layer_hit_rate": 0.6723,
+        "mean_mmi": 1.353,
+        "mmi_dist": {
+          "1": 0.6723,
+          "2": 0.3025,
+          "3": 0.0252
+        },
+        "node_weighted_prefix_reuse": 0.3382,
+        "flops_weighted_prefix_reuse": 0.0,
+        "latency_weighted_prefix_reuse": 0.2145,
+        "mean_cache_mb_10k": 321.75
+      },
+      "pre_mean_mut_layers": 1.0,
+      "post_mean_mut_layers": 1.0,
+      "pre_mean_mut_params": 675.5,
+      "post_mean_mut_params": 680.6
+    },
+    {
+      "ratio": 0.005,
+      "ratio_tag": "0.5%",
+      "sample_size_units": 1,
+      "total_mutable_units": 130,
+      "theoretical_first_layer_hit": 0.4923,
+      "theoretical_mmi_dist": {
+        "1": 0.4923,
+        "2": 0.4923,
+        "3": 0.0154
+      },
+      "overall_acceptance_rate": 0.9917,
+      "per_op_acceptance_rate": {
+        "gf": 1.0,
+        "ws": 1.0,
+        "nai": 0.9667,
+        "neb": 1.0
+      },
+      "pre_filter": {
+        "count": 120,
+        "first_layer_hit_rate": 0.6667,
+        "mean_mmi": 1.367,
+        "mmi_dist": {
+          "1": 0.6667,
+          "2": 0.3,
+          "3": 0.0333
+        },
+        "node_weighted_prefix_reuse": 0.3417,
+        "flops_weighted_prefix_reuse": 0.0,
+        "latency_weighted_prefix_reuse": 0.221,
+        "mean_cache_mb_10k": 319.09
+      },
+      "post_filter": {
+        "count": 119,
+        "first_layer_hit_rate": 0.6723,
+        "mean_mmi": 1.353,
+        "mmi_dist": {
+          "1": 0.6723,
+          "2": 0.3025,
+          "3": 0.0252
+        },
+        "node_weighted_prefix_reuse": 0.3382,
+        "flops_weighted_prefix_reuse": 0.0,
+        "latency_weighted_prefix_reuse": 0.2145,
+        "mean_cache_mb_10k": 321.75
+      },
+      "pre_mean_mut_layers": 1.0,
+      "post_mean_mut_layers": 1.0,
+      "pre_mean_mut_params": 675.5,
+      "post_mean_mut_params": 680.6
+    },
+    {
+      "ratio": 0.01,
+      "ratio_tag": "1.0%",
+      "sample_size_units": 1,
+      "total_mutable_units": 130,
+      "theoretical_first_layer_hit": 0.4923,
+      "theoretical_mmi_dist": {
+        "1": 0.4923,
+        "2": 0.4923,
+        "3": 0.0154
+      },
+      "overall_acceptance_rate": 0.9917,
+      "per_op_acceptance_rate": {
+        "gf": 1.0,
+        "ws": 1.0,
+        "nai": 0.9667,
+        "neb": 1.0
+      },
+      "pre_filter": {
+        "count": 120,
+        "first_layer_hit_rate": 0.6667,
+        "mean_mmi": 1.367,
+        "mmi_dist": {
+          "1": 0.6667,
+          "2": 0.3,
+          "3": 0.0333
+        },
+        "node_weighted_prefix_reuse": 0.3417,
+        "flops_weighted_prefix_reuse": 0.0,
+        "latency_weighted_prefix_reuse": 0.221,
+        "mean_cache_mb_10k": 319.09
+      },
+      "post_filter": {
+        "count": 119,
+        "first_layer_hit_rate": 0.6723,
+        "mean_mmi": 1.353,
+        "mmi_dist": {
+          "1": 0.6723,
+          "2": 0.3025,
+          "3": 0.0252
+        },
+        "node_weighted_prefix_reuse": 0.3382,
+        "flops_weighted_prefix_reuse": 0.0,
+        "latency_weighted_prefix_reuse": 0.2145,
+        "mean_cache_mb_10k": 321.75
+      },
+      "pre_mean_mut_layers": 1.0,
+      "post_mean_mut_layers": 1.0,
+      "pre_mean_mut_params": 675.5,
+      "post_mean_mut_params": 680.6
+    },
+    {
+      "ratio": 0.02,
+      "ratio_tag": "2.0%",
+      "sample_size_units": 2,
+      "total_mutable_units": 130,
+      "theoretical_first_layer_hit": 0.7442,
+      "theoretical_mmi_dist": {
+        "1": 0.7442,
+        "2": 0.2557,
+        "3": 0.0001
+      },
+      "overall_acceptance_rate": 0.9917,
+      "per_op_acceptance_rate": {
+        "gf": 1.0,
+        "ws": 1.0,
+        "nai": 0.9667,
+        "neb": 1.0
+      },
+      "pre_filter": {
+        "count": 120,
+        "first_layer_hit_rate": 0.8667,
+        "mean_mmi": 1.133,
+        "mmi_dist": {
+          "1": 0.8667,
+          "2": 0.1333,
+          "3": 0.0
+        },
+        "node_weighted_prefix_reuse": 0.2833,
+        "flops_weighted_prefix_reuse": 0.0,
+        "latency_weighted_prefix_reuse": 0.0885,
+        "mean_cache_mb_10k": 364.58
+      },
+      "post_filter": {
+        "count": 119,
+        "first_layer_hit_rate": 0.8655,
+        "mean_mmi": 1.134,
+        "mmi_dist": {
+          "1": 0.8655,
+          "2": 0.1345,
+          "3": 0.0
+        },
+        "node_weighted_prefix_reuse": 0.2836,
+        "flops_weighted_prefix_reuse": 0.0,
+        "latency_weighted_prefix_reuse": 0.0892,
+        "mean_cache_mb_10k": 364.36
+      },
+      "pre_mean_mut_layers": 1.6,
+      "post_mean_mut_layers": 1.597,
+      "pre_mean_mut_params": 1315.0,
+      "post_mean_mut_params": 1318.9
+    },
+    {
+      "ratio": 0.03,
+      "ratio_tag": "3.0%",
+      "sample_size_units": 3,
+      "total_mutable_units": 130,
+      "theoretical_first_layer_hit": 0.8721,
+      "theoretical_mmi_dist": {
+        "1": 0.8721,
+        "2": 0.1279,
+        "3": 0.0
+      },
+      "overall_acceptance_rate": 0.9833,
+      "per_op_acceptance_rate": {
+        "gf": 0.9667,
+        "ws": 1.0,
+        "nai": 0.9667,
+        "neb": 1.0
+      },
+      "pre_filter": {
+        "count": 120,
+        "first_layer_hit_rate": 0.8667,
+        "mean_mmi": 1.133,
+        "mmi_dist": {
+          "1": 0.8667,
+          "2": 0.1333,
+          "3": 0.0
+        },
+        "node_weighted_prefix_reuse": 0.2833,
+        "flops_weighted_prefix_reuse": 0.0,
+        "latency_weighted_prefix_reuse": 0.0885,
+        "mean_cache_mb_10k": 364.58
+      },
+      "post_filter": {
+        "count": 118,
+        "first_layer_hit_rate": 0.8729,
+        "mean_mmi": 1.127,
+        "mmi_dist": {
+          "1": 0.8729,
+          "2": 0.1271,
+          "3": 0.0
+        },
+        "node_weighted_prefix_reuse": 0.2818,
+        "flops_weighted_prefix_reuse": 0.0,
+        "latency_weighted_prefix_reuse": 0.0848,
+        "mean_cache_mb_10k": 365.79
+      },
+      "pre_mean_mut_layers": 1.7,
+      "post_mean_mut_layers": 1.703,
+      "pre_mean_mut_params": 1954.4,
+      "post_mean_mut_params": 1960.6
+    },
+    {
+      "ratio": 0.05,
+      "ratio_tag": "5.0%",
+      "sample_size_units": 6,
+      "total_mutable_units": 130,
+      "theoretical_first_layer_hit": 0.9848,
+      "theoretical_mmi_dist": {
+        "1": 0.9848,
+        "2": 0.0152,
+        "3": 0.0
+      },
+      "overall_acceptance_rate": 0.9583,
+      "per_op_acceptance_rate": {
+        "gf": 0.9,
+        "ws": 1.0,
+        "nai": 0.9333,
+        "neb": 1.0
+      },
+      "pre_filter": {
+        "count": 120,
+        "first_layer_hit_rate": 1.0,
+        "mean_mmi": 1.0,
+        "mmi_dist": {
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "node_weighted_prefix_reuse": 0.25,
+        "flops_weighted_prefix_reuse": 0.0,
+        "latency_weighted_prefix_reuse": 0.0089,
+        "mean_cache_mb_10k": 390.62
+      },
+      "post_filter": {
+        "count": 115,
+        "first_layer_hit_rate": 1.0,
+        "mean_mmi": 1.0,
+        "mmi_dist": {
+          "1": 1.0,
+          "2": 0.0,
+          "3": 0.0
+        },
+        "node_weighted_prefix_reuse": 0.25,
+        "flops_weighted_prefix_reuse": 0.0,
+        "latency_weighted_prefix_reuse": 0.0089,
+        "mean_cache_mb_10k": 390.62
+      },
+      "pre_mean_mut_layers": 2.1,
+      "post_mean_mut_layers": 2.087,
+      "pre_mean_mut_params": 3919.3,
+      "post_mean_mut_params": 3915.2
+    }
+  ],
+  "provenance": {
+    "git": {
+      "commit": "0a4a3f02405f146d75bc3e9f32877b7287aedbcd",
+      "branch": "exp/v2-audit",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-13T20:46:30.635899+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": true,
+      "cuda_version": "11.8",
+      "cudnn_version": 8700,
+      "device": "cpu",
+      "num_threads": 8,
+      "num_interop_threads": 144,
+      "omp_num_threads": "8",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": true,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_deterministic": false,
+      "cudnn_benchmark": false,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    }
+  }
+}

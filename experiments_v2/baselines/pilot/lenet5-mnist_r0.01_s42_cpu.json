@@ -1,0 +1,1009 @@
+{
+  "status": "completed",
+  "config": {
+    "model": "lenet5-mnist",
+    "ratio": 0.01,
+    "ratio_tag": "r0.01",
+    "seed": 42,
+    "device": "cpu",
+    "batch_size": 512,
+    "num_mutants": 80,
+    "num_inputs": 10000,
+    "num_classes": 10,
+    "orig_acc": 0.9909,
+    "reps": 1
+  },
+  "provenance": {
+    "git": {
+      "commit": "0a4a3f02405f146d75bc3e9f32877b7287aedbcd",
+      "branch": "exp/v2-audit",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-13T20:23:57.931213+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": true,
+      "cuda_version": "11.8",
+      "cudnn_version": 8700,
+      "device": "cpu",
+      "num_threads": 8,
+      "num_interop_threads": 144,
+      "omp_num_threads": "8",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": true,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_deterministic": false,
+      "cudnn_benchmark": false,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    },
+    "checkpoint_sha256": "b0643496f9cd0ee8cd10da5ffa7f580a1c03448b88dc1c019fa3e052220f23e2",
+    "mutants_sha256": "18374ea64c256ae3e02221ad1ea8be6f6abdd62ad2c51d34a464cb952e7a0c9d",
+    "dataset_sha256": "1b476e10b920367dbb754579e282ecc32a57d86770190a78b8527bb57f6ff17c",
+    "mutant_meta": {
+      "gf": 19,
+      "ws": 20,
+      "nai": 20,
+      "neb": 21
+    }
+  },
+  "summary": {
+    "Vanilla": {
+      "mean_time_s": 7.006455738097429,
+      "median_time_s": 7.006455738097429,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.15326899848878384,
+      "speedup_vs_vanilla": 1.0,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": 0,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": null
+    },
+    "Mure": {
+      "mean_time_s": 1.876578887924552,
+      "median_time_s": 1.876578887924552,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.13876028172671795,
+      "speedup_vs_vanilla": 3.7336324005256123,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": 0,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": null
+    },
+    "Mure-Opt": {
+      "mean_time_s": 1.9520236048847437,
+      "median_time_s": 1.9520236048847437,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.09768972359597683,
+      "speedup_vs_vanilla": 3.5893294120852204,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": 0,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": null
+    },
+    "SIEVE-Matrix": {
+      "mean_time_s": 1.759568816050887,
+      "median_time_s": 1.759568816050887,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.16598529182374477,
+      "speedup_vs_vanilla": 3.9819162934601593,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": 0,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": null
+    },
+    "Vanilla-Score": {
+      "mean_time_s": 7.462270937860012,
+      "median_time_s": 7.462270937860012,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.15850244648754597,
+      "speedup_vs_vanilla": 0.9389173612753735,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": null
+    },
+    "Vanilla+Dead": {
+      "mean_time_s": 7.063747776672244,
+      "median_time_s": 7.063747776672244,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.08539743535220623,
+      "speedup_vs_vanilla": 0.9918892859164622,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": 792720
+    },
+    "Vanilla+Random-ES": {
+      "mean_time_s": 5.380329839885235,
+      "median_time_s": 5.380329839885235,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.13873985223472118,
+      "speedup_vs_vanilla": 1.3022353548210868,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": 504388
+    },
+    "Vanilla+Margin-ES": {
+      "mean_time_s": 2.904527824372053,
+      "median_time_s": 2.904527824372053,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.08985326439142227,
+      "speedup_vs_vanilla": 2.4122529243155713,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": 286593
+    },
+    "BSS-Exact": {
+      "mean_time_s": 3.1751342862844467,
+      "median_time_s": 3.1751342862844467,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.17509320192039013,
+      "speedup_vs_vanilla": 2.2066643821532375,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": 286593
+    },
+    "Mure+Random-ES": {
+      "mean_time_s": 2.6502611488103867,
+      "median_time_s": 2.6502611488103867,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.08889629691839218,
+      "speedup_vs_vanilla": 2.643685035054901,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": 488158
+    },
+    "Mure+Margin-ES": {
+      "mean_time_s": 1.4230501614511013,
+      "median_time_s": 1.4230501614511013,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.08710457943379879,
+      "speedup_vs_vanilla": 4.92354797314584,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": 286593
+    },
+    "Mure-Opt+Margin-ES": {
+      "mean_time_s": 1.2384334281086922,
+      "median_time_s": 1.2384334281086922,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.09568606875836849,
+      "speedup_vs_vanilla": 5.65751503397121,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": 286593
+    },
+    "SIEVE-Lite": {
+      "mean_time_s": 0.6922386549413204,
+      "median_time_s": 0.6922386549413204,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.10176319070160389,
+      "speedup_vs_vanilla": 10.121445383155253,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": null
+    },
+    "SIEVE-NoCert": {
+      "mean_time_s": 0.813450388610363,
+      "median_time_s": 0.813450388610363,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.16898230463266373,
+      "speedup_vs_vanilla": 8.613255136636823,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": null
+    },
+    "SIEVE-Score": {
+      "mean_time_s": 0.8899253476411104,
+      "median_time_s": 0.8899253476411104,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.19337734021246433,
+      "speedup_vs_vanilla": 7.873082564362462,
+      "ms_dm": 0.64125,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": true,
+      "class_matrix_diff": 0,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.0,
+      "eval_inputs": null
+    },
+    "DM#": {
+      "mean_time_s": 5.3242275677621365,
+      "median_time_s": 5.3242275677621365,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.28613398410379887,
+      "speedup_vs_vanilla": 1.3159572255177594,
+      "ms_dm": 0.67625,
+      "ms_classic": 1.0,
+      "exact_ok_all_reps": false,
+      "class_matrix_diff": null,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.03500000000000003,
+      "eval_inputs": null
+    },
+    "DM#-Graph": {
+      "mean_time_s": 6.786110080778599,
+      "median_time_s": 6.786110080778599,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.10012898594141006,
+      "speedup_vs_vanilla": 1.0324700976989676,
+      "ms_dm": 0.63875,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": false,
+      "class_matrix_diff": 2,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.0024999999999999467,
+      "eval_inputs": null
+    },
+    "BSS": {
+      "mean_time_s": 0.24482720717787743,
+      "median_time_s": 0.24482720717787743,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.08531724289059639,
+      "speedup_vs_vanilla": 28.61796210830008,
+      "ms_dm": 0.61,
+      "ms_classic": 0.975,
+      "exact_ok_all_reps": false,
+      "class_matrix_diff": 25,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.03125,
+      "eval_inputs": null
+    },
+    "RMS": {
+      "mean_time_s": 2.3442524932324886,
+      "median_time_s": 2.3442524932324886,
+      "std_time_s": 0.0,
+      "mean_preproc_s": 0.1552144344896078,
+      "speedup_vs_vanilla": 2.98878032904904,
+      "ms_dm": 0.6166666666666667,
+      "ms_classic": 1.0,
+      "exact_ok_all_reps": false,
+      "class_matrix_diff": null,
+      "kill_matrix_diff": null,
+      "ms_dm_diff": 0.02458333333333329,
+      "eval_inputs": null
+    }
+  },
+  "runs": {
+    "Vanilla": [
+      {
+        "rep": 0,
+        "exec_order_idx": 0,
+        "method": "Vanilla",
+        "category": "lossless_matrix",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 7.006455738097429,
+        "preprocess_s": 0.15326899848878384,
+        "wall_time_s": 7.006807383149862,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": 0,
+          "kill_fp": 0,
+          "kill_fn": 0,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {}
+      }
+    ],
+    "Mure": [
+      {
+        "rep": 0,
+        "exec_order_idx": 15,
+        "method": "Mure",
+        "category": "lossless_matrix",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 1.876578887924552,
+        "preprocess_s": 0.13876028172671795,
+        "wall_time_s": 1.8769798912107944,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": 0,
+          "kill_fp": 0,
+          "kill_fn": 0,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "num_clusters": 4
+        }
+      }
+    ],
+    "Mure-Opt": [
+      {
+        "rep": 0,
+        "exec_order_idx": 5,
+        "method": "Mure-Opt",
+        "category": "lossless_matrix",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 1.9520236048847437,
+        "preprocess_s": 0.09768972359597683,
+        "wall_time_s": 1.9541832469403744,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": 0,
+          "kill_fp": 0,
+          "kill_fn": 0,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "num_clusters": 4
+        }
+      }
+    ],
+    "SIEVE-Matrix": [
+      {
+        "rep": 0,
+        "exec_order_idx": 13,
+        "method": "SIEVE-Matrix",
+        "category": "lossless_matrix",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 1.759568816050887,
+        "preprocess_s": 0.16598529182374477,
+        "wall_time_s": 1.7601200435310602,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": 0,
+          "kill_fp": 0,
+          "kill_fn": 0,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "total_attempted_inputs": 673812,
+          "zero_delta_skipped": 25253,
+          "certified_skipped": 137317,
+          "ml_certified_skipped": 0,
+          "prog_certified_skipped": 6538,
+          "fast_output_inputs": 0,
+          "fast_penult_inputs": 118908,
+          "chunk_size": 10000
+        }
+      }
+    ],
+    "Vanilla-Score": [
+      {
+        "rep": 0,
+        "exec_order_idx": 8,
+        "method": "Vanilla-Score",
+        "category": "lossless_score",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 7.462270937860012,
+        "preprocess_s": 0.15850244648754597,
+        "wall_time_s": 7.462690630927682,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {}
+      }
+    ],
+    "Vanilla+Dead": [
+      {
+        "rep": 0,
+        "exec_order_idx": 10,
+        "method": "Vanilla+Dead",
+        "category": "lossless_score",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 7.063747776672244,
+        "preprocess_s": 0.08539743535220623,
+        "wall_time_s": 7.064189542084932,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "eval_inputs": 792720,
+          "alive_inputs": 9909
+        }
+      }
+    ],
+    "Vanilla+Random-ES": [
+      {
+        "rep": 0,
+        "exec_order_idx": 17,
+        "method": "Vanilla+Random-ES",
+        "category": "lossless_score",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 5.380329839885235,
+        "preprocess_s": 0.13873985223472118,
+        "wall_time_s": 5.380744464695454,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "eval_inputs": 504388,
+          "fwd_calls": 1295
+        }
+      }
+    ],
+    "Vanilla+Margin-ES": [
+      {
+        "rep": 0,
+        "exec_order_idx": 11,
+        "method": "Vanilla+Margin-ES",
+        "category": "lossless_score",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 2.904527824372053,
+        "preprocess_s": 0.08985326439142227,
+        "wall_time_s": 2.90497337654233,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "eval_inputs": 286593,
+          "fwd_calls": 858
+        }
+      }
+    ],
+    "BSS-Exact": [
+      {
+        "rep": 0,
+        "exec_order_idx": 14,
+        "method": "BSS-Exact",
+        "category": "lossless_score",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 3.1751342862844467,
+        "preprocess_s": 0.17509320192039013,
+        "wall_time_s": 3.1754342652857304,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "eval_inputs": 286593,
+          "fwd_calls": 858
+        }
+      }
+    ],
+    "Mure+Random-ES": [
+      {
+        "rep": 0,
+        "exec_order_idx": 1,
+        "method": "Mure+Random-ES",
+        "category": "lossless_score",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 2.6502611488103867,
+        "preprocess_s": 0.08889629691839218,
+        "wall_time_s": 2.6507809180766344,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "eval_inputs": 488158,
+          "suffix_calls": 2345
+        }
+      }
+    ],
+    "Mure+Margin-ES": [
+      {
+        "rep": 0,
+        "exec_order_idx": 12,
+        "method": "Mure+Margin-ES",
+        "category": "lossless_score",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 1.4230501614511013,
+        "preprocess_s": 0.08710457943379879,
+        "wall_time_s": 1.4234992451965809,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "eval_inputs": 286593,
+          "suffix_calls": 1390
+        }
+      }
+    ],
+    "Mure-Opt+Margin-ES": [
+      {
+        "rep": 0,
+        "exec_order_idx": 6,
+        "method": "Mure-Opt+Margin-ES",
+        "category": "lossless_score",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 1.2384334281086922,
+        "preprocess_s": 0.09568606875836849,
+        "wall_time_s": 1.2388901766389608,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "eval_inputs": 286593,
+          "suffix_calls": 1390
+        }
+      }
+    ],
+    "SIEVE-Lite": [
+      {
+        "rep": 0,
+        "exec_order_idx": 16,
+        "method": "SIEVE-Lite",
+        "category": "lossless_score",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 0.6922386549413204,
+        "preprocess_s": 0.10176319070160389,
+        "wall_time_s": 0.6928130835294724,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "in_ram_mode": 1,
+          "total_wave_inputs_evaluated": 289729,
+          "total_attempted_inputs": 289729,
+          "zero_delta_skipped": 0,
+          "certified_skipped": 0,
+          "ml_certified_skipped": 0,
+          "prog_certified_skipped": 0,
+          "fast_output_inputs": 0,
+          "fast_penult_inputs": 0,
+          "phase_a_killed_pairs": 506,
+          "phase_b_surviving_pairs_entered": 294
+        }
+      }
+    ],
+    "SIEVE-NoCert": [
+      {
+        "rep": 0,
+        "exec_order_idx": 2,
+        "method": "SIEVE-NoCert",
+        "category": "lossless_score",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 0.813450388610363,
+        "preprocess_s": 0.16898230463266373,
+        "wall_time_s": 0.8141450919210911,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "in_ram_mode": 1,
+          "total_wave_inputs_evaluated": 289729,
+          "total_attempted_inputs": 221252,
+          "zero_delta_skipped": 14917,
+          "certified_skipped": 0,
+          "ml_certified_skipped": 0,
+          "prog_certified_skipped": 0,
+          "fast_output_inputs": 0,
+          "fast_penult_inputs": 68477,
+          "phase_a_killed_pairs": 506,
+          "phase_b_surviving_pairs_entered": 294
+        }
+      }
+    ],
+    "SIEVE-Score": [
+      {
+        "rep": 0,
+        "exec_order_idx": 7,
+        "method": "SIEVE-Score",
+        "category": "lossless_score",
+        "ms_dm": 0.64125,
+        "ms_classic": 0.975,
+        "time_s": 0.8899253476411104,
+        "preprocess_s": 0.19337734021246433,
+        "wall_time_s": 0.8907053358852863,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 0,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 0,
+          "class_fp": 0,
+          "class_fn": 0,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": true,
+          "exact_ok": true
+        },
+        "extra": {
+          "in_ram_mode": 1,
+          "total_wave_inputs_evaluated": 289729,
+          "total_attempted_inputs": 221252,
+          "zero_delta_skipped": 14917,
+          "certified_skipped": 68093,
+          "ml_certified_skipped": 0,
+          "prog_certified_skipped": 1315,
+          "fast_output_inputs": 0,
+          "fast_penult_inputs": 68477,
+          "phase_a_killed_pairs": 506,
+          "phase_b_surviving_pairs_entered": 294
+        }
+      }
+    ],
+    "DM#": [
+      {
+        "rep": 0,
+        "exec_order_idx": 4,
+        "method": "DM#",
+        "category": "lossy",
+        "ms_dm": 0.67625,
+        "ms_classic": 1.0,
+        "time_s": 5.3242275677621365,
+        "preprocess_s": 0.28613398410379887,
+        "wall_time_s": 5.324656439945102,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.03500000000000003,
+          "ms_classic_diff": 0.025000000000000022,
+          "per_mutant_count_diff": 52,
+          "mutant_kill_vector_diff": 2,
+          "class_matrix_diff": null,
+          "class_fp": null,
+          "class_fn": null,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": false,
+          "exact_ok": false
+        },
+        "extra": {
+          "num_clusters": 56,
+          "reduction_ratio": 0.30000000000000004
+        }
+      }
+    ],
+    "DM#-Graph": [
+      {
+        "rep": 0,
+        "exec_order_idx": 9,
+        "method": "DM#-Graph",
+        "category": "lossy",
+        "ms_dm": 0.63875,
+        "ms_classic": 0.975,
+        "time_s": 6.786110080778599,
+        "preprocess_s": 0.10012898594141006,
+        "wall_time_s": 6.786581415683031,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.0024999999999999467,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 2,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 2,
+          "class_fp": 0,
+          "class_fn": 2,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": false,
+          "exact_ok": false
+        },
+        "extra": {
+          "num_clusters": 78,
+          "reduction_ratio": 0.025
+        }
+      }
+    ],
+    "BSS": [
+      {
+        "rep": 0,
+        "exec_order_idx": 18,
+        "method": "BSS",
+        "category": "lossy",
+        "ms_dm": 0.61,
+        "ms_classic": 0.975,
+        "time_s": 0.24482720717787743,
+        "preprocess_s": 0.08531724289059639,
+        "wall_time_s": 0.24516656436026096,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.03125,
+          "ms_classic_diff": 0.0,
+          "per_mutant_count_diff": 25,
+          "mutant_kill_vector_diff": 0,
+          "class_matrix_diff": 25,
+          "class_fp": 0,
+          "class_fn": 25,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": false,
+          "exact_ok": false
+        },
+        "extra": {
+          "num_selected_samples": 114,
+          "sample_frac": 0.0114
+        }
+      }
+    ],
+    "RMS": [
+      {
+        "rep": 0,
+        "exec_order_idx": 3,
+        "method": "RMS",
+        "category": "lossy",
+        "ms_dm": 0.6166666666666667,
+        "ms_classic": 1.0,
+        "time_s": 2.3442524932324886,
+        "preprocess_s": 0.1552144344896078,
+        "wall_time_s": 2.344605416059494,
+        "peak_rss_mb": 1036.94921875,
+        "cuda_peak_alloc_mb": null,
+        "cuda_peak_reserved_mb": null,
+        "exactness": {
+          "ms_dm_diff": 0.02458333333333329,
+          "ms_classic_diff": 0.025000000000000022,
+          "per_mutant_count_diff": null,
+          "mutant_kill_vector_diff": null,
+          "class_matrix_diff": null,
+          "class_fp": null,
+          "class_fn": null,
+          "kill_matrix_diff": null,
+          "kill_fp": null,
+          "kill_fn": null,
+          "exact_class_ok": false,
+          "exact_ok": false
+        },
+        "extra": {}
+      }
+    ]
+  }
+}

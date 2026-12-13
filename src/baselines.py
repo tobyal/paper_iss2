@@ -32,6 +32,10 @@ class EvalResult:
     preprocess_s: float
     # Exact per-mutant killed classes count (for verifying per-mutant fidelity)
     per_mutant_killed_classes: Optional[np.ndarray] = None
+    # Exact full class-level kill matrix D in {0, 1}^{|M| x C}
+    class_kill_matrix: Optional[np.ndarray] = None
+    # Exact per-mutant killed boolean vector v in {0, 1}^{|M|}
+    mutant_kill_vector: Optional[np.ndarray] = None
     # Exact full kill matrix K in {0, 1}^{|M| x N} (only populated for full-matrix methods)
     kill_matrix: Optional[np.ndarray] = None
     extra: Optional[Dict] = None
@@ -118,6 +122,7 @@ def run_vanilla(
     N = x_test.size(0)
     M = len(mutants)
     kill_mat = np.zeros((M, N), dtype=np.bool_) if return_kill_matrix else None
+    class_kill_mat = np.zeros((M, num_classes), dtype=np.bool_)
     per_mut_kc = np.zeros(M, dtype=np.int32)
     killed_muts = 0
     killed_classes_sum = 0
@@ -132,7 +137,10 @@ def run_vanilla(
         mask = correct_np & (m_preds != y_np)
         if return_kill_matrix:
             kill_mat[idx] = mask
-        kc = len(np.unique(y_np[mask]))
+        kcls = np.unique(y_np[mask])
+        if len(kcls) > 0:
+            class_kill_mat[idx, kcls] = True
+        kc = len(kcls)
         per_mut_kc[idx] = kc
         killed_classes_sum += kc
         if kc > 0:
@@ -147,6 +155,8 @@ def run_vanilla(
         time_s=dt,
         preprocess_s=t_pre,
         per_mutant_killed_classes=per_mut_kc,
+        class_kill_matrix=class_kill_mat,
+        mutant_kill_vector=(per_mut_kc > 0),
         kill_matrix=kill_mat,
     )
 
@@ -200,6 +210,7 @@ def run_mure(
     t_pre = time.perf_counter() - t0
 
     kill_mat = np.zeros((M, N), dtype=np.bool_) if return_kill_matrix else None
+    class_kill_mat = np.zeros((M, num_classes), dtype=np.bool_)
     per_mut_kc = np.zeros(M, dtype=np.int32)
     killed_muts = 0
     killed_classes_sum = 0
@@ -218,7 +229,10 @@ def run_mure(
             mask = correct_np & (m_preds != y_np)
             if return_kill_matrix:
                 kill_mat[idx] = mask
-            kc = len(np.unique(y_np[mask]))
+            kcls = np.unique(y_np[mask])
+            if len(kcls) > 0:
+                class_kill_mat[idx, kcls] = True
+            kc = len(kcls)
             per_mut_kc[idx] = kc
             killed_classes_sum += kc
             if kc > 0:
@@ -233,6 +247,8 @@ def run_mure(
         time_s=dt,
         preprocess_s=t_pre,
         per_mutant_killed_classes=per_mut_kc,
+        class_kill_matrix=class_kill_mat,
+        mutant_kill_vector=(per_mut_kc > 0),
         kill_matrix=kill_mat,
         extra={"num_clusters": len(clusters)},
     )
@@ -275,6 +291,7 @@ def run_bss(
     t_pre = time.perf_counter() - t0
 
     M = len(mutants)
+    class_kill_mat = np.zeros((M, num_classes), dtype=np.bool_)
     per_mut_kc = np.zeros(M, dtype=np.int32)
     killed_muts = 0
     killed_classes_sum = 0
@@ -285,7 +302,10 @@ def run_bss(
         restore_patch_inplace(model, backup)
         m_preds = m_logits.argmax(dim=1).numpy()
         mask = (m_preds != y_sel_np)
-        kc = len(np.unique(y_sel_np[mask]))
+        kcls = np.unique(y_sel_np[mask])
+        if len(kcls) > 0:
+            class_kill_mat[idx, kcls] = True
+        kc = len(kcls)
         per_mut_kc[idx] = kc
         killed_classes_sum += kc
         if kc > 0:
@@ -300,6 +320,8 @@ def run_bss(
         time_s=dt,
         preprocess_s=t_pre,
         per_mutant_killed_classes=per_mut_kc,
+        class_kill_matrix=class_kill_mat,
+        mutant_kill_vector=(per_mut_kc > 0),
         extra={"num_selected_samples": int(len(sel_idx)), "sample_frac": float(len(sel_idx) / len(x_test))},
     )
 
