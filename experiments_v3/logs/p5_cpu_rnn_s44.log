@@ -1,0 +1,4 @@
+  [P5 main  ] main_rnn-imdb_ts42_ms44_FO_cpu           | k=  1/ 130 MS=1.000 | Van=254.104s | Lite=27.13x | Adapt=26.27x | exact=True
+  [P5 main  ] main_rnn-imdb_ts42_ms44_r1_cpu           | k=  1/ 130 MS=1.000 | Van=208.711s | Lite=20.99x | Adapt=24.83x | exact=True
+  [P5 main  ] main_rnn-imdb_ts42_ms44_r3_cpu           | k=  3/ 130 MS=1.000 | Van=108.392s | Lite=28.29x | Adapt=27.95x | exact=True
+[DONE] rnn s44

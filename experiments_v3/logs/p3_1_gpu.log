@@ -1,0 +1,57 @@
+
+=== [P3.1 Batched Multi-Mutant] resnet10-cifar10 (locked_FO) dev=cuda gpu_cache=True ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Phase B surviving (m,c) pairs: 62 / 300 (20.7%)
+  [Seq-Mutant Baseline]   med=1.4499s | fwds= 238 | exact=REF
+  [CMSB+Grouped G= 2]     med=1.4321s |  1.01x | fwds= 149 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=1.1903s |  1.22x | fwds= 113 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=1.1185s |  1.30x | fwds= 109 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=1.0472s |  1.38x | fwds= 109 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=1.2574s |  1.15x | fwds= 109 | exact_diffs=0
+  [torch.vmap   G= 8]     ERROR: TypeError: AddReluNode.forward() takes 2 positional arguments but 3 were given
+
+=== [P3.1 Batched Multi-Mutant] resnet10-cifar10 (hard_std0.03) dev=cuda gpu_cache=True ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Phase B surviving (m,c) pairs: 155 / 400 (38.8%)
+  [Seq-Mutant Baseline]   med=3.4369s | fwds= 609 | exact=REF
+  [CMSB+Grouped G= 2]     med=4.2079s |  0.82x | fwds= 376 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=4.1046s |  0.84x | fwds= 257 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=4.2704s |  0.80x | fwds= 245 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=3.1736s |  1.08x | fwds= 245 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=3.1768s |  1.08x | fwds= 245 | exact_diffs=0
+  [torch.vmap   G= 8]     ERROR: TypeError: AddReluNode.forward() takes 2 positional arguments but 3 were given
+
+=== [P3.1 Batched Multi-Mutant] mobilenetv2-cifar10 (locked_FO) dev=cuda gpu_cache=True ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Phase B surviving (m,c) pairs: 39 / 400 (9.8%)
+  [Seq-Mutant Baseline]   med=0.1425s | fwds= 146 | exact=REF
+  [CMSB+Grouped G= 2]     med=0.2233s |  0.64x | fwds=  87 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=0.2275s |  0.63x | fwds=  60 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=0.2313s |  0.62x | fwds=  48 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=0.1886s |  0.76x | fwds=  48 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=0.2054s |  0.69x | fwds=  48 | exact_diffs=0
+  [torch.vmap   G= 8]     time=0.8730s |  0.16x | fwds=  48 | exact_diffs=0
+
+=== [P3.1 Batched Multi-Mutant] vit-cifar10 (locked_FO) dev=cuda gpu_cache=True ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Phase B surviving (m,c) pairs: 54 / 400 (13.5%)
+Traceback (most recent call last):
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p3_survival_methods/p3_1_batched_multi_mutant.py", line 653, in <module>
+    main()
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p3_survival_methods/p3_1_batched_multi_mutant.py", line 647, in main
+    out[f"{m}_{tag}_gpu"] = run_p3_1_config(m, tag, r, sd, nm, "cuda", cache_on_gpu=gc)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p3_survival_methods/p3_1_batched_multi_mutant.py", line 573, in run_p3_1_config
+    k_g, dt, fw = _eval_phase_b_cmsb(model, muts, sub_surv, sub_tx, sub_cache, bs, device_str, max_G=G, zero_patch_grouped_layer=True)
+  File "/mnt/sda/ubuntu/anaconda3/envs/lkx_torch2.1/lib/python3.10/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p3_survival_methods/p3_1_batched_multi_mutant.py", line 325, in _eval_phase_b_cmsb
+    acts_tmp[ni] = model.nodes[ni](*ins) if len(ins) > 1 else model.nodes[ni](ins[0])
+  File "/mnt/sda/ubuntu/anaconda3/envs/lkx_torch2.1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1532, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/mnt/sda/ubuntu/anaconda3/envs/lkx_torch2.1/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1541, in _call_impl
+    return forward_call(*args, **kwargs)
+TypeError: TransformerFFN2Node.forward() takes 2 positional arguments but 3 were given

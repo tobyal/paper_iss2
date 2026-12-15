@@ -1,0 +1,648 @@
+{
+  "results": {
+    "resnet10-cifar10_locked_FO_gpu": {
+      "model": "resnet10-cifar10",
+      "suite": "locked_FO",
+      "device": "cuda",
+      "vanilla_s": 40.42625,
+      "methods": {
+        "Vanilla+Margin-ES(Direct)": {
+          "median_s": 6.34377,
+          "speedup_vs_vanilla": 6.3726,
+          "raw_s": [
+            14.04706,
+            6.34377,
+            5.45048,
+            7.89088,
+            4.5627
+          ],
+          "exact_ok": true,
+          "extra": {
+            "eval_inputs": 53626,
+            "fwd_calls": 307
+          }
+        },
+        "CPU-Cache-ClassOuter": {
+          "median_s": 16.33446,
+          "speedup_vs_vanilla": 2.4749,
+          "raw_s": [
+            27.33029,
+            15.48767,
+            16.33446,
+            16.96546,
+            8.87257
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Selective-Prefix(thr=0.25)": {
+          "median_s": 2.06258,
+          "speedup_vs_vanilla": 19.5998,
+          "raw_s": [
+            1.97928,
+            2.19183,
+            2.19976,
+            2.06258,
+            1.85295
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "1": false,
+              "8": true,
+              "11": true,
+              "12": true,
+              "17": true,
+              "20": true
+            },
+            "mutants_using_memo_pct": 86.7
+          }
+        },
+        "Selective-Prefix(thr=0.50)": {
+          "median_s": 2.25629,
+          "speedup_vs_vanilla": 17.9172,
+          "raw_s": [
+            7.19846,
+            2.25629,
+            2.22234,
+            2.43937,
+            1.95036
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "1": true,
+              "8": true,
+              "11": true,
+              "12": true,
+              "17": true,
+              "20": true
+            },
+            "mutants_using_memo_pct": 100.0
+          }
+        },
+        "GPU-Resident-Prefix(1GB)": {
+          "median_s": 2.42729,
+          "speedup_vs_vanilla": 16.6549,
+          "raw_s": [
+            2.09487,
+            2.42729,
+            2.46252,
+            2.03252,
+            2.73363
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Hybrid-GPU-PhA-CPU-PhB": {
+          "median_s": 10.001,
+          "speedup_vs_vanilla": 4.0422,
+          "raw_s": [
+            10.001,
+            11.45213,
+            12.01456,
+            8.35082,
+            9.14293
+          ],
+          "exact_ok": true,
+          "extra": null
+        }
+      }
+    },
+    "resnet10-cifar10_locked_r1_gpu": {
+      "model": "resnet10-cifar10",
+      "suite": "locked_r1",
+      "device": "cuda",
+      "vanilla_s": 23.32094,
+      "methods": {
+        "Vanilla+Margin-ES(Direct)": {
+          "median_s": 1.48043,
+          "speedup_vs_vanilla": 15.7528,
+          "raw_s": [
+            1.48043,
+            1.47987,
+            1.13197,
+            3.11661,
+            1.54091
+          ],
+          "exact_ok": true,
+          "extra": {
+            "eval_inputs": 3977,
+            "fwd_calls": 88
+          }
+        },
+        "CPU-Cache-ClassOuter": {
+          "median_s": 3.96074,
+          "speedup_vs_vanilla": 5.888,
+          "raw_s": [
+            4.26207,
+            4.67297,
+            3.83963,
+            3.84632,
+            3.96074
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Selective-Prefix(thr=0.25)": {
+          "median_s": 1.3399,
+          "speedup_vs_vanilla": 17.405,
+          "raw_s": [
+            1.47877,
+            1.70848,
+            1.08508,
+            1.3399,
+            1.28177
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "0": false,
+              "1": false,
+              "2": true,
+              "4": true
+            },
+            "mutants_using_memo_pct": 36.7
+          }
+        },
+        "Selective-Prefix(thr=0.50)": {
+          "median_s": 1.25651,
+          "speedup_vs_vanilla": 18.56,
+          "raw_s": [
+            1.48306,
+            1.1797,
+            1.17601,
+            4.30777,
+            1.25651
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "0": false,
+              "1": false,
+              "2": false,
+              "4": false
+            },
+            "mutants_using_memo_pct": 0.0
+          }
+        },
+        "GPU-Resident-Prefix(1GB)": {
+          "median_s": 1.3146,
+          "speedup_vs_vanilla": 17.74,
+          "raw_s": [
+            1.6451,
+            1.3146,
+            1.19931,
+            1.35487,
+            1.24279
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Hybrid-GPU-PhA-CPU-PhB": {
+          "median_s": 3.08624,
+          "speedup_vs_vanilla": 7.5564,
+          "raw_s": [
+            3.31039,
+            3.08624,
+            2.44152,
+            3.59795,
+            2.95748
+          ],
+          "exact_ok": true,
+          "extra": null
+        }
+      }
+    },
+    "resnet10-cifar10_hard_std0.03_gpu": {
+      "model": "resnet10-cifar10",
+      "suite": "hard_std0.03",
+      "device": "cuda",
+      "vanilla_s": 18.2124,
+      "methods": {
+        "Vanilla+Margin-ES(Direct)": {
+          "median_s": 10.19175,
+          "speedup_vs_vanilla": 1.787,
+          "raw_s": [
+            10.2755,
+            9.92516,
+            10.73675,
+            9.4388,
+            10.19175
+          ],
+          "exact_ok": true,
+          "extra": {
+            "eval_inputs": 79014,
+            "fwd_calls": 406
+          }
+        },
+        "CPU-Cache-ClassOuter": {
+          "median_s": 22.97759,
+          "speedup_vs_vanilla": 0.7926,
+          "raw_s": [
+            21.56247,
+            22.97759,
+            26.90833,
+            19.46902,
+            24.96715
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Selective-Prefix(thr=0.25)": {
+          "median_s": 3.70925,
+          "speedup_vs_vanilla": 4.91,
+          "raw_s": [
+            3.70925,
+            3.28661,
+            3.99074,
+            2.70794,
+            5.30779
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "8": false,
+              "11": true,
+              "12": true,
+              "13": true,
+              "15": true
+            },
+            "mutants_using_memo_pct": 86.7
+          }
+        },
+        "Selective-Prefix(thr=0.50)": {
+          "median_s": 4.57014,
+          "speedup_vs_vanilla": 3.9851,
+          "raw_s": [
+            2.83899,
+            4.57014,
+            5.23625,
+            5.26452,
+            3.63691
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "8": true,
+              "11": true,
+              "12": true,
+              "13": true,
+              "15": true
+            },
+            "mutants_using_memo_pct": 100.0
+          }
+        },
+        "GPU-Resident-Prefix(1GB)": {
+          "median_s": 3.6873,
+          "speedup_vs_vanilla": 4.9392,
+          "raw_s": [
+            3.646,
+            2.93302,
+            5.13048,
+            3.73814,
+            3.6873
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Hybrid-GPU-PhA-CPU-PhB": {
+          "median_s": 17.68743,
+          "speedup_vs_vanilla": 1.0297,
+          "raw_s": [
+            18.27273,
+            15.25144,
+            17.68743,
+            10.80817,
+            18.74982
+          ],
+          "exact_ok": true,
+          "extra": null
+        }
+      }
+    },
+    "mobilenetv2-cifar10_locked_FO_gpu": {
+      "model": "mobilenetv2-cifar10",
+      "suite": "locked_FO",
+      "device": "cuda",
+      "vanilla_s": 7.86941,
+      "methods": {
+        "Vanilla+Margin-ES(Direct)": {
+          "median_s": 1.40216,
+          "speedup_vs_vanilla": 5.6124,
+          "raw_s": [
+            1.40216,
+            0.77062,
+            1.39071,
+            3.87304,
+            3.45412
+          ],
+          "exact_ok": true,
+          "extra": {
+            "eval_inputs": 33338,
+            "fwd_calls": 237
+          }
+        },
+        "CPU-Cache-ClassOuter": {
+          "median_s": 3.72702,
+          "speedup_vs_vanilla": 2.1114,
+          "raw_s": [
+            1.85301,
+            1.18996,
+            5.75263,
+            3.72702,
+            3.843
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Selective-Prefix(thr=0.25)": {
+          "median_s": 0.66731,
+          "speedup_vs_vanilla": 11.7927,
+          "raw_s": [
+            0.41114,
+            0.43156,
+            0.66731,
+            2.3045,
+            2.09245
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "2": true,
+              "4": true,
+              "5": true,
+              "6": true,
+              "7": true,
+              "8": true,
+              "12": true
+            },
+            "mutants_using_memo_pct": 100.0
+          }
+        },
+        "Selective-Prefix(thr=0.50)": {
+          "median_s": 1.56097,
+          "speedup_vs_vanilla": 5.0414,
+          "raw_s": [
+            1.60237,
+            0.55659,
+            1.16375,
+            1.56097,
+            2.04515
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "2": true,
+              "4": true,
+              "5": true,
+              "6": true,
+              "7": true,
+              "8": true,
+              "12": true
+            },
+            "mutants_using_memo_pct": 100.0
+          }
+        },
+        "GPU-Resident-Prefix(1GB)": {
+          "median_s": 1.73207,
+          "speedup_vs_vanilla": 4.5434,
+          "raw_s": [
+            0.45223,
+            0.42897,
+            1.73207,
+            2.66239,
+            2.91375
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Hybrid-GPU-PhA-CPU-PhB": {
+          "median_s": 2.10453,
+          "speedup_vs_vanilla": 3.7393,
+          "raw_s": [
+            1.11156,
+            0.75453,
+            2.10453,
+            3.38764,
+            2.5169
+          ],
+          "exact_ok": true,
+          "extra": null
+        }
+      }
+    },
+    "mobilenetv2-cifar10_locked_r1_gpu": {
+      "model": "mobilenetv2-cifar10",
+      "suite": "locked_r1",
+      "device": "cuda",
+      "vanilla_s": 11.56751,
+      "methods": {
+        "Vanilla+Margin-ES(Direct)": {
+          "median_s": 0.95095,
+          "speedup_vs_vanilla": 12.1641,
+          "raw_s": [
+            1.06158,
+            0.94456,
+            0.81103,
+            0.95095,
+            1.02887
+          ],
+          "exact_ok": true,
+          "extra": {
+            "eval_inputs": 1414,
+            "fwd_calls": 82
+          }
+        },
+        "CPU-Cache-ClassOuter": {
+          "median_s": 1.07172,
+          "speedup_vs_vanilla": 10.7934,
+          "raw_s": [
+            1.07172,
+            1.07459,
+            1.02616,
+            1.20364,
+            0.87013
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Selective-Prefix(thr=0.25)": {
+          "median_s": 0.80375,
+          "speedup_vs_vanilla": 14.3918,
+          "raw_s": [
+            1.50089,
+            0.72109,
+            0.80375,
+            0.83521,
+            0.5547
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "0": false,
+              "1": false,
+              "2": true,
+              "3": true
+            },
+            "mutants_using_memo_pct": 52.5
+          }
+        },
+        "Selective-Prefix(thr=0.50)": {
+          "median_s": 0.76197,
+          "speedup_vs_vanilla": 15.1811,
+          "raw_s": [
+            0.73262,
+            0.76197,
+            0.68279,
+            0.80152,
+            0.84971
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "0": false,
+              "1": false,
+              "2": true,
+              "3": true
+            },
+            "mutants_using_memo_pct": 52.5
+          }
+        },
+        "GPU-Resident-Prefix(1GB)": {
+          "median_s": 0.70797,
+          "speedup_vs_vanilla": 16.3391,
+          "raw_s": [
+            0.8007,
+            0.70797,
+            0.62376,
+            0.65764,
+            0.78163
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Hybrid-GPU-PhA-CPU-PhB": {
+          "median_s": 0.82986,
+          "speedup_vs_vanilla": 13.9392,
+          "raw_s": [
+            1.54798,
+            0.82986,
+            0.9597,
+            0.75385,
+            0.75555
+          ],
+          "exact_ok": true,
+          "extra": null
+        }
+      }
+    },
+    "vit-cifar10_locked_FO_gpu": {
+      "model": "vit-cifar10",
+      "suite": "locked_FO",
+      "device": "cuda",
+      "vanilla_s": 13.82888,
+      "methods": {
+        "Vanilla+Margin-ES(Direct)": {
+          "median_s": 2.84811,
+          "speedup_vs_vanilla": 4.8554,
+          "raw_s": [
+            1.71935,
+            2.17297,
+            2.84811,
+            2.8911,
+            3.11927
+          ],
+          "exact_ok": true,
+          "extra": {
+            "eval_inputs": 38201,
+            "fwd_calls": 260
+          }
+        },
+        "CPU-Cache-ClassOuter": {
+          "median_s": 2.57019,
+          "speedup_vs_vanilla": 5.3805,
+          "raw_s": [
+            2.46105,
+            1.8151,
+            2.57019,
+            2.73665,
+            3.41406
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Selective-Prefix(thr=0.25)": {
+          "median_s": 1.22844,
+          "speedup_vs_vanilla": 11.2572,
+          "raw_s": [
+            0.80154,
+            0.77431,
+            1.53963,
+            1.22844,
+            1.6569
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "2": true,
+              "3": true,
+              "5": true,
+              "11": true,
+              "12": true
+            },
+            "mutants_using_memo_pct": 100.0
+          }
+        },
+        "Selective-Prefix(thr=0.50)": {
+          "median_s": 1.26404,
+          "speedup_vs_vanilla": 10.9402,
+          "raw_s": [
+            0.96811,
+            1.34465,
+            1.26404,
+            1.23783,
+            1.41481
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "2": true,
+              "3": true,
+              "5": true,
+              "11": true,
+              "12": true
+            },
+            "mutants_using_memo_pct": 100.0
+          }
+        },
+        "GPU-Resident-Prefix(1GB)": {
+          "median_s": 1.279,
+          "speedup_vs_vanilla": 10.8123,
+          "raw_s": [
+            0.91164,
+            1.04569,
+            1.279,
+            1.44552,
+            1.81884
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Hybrid-GPU-PhA-CPU-PhB": {
+          "median_s": 2.12373,
+          "speedup_vs_vanilla": 6.5116,
+          "raw_s": [
+            1.52824,
+            1.63908,
+            2.12373,
+            2.3396,
+            2.3692
+          ],
+          "exact_ok": true,
+          "extra": null
+        }
+      }
+    }
+  }
+}

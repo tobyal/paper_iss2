@@ -1,0 +1,276 @@
+{
+  "results": {
+    "fcnn-fmnist_locked_FO_cpu": {
+      "model": "fcnn-fmnist",
+      "suite": "locked_FO",
+      "device": "cpu",
+      "vanilla_s": 1.78094,
+      "methods": {
+        "Vanilla+Margin-ES(Direct)": {
+          "median_s": 0.9325,
+          "speedup_vs_vanilla": 1.9099,
+          "raw_s": [
+            0.93936,
+            0.9325,
+            1.11785,
+            0.79845,
+            0.81877
+          ],
+          "exact_ok": true,
+          "extra": {
+            "eval_inputs": 216369,
+            "fwd_calls": 737
+          }
+        },
+        "CPU-Cache-ClassOuter": {
+          "median_s": 0.64625,
+          "speedup_vs_vanilla": 2.7558,
+          "raw_s": [
+            0.64625,
+            0.72569,
+            0.60497,
+            0.56951,
+            0.72028
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Selective-Prefix(thr=0.25)": {
+          "median_s": 0.53453,
+          "speedup_vs_vanilla": 3.3318,
+          "raw_s": [
+            0.50312,
+            0.66623,
+            0.60458,
+            0.44162,
+            0.53453
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "1": false,
+              "2": true,
+              "3": true,
+              "4": true
+            },
+            "mutants_using_memo_pct": 56.2
+          }
+        },
+        "Selective-Prefix(thr=0.50)": {
+          "median_s": 0.46309,
+          "speedup_vs_vanilla": 3.8458,
+          "raw_s": [
+            0.49881,
+            0.58168,
+            0.44289,
+            0.4607,
+            0.46309
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "1": false,
+              "2": true,
+              "3": true,
+              "4": true
+            },
+            "mutants_using_memo_pct": 56.2
+          }
+        },
+        "CPU-Cache-InRAM": {
+          "median_s": 0.55811,
+          "speedup_vs_vanilla": 3.191,
+          "raw_s": [
+            0.53672,
+            0.54637,
+            0.66062,
+            0.55811,
+            0.57263
+          ],
+          "exact_ok": true,
+          "extra": null
+        }
+      }
+    },
+    "lenet5-mnist_locked_FO_cpu": {
+      "model": "lenet5-mnist",
+      "suite": "locked_FO",
+      "device": "cpu",
+      "vanilla_s": 34.49853,
+      "methods": {
+        "Vanilla+Margin-ES(Direct)": {
+          "median_s": 20.274,
+          "speedup_vs_vanilla": 1.7016,
+          "raw_s": [
+            16.67913,
+            18.6309,
+            23.2562,
+            22.57066,
+            20.274
+          ],
+          "exact_ok": true,
+          "extra": {
+            "eval_inputs": 406999,
+            "fwd_calls": 1104
+          }
+        },
+        "CPU-Cache-ClassOuter": {
+          "median_s": 2.44907,
+          "speedup_vs_vanilla": 14.0864,
+          "raw_s": [
+            1.82415,
+            1.70531,
+            2.51423,
+            2.52578,
+            2.44907
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Selective-Prefix(thr=0.25)": {
+          "median_s": 2.24204,
+          "speedup_vs_vanilla": 15.3871,
+          "raw_s": [
+            1.40682,
+            1.44334,
+            2.24204,
+            2.2717,
+            2.26003
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "2": true,
+              "5": true,
+              "6": true,
+              "7": true
+            },
+            "mutants_using_memo_pct": 100.0
+          }
+        },
+        "Selective-Prefix(thr=0.50)": {
+          "median_s": 2.19838,
+          "speedup_vs_vanilla": 15.6927,
+          "raw_s": [
+            1.66763,
+            2.22492,
+            2.32194,
+            2.19838,
+            1.32857
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "2": true,
+              "5": true,
+              "6": true,
+              "7": true
+            },
+            "mutants_using_memo_pct": 100.0
+          }
+        },
+        "CPU-Cache-InRAM": {
+          "median_s": 1.65108,
+          "speedup_vs_vanilla": 20.8945,
+          "raw_s": [
+            1.14419,
+            1.15895,
+            1.78013,
+            1.83275,
+            1.65108
+          ],
+          "exact_ok": true,
+          "extra": null
+        }
+      }
+    },
+    "lenet5-mnist_hard_std0.03_cpu": {
+      "model": "lenet5-mnist",
+      "suite": "hard_std0.03",
+      "device": "cpu",
+      "vanilla_s": 55.64747,
+      "methods": {
+        "Vanilla+Margin-ES(Direct)": {
+          "median_s": 22.79142,
+          "speedup_vs_vanilla": 2.4416,
+          "raw_s": [
+            19.6265,
+            20.9037,
+            23.99288,
+            22.79142,
+            22.81138
+          ],
+          "exact_ok": true,
+          "extra": {
+            "eval_inputs": 432146,
+            "fwd_calls": 1065
+          }
+        },
+        "CPU-Cache-ClassOuter": {
+          "median_s": 2.44306,
+          "speedup_vs_vanilla": 22.7777,
+          "raw_s": [
+            2.4827,
+            2.44306,
+            2.71977,
+            1.60856,
+            1.78792
+          ],
+          "exact_ok": true,
+          "extra": null
+        },
+        "Selective-Prefix(thr=0.25)": {
+          "median_s": 2.23414,
+          "speedup_vs_vanilla": 24.9078,
+          "raw_s": [
+            2.23414,
+            2.14591,
+            2.27929,
+            1.19192,
+            2.52203
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "5": true,
+              "6": true
+            },
+            "mutants_using_memo_pct": 100.0
+          }
+        },
+        "Selective-Prefix(thr=0.50)": {
+          "median_s": 2.21298,
+          "speedup_vs_vanilla": 25.146,
+          "raw_s": [
+            2.16978,
+            2.21298,
+            2.41821,
+            1.51023,
+            2.24388
+          ],
+          "exact_ok": true,
+          "extra": {
+            "memo_mmi_map": {
+              "5": true,
+              "6": true
+            },
+            "mutants_using_memo_pct": 100.0
+          }
+        },
+        "CPU-Cache-InRAM": {
+          "median_s": 1.65233,
+          "speedup_vs_vanilla": 33.6781,
+          "raw_s": [
+            1.65233,
+            1.64813,
+            1.75001,
+            0.97721,
+            2.08608
+          ],
+          "exact_ok": true,
+          "extra": null
+        }
+      }
+    }
+  }
+}

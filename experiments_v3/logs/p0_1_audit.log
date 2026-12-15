@@ -1,0 +1,47 @@
+=== P0.1 Historical Record & verbatim_log Audit ===
+  v1 unique verbatim_log configs: 44
+  v2 matched: 43 | missing: [{'model': 'resnet10-cifar10', 'ratio': 'FO', 'seed': 42, 'orig_device': 'cpu'}]
+  v2 extra non-verbatim: [{'model': 'resnet10-cifar10', 'ratio': 'FO', 'seed': 44, 'reverify_device': 'cuda'}]
+  v2 CPU->GPU device mismatches: 31
+  [v2 ERROR FOUND] phase2_pilot: [{'file': 'resnet10-cifar10_FO_s42_cuda.json', 'method': 'Mure-Opt', 'error': 'CUDA out of memory. Tried to allocate 64.00 MiB. GPU '}, {'file': 'resnet10-cifar10_FO_s42_cuda.json', 'method': 'Mure-Opt+Margin-ES', 'error': 'CUDA out of memory. Tried to allocate 64.00 MiB. GPU '}]
+  [REVERIFY P0.1] resnet10-cifar10 FO s42 on cuda...
+Files already downloaded and verified
+Files already downloaded and verified
+    Vanilla              |  19.087s |   1.00x | D=0 K=0 ok=True
+    Mure-Opt             |  51.346s |   0.37x | D=0 K=0 ok=True
+    Vanilla+Margin-ES    |   7.504s |   2.54x | D=0 K=None ok=True
+    Mure-Opt+Margin-ES   |   6.793s |   2.81x | D=0 K=None ok=True
+    SIEVE-Lite           |   6.782s |   2.81x | D=0 K=None ok=True
+    SIEVE-Score          |  12.213s |   1.56x | D=0 K=None ok=True
+    SIEVE-Matrix         |  45.278s |   0.42x | D=0 K=1 ok=False
+  [REVERIFY P0.1] resnet10-cifar10 r1 s42 on cuda...
+Files already downloaded and verified
+Files already downloaded and verified
+    Vanilla              |  19.756s |   1.00x | D=0 K=0 ok=True
+    Mure-Opt             |  51.500s |   0.38x | D=0 K=0 ok=True
+    Vanilla+Margin-ES    |   1.529s |  12.92x | D=0 K=None ok=True
+    Mure-Opt+Margin-ES   |   3.645s |   5.42x | D=0 K=None ok=True
+    SIEVE-Lite           |   3.839s |   5.15x | D=0 K=None ok=True
+    SIEVE-Score          |  10.544s |   1.87x | D=0 K=None ok=True
+    SIEVE-Matrix         |  70.597s |   0.28x | D=0 K=0 ok=True
+  [REVERIFY P0.1] resnet10-cifar10 r1 s43 on cuda...
+Files already downloaded and verified
+Files already downloaded and verified
+    Vanilla              |  18.885s |   1.00x | D=0 K=0 ok=True
+    Mure-Opt             |  58.399s |   0.32x | D=0 K=0 ok=True
+    Vanilla+Margin-ES    |   1.735s |  10.88x | D=0 K=None ok=True
+    Mure-Opt+Margin-ES   |   2.412s |   7.83x | D=0 K=None ok=True
+    SIEVE-Lite           |   2.794s |   6.76x | D=0 K=None ok=True
+    SIEVE-Score          |   9.348s |   2.02x | D=0 K=None ok=True
+    SIEVE-Matrix         |  76.618s |   0.25x | D=0 K=0 ok=True
+  [REVERIFY P0.1] resnet10-cifar10 r1 s44 on cuda...
+Files already downloaded and verified
+Files already downloaded and verified
+    Vanilla              |  34.105s |   1.00x | D=0 K=0 ok=True
+    Mure-Opt             |  82.817s |   0.41x | D=0 K=0 ok=True
+    Vanilla+Margin-ES    |   4.053s |   8.41x | D=0 K=None ok=True
+    Mure-Opt+Margin-ES   |   7.076s |   4.82x | D=0 K=None ok=True
+    SIEVE-Lite           |   7.592s |   4.49x | D=0 K=None ok=True
+    SIEVE-Score          |  18.447s |   1.85x | D=0 K=None ok=True
+    SIEVE-Matrix         | 143.736s |   0.24x | D=0 K=0 ok=True
+[SAVED] /mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p0_reliability/p0_1_historical_audit.json

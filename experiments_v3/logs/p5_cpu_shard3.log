@@ -1,0 +1,27 @@
+  [P5 hard  ] hard_fcnn-fmnist_sd0.01_cpu              | k=  1/ 160 MS=0.550 | Van= 1.414s | Lite= 2.09x | Adapt= 1.99x | exact=True
+  [P5 hard  ] hard_fcnn-fmnist_sd0.03_cpu              | k=  1/ 160 MS=0.588 | Van= 1.424s | Lite= 2.30x | Adapt= 2.17x | exact=True
+  [P5 hard  ] hard_fcnn-fmnist_sd0.08_cpu              | k=  1/ 160 MS=0.635 | Van= 1.476s | Lite= 2.43x | Adapt= 2.22x | exact=True
+  [P5 hard  ] hard_lenet5-mnist_sd0.01_cpu             | k=  1/ 236 MS=0.242 | Van=28.511s | Lite=12.80x | Adapt=14.24x | exact=True
+  [P5 hard  ] hard_lenet5-mnist_sd0.03_cpu             | k=  1/ 236 MS=0.258 | Van=30.431s | Lite=13.55x | Adapt=14.91x | exact=True
+  [P5 hard  ] hard_lenet5-mnist_sd0.08_cpu             | k=  1/ 236 MS=0.285 | Van=25.344s | Lite=11.84x | Adapt=14.40x | exact=True
+  [P5 hard  ] hard_lenet5-emnist_sd0.01_cpu            | k=  1/ 252 MS=0.489 | Van=58.559s | Lite=17.88x | Adapt=17.97x | exact=True
+  [P5 hard  ] hard_lenet5-emnist_sd0.03_cpu            | k=  1/ 252 MS=0.536 | Van=49.564s | Lite=16.41x | Adapt=16.17x | exact=True
+  [P5 hard  ] hard_lenet5-emnist_sd0.08_cpu            | k=  1/ 252 MS=0.580 | Van=57.643s | Lite=19.81x | Adapt=22.03x | exact=True
+  [P5 op    ] op_fcnn-fmnist_gf_cpu                    | k=  1/ 160 MS=0.792 | Van= 0.569s | Lite= 2.38x | Adapt= 2.06x | exact=True
+  [P5 op    ] op_fcnn-fmnist_ws_cpu                    | k=  1/ 160 MS=0.680 | Van= 0.559s | Lite= 2.14x | Adapt= 1.92x | exact=True
+  [P5 op    ] op_fcnn-fmnist_nai_cpu                   | k=  1/ 160 MS=0.839 | Van= 0.410s | Lite= 3.43x | Adapt= 2.60x | exact=True
+  [P5 op    ] op_fcnn-fmnist_neb_cpu                   | k=  1/ 160 MS=0.580 | Van= 1.008s | Lite= 1.81x | Adapt= 1.59x | exact=True
+  [P5 op    ] op_lenet5-mnist_gf_cpu                   | k=  1/ 236 MS=0.548 | Van=19.061s | Lite=14.00x | Adapt=12.85x | exact=True
+  [P5 op    ] op_lenet5-mnist_ws_cpu                   | k=  1/ 236 MS=0.400 | Van= 7.680s | Lite=13.16x | Adapt= 9.05x | exact=True
+  [P5 op    ] op_lenet5-mnist_nai_cpu                  | k=  1/ 236 MS=0.584 | Van=18.715s | Lite=17.66x | Adapt=12.79x | exact=True
+  [P5 op    ] op_lenet5-mnist_neb_cpu                  | k=  1/ 236 MS=0.388 | Van=13.961s | Lite= 9.30x | Adapt=11.85x | exact=True
+  [P5 scaleN] scaleN_lenet5-mnist_N500_cpu             | k=  1/ 236 MS=0.100 | Van= 1.454s | Lite= 3.83x | Adapt= 3.82x | exact=True
+  [P5 scaleN] scaleN_lenet5-mnist_N1000_cpu            | k=  1/ 236 MS=0.150 | Van= 1.939s | Lite= 5.69x | Adapt= 5.92x | exact=True
+  [P5 scaleN] scaleN_lenet5-mnist_N2500_cpu            | k=  1/ 236 MS=0.253 | Van= 3.856s | Lite= 8.72x | Adapt= 8.90x | exact=True
+  [P5 scaleN] scaleN_lenet5-mnist_N5000_cpu            | k=  1/ 236 MS=0.365 | Van= 9.061s | Lite=14.04x | Adapt=13.26x | exact=True
+  [P5 scaleN] scaleN_lenet5-mnist_N10000_cpu           | k=  1/ 236 MS=0.438 | Van=26.335s | Lite=24.27x | Adapt=13.76x | exact=True
+  [P5 scaleM] scaleM_lenet5-mnist_M10_cpu              | k=  1/ 236 MS=0.550 | Van= 8.111s | Lite= 8.13x | Adapt= 7.27x | exact=True
+  [P5 scaleM] scaleM_lenet5-mnist_M30_cpu              | k=  1/ 236 MS=0.440 | Van=22.094s | Lite=14.48x | Adapt=13.50x | exact=True
+  [P5 scaleM] scaleM_lenet5-mnist_M80_cpu              | k=  1/ 236 MS=0.486 | Van=48.484s | Lite=18.78x | Adapt=21.22x | exact=True
+  [P5 scaleM] scaleM_lenet5-mnist_M200_cpu             | k=  1/ 236 MS=0.444 | Van=56.201s | Lite=24.09x | Adapt=22.05x | exact=True
+[DONE] P5 CPU Shard 3

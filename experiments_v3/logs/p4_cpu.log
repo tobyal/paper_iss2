@@ -1,0 +1,82 @@
+
+=== [P4 Adaptive Policy] fcnn-fmnist_locked_FO_s42_cpu (reps=5) ===
+  Vanilla-Score              | med= 1.8670s |  1.00x | exact=True
+  Mure-Opt                   | med= 1.1871s |  1.57x | exact=True
+  Vanilla+Margin-ES          | med= 0.8146s |  2.29x | exact=True
+  SIEVE-Lite                 | med= 0.6917s |  2.70x | exact=True
+  SIEVE-Score                | med= 0.7193s |  2.60x | exact=True
+  SIEVE-Adapt                | med= 0.7586s |  2.46x | exact=True
+  >>> SIEVE-Adapt Policy: {'selected_policy': 'CPU-InRAM+LazySubspaceCert', 'pb_surv_pairs': 242, 'pb_surv_frac': 0.3025, 'selector_overhead_s': 0.01666} | Oracle-Fixed=SIEVE-Lite (0.6917s) | Adapt/Oracle=1.097x
+
+=== [P4 Adaptive Policy] fcnn-fmnist_locked_r3_s43_cpu (reps=5) ===
+  Vanilla-Score              | med= 2.6125s |  1.00x | exact=True
+  Mure-Opt                   | med= 2.3960s |  1.09x | exact=True
+  Vanilla+Margin-ES          | med= 0.6775s |  3.86x | exact=True
+  SIEVE-Lite                 | med= 0.6880s |  3.80x | exact=True
+  SIEVE-Score                | med= 0.7977s |  3.27x | exact=True
+  SIEVE-Adapt                | med= 0.6899s |  3.79x | exact=True
+  >>> SIEVE-Adapt Policy: {'selected_policy': 'CPU-InRAM-Lite', 'pb_surv_pairs': 87, 'pb_surv_frac': 0.1087, 'selector_overhead_s': 0.00022} | Oracle-Fixed=Vanilla+Margin-ES (0.6775s) | Adapt/Oracle=1.018x
+
+=== [P4 Adaptive Policy] fcnn-fmnist_hard_std0.03_cpu (reps=5) ===
+  Vanilla-Score              | med= 1.9732s |  1.00x | exact=True
+  Mure-Opt                   | med= 1.0743s |  1.84x | exact=True
+  Vanilla+Margin-ES          | med= 1.6805s |  1.17x | exact=True
+  SIEVE-Lite                 | med= 1.1024s |  1.79x | exact=True
+  SIEVE-Score                | med= 1.1104s |  1.78x | exact=True
+  SIEVE-Adapt                | med= 0.9627s |  2.05x | exact=True
+  >>> SIEVE-Adapt Policy: {'selected_policy': 'CPU-InRAM+LazySubspaceCert', 'pb_surv_pairs': 290, 'pb_surv_frac': 0.4833, 'selector_overhead_s': 0.01539} | Oracle-Fixed=Mure-Opt (1.0743s) | Adapt/Oracle=0.896x
+
+=== [P4 Adaptive Policy] lenet5-mnist_locked_FO_s42_cpu (reps=5) ===
+  Vanilla-Score              | med=42.5126s |  1.00x | exact=True
+  Mure-Opt                   | med= 3.2502s | 13.08x | exact=True
+  Vanilla+Margin-ES          | med=23.1577s |  1.84x | exact=True
+  SIEVE-Lite                 | med= 1.8474s | 23.01x | exact=True
+  SIEVE-Score                | med= 2.0828s | 20.41x | exact=True
+  SIEVE-Adapt                | med= 1.9713s | 21.57x | exact=True
+  >>> SIEVE-Adapt Policy: {'selected_policy': 'CPU-InRAM+LazySubspaceCert', 'pb_surv_pairs': 416, 'pb_surv_frac': 0.52, 'selector_overhead_s': 0.02641} | Oracle-Fixed=SIEVE-Lite (1.8474s) | Adapt/Oracle=1.067x
+
+=== [P4 Adaptive Policy] lenet5-mnist_locked_r1_s43_cpu (reps=5) ===
+  Vanilla-Score              | med=40.1765s |  1.00x | exact=True
+  Mure-Opt                   | med= 4.5578s |  8.81x | exact=True
+  Vanilla+Margin-ES          | med=16.3890s |  2.45x | exact=True
+  SIEVE-Lite                 | med= 1.7650s | 22.76x | exact=True
+  SIEVE-Score                | med= 1.9225s | 20.90x | exact=True
+  SIEVE-Adapt                | med= 1.7993s | 22.33x | exact=True
+  >>> SIEVE-Adapt Policy: {'selected_policy': 'CPU-InRAM+LazySubspaceCert', 'pb_surv_pairs': 292, 'pb_surv_frac': 0.365, 'selector_overhead_s': 0.02173} | Oracle-Fixed=SIEVE-Lite (1.7650s) | Adapt/Oracle=1.019x
+
+=== [P4 Adaptive Policy] lenet5-mnist_hard_std0.03_cpu (reps=5) ===
+  Vanilla-Score              | med=29.6283s |  1.00x | exact=True
+  Mure-Opt                   | med= 1.4028s | 21.12x | exact=True
+  Vanilla+Margin-ES          | med=23.5085s |  1.26x | exact=True
+  SIEVE-Lite                 | med= 1.5986s | 18.53x | exact=True
+  SIEVE-Score                | med= 1.6091s | 18.41x | exact=True
+  SIEVE-Adapt                | med= 1.4022s | 21.13x | exact=True
+  >>> SIEVE-Adapt Policy: {'selected_policy': 'CPU-InRAM+LazySubspaceCert', 'pb_surv_pairs': 435, 'pb_surv_frac': 0.725, 'selector_overhead_s': 0.02368} | Oracle-Fixed=Mure-Opt (1.4028s) | Adapt/Oracle=1.000x
+
+=== [P4 Adaptive Policy] lenet5-emnist_locked_FO_s42_cpu (reps=5) ===
+  Vanilla-Score              | med=61.7476s |  1.00x | exact=True
+  Mure-Opt                   | med= 3.6915s | 16.73x | exact=True
+  Vanilla+Margin-ES          | med=21.0075s |  2.94x | exact=True
+  SIEVE-Lite                 | med= 2.0670s | 29.87x | exact=True
+  SIEVE-Score                | med= 2.1993s | 28.08x | exact=True
+  SIEVE-Adapt                | med= 2.3607s | 26.16x | exact=True
+  >>> SIEVE-Adapt Policy: {'selected_policy': 'CPU-InRAM+LazySubspaceCert', 'pb_surv_pairs': 478, 'pb_surv_frac': 0.3064, 'selector_overhead_s': 0.02722} | Oracle-Fixed=SIEVE-Lite (2.0670s) | Adapt/Oracle=1.142x
+
+=== [P4 Adaptive Policy] lenet5-emnist_locked_r1_s43_cpu (reps=5) ===
+  Vanilla-Score              | med=61.2169s |  1.00x | exact=True
+  Mure-Opt                   | med= 7.3412s |  8.34x | exact=True
+  Vanilla+Margin-ES          | med=12.9420s |  4.73x | exact=True
+  SIEVE-Lite                 | med= 1.7616s | 34.75x | exact=True
+  SIEVE-Score                | med= 2.0079s | 30.49x | exact=True
+  SIEVE-Adapt                | med= 1.8491s | 33.11x | exact=True
+  >>> SIEVE-Adapt Policy: {'selected_policy': 'CPU-InRAM+LazySubspaceCert', 'pb_surv_pairs': 289, 'pb_surv_frac': 0.1853, 'selector_overhead_s': 0.02679} | Oracle-Fixed=SIEVE-Lite (1.7616s) | Adapt/Oracle=1.050x
+
+=== [P4 Adaptive Policy] rnn-imdb_locked_FO_s42_cpu (reps=5) ===
+  Vanilla-Score              | med=181.7001s |  1.00x | exact=True
+  Mure-Opt                   | med=188.7530s |  0.96x | exact=True
+  Vanilla+Margin-ES          | med= 6.8909s | 26.37x | exact=True
+  SIEVE-Lite                 | med= 8.2217s | 22.10x | exact=True
+  SIEVE-Score                | med= 7.2615s | 25.02x | exact=True
+  SIEVE-Adapt                | med= 7.2502s | 25.06x | exact=True
+  >>> SIEVE-Adapt Policy: {'selected_policy': 'CPU-Streaming-Lite'} | Oracle-Fixed=Vanilla+Margin-ES (6.8909s) | Adapt/Oracle=1.052x
+[SAVED] /mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p4_adaptive/p4_adaptive_cpu.json

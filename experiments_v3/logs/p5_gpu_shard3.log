@@ -1,0 +1,55 @@
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_mobilenetv2-cifar10_ts42_ms42_FO_gpu | k=  1/2730 MS=0.907 | Van=11.373s | Lite= 2.90x | Adapt= 3.78x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_mobilenetv2-cifar10_ts42_ms42_r1_gpu | k= 27/2730 MS=1.000 | Van=13.223s | Lite= 4.79x | Adapt= 5.13x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_mobilenetv2-cifar10_ts42_ms42_r3_gpu | k= 81/2730 MS=1.000 | Van=13.729s | Lite= 3.14x | Adapt= 3.53x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_mobilenetv2-cifar10_ts42_ms43_FO_gpu | k=  1/2730 MS=0.865 | Van=11.899s | Lite= 3.24x | Adapt= 7.94x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_mobilenetv2-cifar10_ts42_ms43_r1_gpu | k= 27/2730 MS=1.000 | Van=12.354s | Lite= 4.09x | Adapt= 4.15x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_mobilenetv2-cifar10_ts42_ms43_r3_gpu | k= 81/2730 MS=1.000 | Van=13.266s | Lite= 4.93x | Adapt= 4.48x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_mobilenetv2-cifar10_ts42_ms44_FO_gpu | k=  1/2730 MS=0.917 | Van=10.598s | Lite= 3.45x | Adapt= 6.69x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_mobilenetv2-cifar10_ts42_ms44_r1_gpu | k= 27/2730 MS=1.000 | Van=13.002s | Lite= 4.02x | Adapt= 5.16x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_mobilenetv2-cifar10_ts42_ms44_r3_gpu | k= 81/2730 MS=1.000 | Van=11.000s | Lite= 3.91x | Adapt= 4.32x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vit-cifar10_ts42_ms42_FO_gpu        | k=  1/1546 MS=0.865 | Van=21.471s | Lite= 5.34x | Adapt= 8.89x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vit-cifar10_ts42_ms42_r1_gpu        | k= 15/1546 MS=0.998 | Van=21.983s | Lite= 9.53x | Adapt=10.96x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vit-cifar10_ts42_ms42_r3_gpu        | k= 46/1546 MS=1.000 | Van=22.340s | Lite= 9.33x | Adapt= 9.30x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vit-cifar10_ts42_ms43_FO_gpu        | k=  1/1546 MS=0.882 | Van=20.840s | Lite= 5.12x | Adapt= 9.39x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vit-cifar10_ts42_ms43_r1_gpu        | k= 15/1546 MS=1.000 | Van=22.120s | Lite= 9.57x | Adapt=10.55x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vit-cifar10_ts42_ms43_r3_gpu        | k= 46/1546 MS=1.000 | Van=22.584s | Lite= 9.18x | Adapt= 9.58x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vit-cifar10_ts42_ms44_FO_gpu        | k=  1/1546 MS=0.900 | Van=21.538s | Lite= 4.34x | Adapt= 9.96x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vit-cifar10_ts42_ms44_r1_gpu        | k= 15/1546 MS=1.000 | Van=21.899s | Lite=10.26x | Adapt=11.15x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vit-cifar10_ts42_ms44_r3_gpu        | k= 46/1546 MS=1.000 | Van=22.434s | Lite= 9.22x | Adapt=10.29x | exact=True
+[DONE] P5 GPU Shard 3

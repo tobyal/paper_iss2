@@ -1,0 +1,61 @@
+
+=== [P3.3 Tail & Cache Org] resnet10-cifar10 (locked_FO) dev=cuda ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla+Margin-ES(Direct)    | med= 6.3438s |  6.37x | exact=True
+  CPU-Cache-ClassOuter         | med=16.3345s |  2.47x | exact=True
+  Selective-Prefix(thr=0.25)   | med= 2.0626s | 19.60x | exact=True
+  Selective-Prefix(thr=0.50)   | med= 2.2563s | 17.92x | exact=True
+  GPU-Resident-Prefix(1GB)     | med= 2.4273s | 16.65x | exact=True
+  Hybrid-GPU-PhA-CPU-PhB       | med=10.0010s |  4.04x | exact=True
+
+=== [P3.3 Tail & Cache Org] resnet10-cifar10 (locked_r1) dev=cuda ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla+Margin-ES(Direct)    | med= 1.4804s | 15.75x | exact=True
+  CPU-Cache-ClassOuter         | med= 3.9607s |  5.89x | exact=True
+  Selective-Prefix(thr=0.25)   | med= 1.3399s | 17.40x | exact=True
+  Selective-Prefix(thr=0.50)   | med= 1.2565s | 18.56x | exact=True
+  GPU-Resident-Prefix(1GB)     | med= 1.3146s | 17.74x | exact=True
+  Hybrid-GPU-PhA-CPU-PhB       | med= 3.0862s |  7.56x | exact=True
+
+=== [P3.3 Tail & Cache Org] resnet10-cifar10 (hard_std0.03) dev=cuda ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla+Margin-ES(Direct)    | med=10.1918s |  1.79x | exact=True
+  CPU-Cache-ClassOuter         | med=22.9776s |  0.79x | exact=True
+  Selective-Prefix(thr=0.25)   | med= 3.7093s |  4.91x | exact=True
+  Selective-Prefix(thr=0.50)   | med= 4.5701s |  3.99x | exact=True
+  GPU-Resident-Prefix(1GB)     | med= 3.6873s |  4.94x | exact=True
+  Hybrid-GPU-PhA-CPU-PhB       | med=17.6874s |  1.03x | exact=True
+
+=== [P3.3 Tail & Cache Org] mobilenetv2-cifar10 (locked_FO) dev=cuda ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla+Margin-ES(Direct)    | med= 1.4022s |  5.61x | exact=True
+  CPU-Cache-ClassOuter         | med= 3.7270s |  2.11x | exact=True
+  Selective-Prefix(thr=0.25)   | med= 0.6673s | 11.79x | exact=True
+  Selective-Prefix(thr=0.50)   | med= 1.5610s |  5.04x | exact=True
+  GPU-Resident-Prefix(1GB)     | med= 1.7321s |  4.54x | exact=True
+  Hybrid-GPU-PhA-CPU-PhB       | med= 2.1045s |  3.74x | exact=True
+
+=== [P3.3 Tail & Cache Org] mobilenetv2-cifar10 (locked_r1) dev=cuda ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla+Margin-ES(Direct)    | med= 0.9510s | 12.16x | exact=True
+  CPU-Cache-ClassOuter         | med= 1.0717s | 10.79x | exact=True
+  Selective-Prefix(thr=0.25)   | med= 0.8038s | 14.39x | exact=True
+  Selective-Prefix(thr=0.50)   | med= 0.7620s | 15.18x | exact=True
+  GPU-Resident-Prefix(1GB)     | med= 0.7080s | 16.34x | exact=True
+  Hybrid-GPU-PhA-CPU-PhB       | med= 0.8299s | 13.94x | exact=True
+
+=== [P3.3 Tail & Cache Org] vit-cifar10 (locked_FO) dev=cuda ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla+Margin-ES(Direct)    | med= 2.8481s |  4.86x | exact=True
+  CPU-Cache-ClassOuter         | med= 2.5702s |  5.38x | exact=True
+  Selective-Prefix(thr=0.25)   | med= 1.2284s | 11.26x | exact=True
+  Selective-Prefix(thr=0.50)   | med= 1.2640s | 10.94x | exact=True
+  GPU-Resident-Prefix(1GB)     | med= 1.2790s | 10.81x | exact=True
+  Hybrid-GPU-PhA-CPU-PhB       | med= 2.1237s |  6.51x | exact=True
+[SAVED] P3.3 (gpu)

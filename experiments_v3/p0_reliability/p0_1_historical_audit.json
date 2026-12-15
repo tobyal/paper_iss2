@@ -1,0 +1,923 @@
+{
+  "v1_file_summaries": {
+    "audit_pilot2.json": {
+      "type": "dict"
+    },
+    "bottleneck_audit_all.json": {
+      "type": "dict"
+    },
+    "pilot_bench_cpu.json": {
+      "type": "dict"
+    },
+    "rq1_locked_cpu.json": {
+      "total_rows": 456,
+      "verbatim_rows": 64,
+      "devices": {
+        "cpu": 456
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 383
+    },
+    "rq1_part1a_fcnn_clean.json": {
+      "total_rows": 144,
+      "verbatim_rows": 0,
+      "devices": {
+        "cpu": 144
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 126
+    },
+    "rq1_part1a_mlplenet.json": {
+      "total_rows": 240,
+      "verbatim_rows": 0,
+      "devices": {
+        "cpu": 240
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 210
+    },
+    "rq1_part1b_emnist.json": {
+      "total_rows": 48,
+      "verbatim_rows": 0,
+      "devices": {
+        "cpu": 48
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 42
+    },
+    "rq1_part2b_rnn.json": {
+      "total_rows": 48,
+      "verbatim_rows": 0,
+      "devices": {
+        "cpu": 48
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 42
+    },
+    "rq1_part2c_vit.json": {
+      "total_rows": 48,
+      "verbatim_rows": 0,
+      "devices": {
+        "cpu": 48
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 42
+    },
+    "rq1_part3_resnet_r1_s42.json": {
+      "total_rows": 8,
+      "verbatim_rows": 0,
+      "devices": {
+        "cpu": 8
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 7
+    },
+    "rq2_part2_scaling.json": {
+      "total_rows": 216,
+      "verbatim_rows": 0,
+      "devices": {
+        "cpu": 216
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 204
+    },
+    "rq2_scaling_cpu.json": {
+      "total_rows": 432,
+      "verbatim_rows": 216,
+      "devices": {
+        "cpu": 432
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 384
+    },
+    "rq3_ablation_cpu.json": {
+      "total_rows": 264,
+      "verbatim_rows": 0,
+      "devices": {
+        "cpu": 264
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 264
+    },
+    "rq3_part1_abl.json": {
+      "total_rows": 144,
+      "verbatim_rows": 0,
+      "devices": {
+        "cpu": 144
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 144
+    },
+    "rq3_part1_mlplenet.json": {
+      "total_rows": 96,
+      "verbatim_rows": 0,
+      "devices": {
+        "cpu": 96
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 96
+    },
+    "rq3_part2_abl.json": {
+      "total_rows": 96,
+      "verbatim_rows": 0,
+      "devices": {
+        "cpu": 96
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 96
+    },
+    "rq3_part3_mob_abl.json": {
+      "total_rows": 24,
+      "verbatim_rows": 0,
+      "devices": {
+        "cpu": 24
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 24
+    },
+    "rq4_gpu.json": {
+      "total_rows": 160,
+      "verbatim_rows": 0,
+      "devices": {
+        "cuda": 160
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 140
+    },
+    "rq5_memory_audit.json": {
+      "total_rows": 10,
+      "verbatim_rows": 0,
+      "devices": {
+        "null": 10
+      },
+      "has_class_matrix_diff": 0,
+      "has_per_mut_kc_diff_nonneg": 0
+    },
+    "statistical_summary.json": {
+      "type": "dict"
+    }
+  },
+  "v1_verbatim_log_by_file": {
+    "rq1_locked_cpu.json": {
+      "total_rows": 456,
+      "verbatim_rows": 64,
+      "verbatim_configs": [
+        [
+          "mobilenetv2-cifar10",
+          "1%",
+          42,
+          "cpu"
+        ],
+        [
+          "mobilenetv2-cifar10",
+          "1%",
+          43,
+          "cpu"
+        ],
+        [
+          "mobilenetv2-cifar10",
+          "1%",
+          44,
+          "cpu"
+        ],
+        [
+          "mobilenetv2-cifar10",
+          "FO",
+          42,
+          "cpu"
+        ],
+        [
+          "mobilenetv2-cifar10",
+          "FO",
+          43,
+          "cpu"
+        ],
+        [
+          "mobilenetv2-cifar10",
+          "FO",
+          44,
+          "cpu"
+        ],
+        [
+          "resnet10-cifar10",
+          "FO",
+          42,
+          "cpu"
+        ],
+        [
+          "resnet10-cifar10",
+          "FO",
+          43,
+          "cpu"
+        ]
+      ]
+    },
+    "rq2_scaling_cpu.json": {
+      "total_rows": 432,
+      "verbatim_rows": 216,
+      "verbatim_configs": [
+        [
+          "fcnn-fmnist",
+          "1%",
+          42,
+          "cpu"
+        ],
+        [
+          "fcnn-fmnist",
+          "1%",
+          43,
+          "cpu"
+        ],
+        [
+          "fcnn-fmnist",
+          "1%",
+          44,
+          "cpu"
+        ],
+        [
+          "fcnn-fmnist",
+          "3%",
+          42,
+          "cpu"
+        ],
+        [
+          "fcnn-fmnist",
+          "3%",
+          43,
+          "cpu"
+        ],
+        [
+          "fcnn-fmnist",
+          "3%",
+          44,
+          "cpu"
+        ],
+        [
+          "fcnn-fmnist",
+          "5%",
+          42,
+          "cpu"
+        ],
+        [
+          "fcnn-fmnist",
+          "5%",
+          43,
+          "cpu"
+        ],
+        [
+          "fcnn-fmnist",
+          "5%",
+          44,
+          "cpu"
+        ],
+        [
+          "fcnn-fmnist",
+          "FO",
+          42,
+          "cpu"
+        ],
+        [
+          "fcnn-fmnist",
+          "FO",
+          43,
+          "cpu"
+        ],
+        [
+          "fcnn-fmnist",
+          "FO",
+          44,
+          "cpu"
+        ],
+        [
+          "rnn-imdb",
+          "1%",
+          42,
+          "cpu"
+        ],
+        [
+          "rnn-imdb",
+          "1%",
+          43,
+          "cpu"
+        ],
+        [
+          "rnn-imdb",
+          "1%",
+          44,
+          "cpu"
+        ],
+        [
+          "rnn-imdb",
+          "3%",
+          42,
+          "cpu"
+        ],
+        [
+          "rnn-imdb",
+          "3%",
+          43,
+          "cpu"
+        ],
+        [
+          "rnn-imdb",
+          "3%",
+          44,
+          "cpu"
+        ],
+        [
+          "rnn-imdb",
+          "5%",
+          42,
+          "cpu"
+        ],
+        [
+          "rnn-imdb",
+          "5%",
+          43,
+          "cpu"
+        ],
+        [
+          "rnn-imdb",
+          "5%",
+          44,
+          "cpu"
+        ],
+        [
+          "rnn-imdb",
+          "FO",
+          42,
+          "cpu"
+        ],
+        [
+          "rnn-imdb",
+          "FO",
+          43,
+          "cpu"
+        ],
+        [
+          "rnn-imdb",
+          "FO",
+          44,
+          "cpu"
+        ],
+        [
+          "vit-cifar10",
+          "1%",
+          42,
+          "cpu"
+        ],
+        [
+          "vit-cifar10",
+          "1%",
+          43,
+          "cpu"
+        ],
+        [
+          "vit-cifar10",
+          "1%",
+          44,
+          "cpu"
+        ],
+        [
+          "vit-cifar10",
+          "3%",
+          42,
+          "cpu"
+        ],
+        [
+          "vit-cifar10",
+          "3%",
+          43,
+          "cpu"
+        ],
+        [
+          "vit-cifar10",
+          "3%",
+          44,
+          "cpu"
+        ],
+        [
+          "vit-cifar10",
+          "5%",
+          42,
+          "cpu"
+        ],
+        [
+          "vit-cifar10",
+          "5%",
+          43,
+          "cpu"
+        ],
+        [
+          "vit-cifar10",
+          "5%",
+          44,
+          "cpu"
+        ],
+        [
+          "vit-cifar10",
+          "FO",
+          42,
+          "cpu"
+        ],
+        [
+          "vit-cifar10",
+          "FO",
+          43,
+          "cpu"
+        ],
+        [
+          "vit-cifar10",
+          "FO",
+          44,
+          "cpu"
+        ]
+      ]
+    }
+  },
+  "v1_unique_verbatim_configs_count": 44,
+  "v2_reverify_matched_count": 43,
+  "v2_reverify_missing_configs": [
+    {
+      "model": "resnet10-cifar10",
+      "ratio": "FO",
+      "seed": 42,
+      "orig_device": "cpu"
+    }
+  ],
+  "v2_reverify_extra_non_verbatim_configs": [
+    {
+      "model": "resnet10-cifar10",
+      "ratio": "FO",
+      "seed": 44,
+      "reverify_device": "cuda"
+    }
+  ],
+  "v2_reverify_cpu_vs_gpu_device_mismatches_count": 31,
+  "v2_reverify_cpu_vs_gpu_device_mismatches": [
+    {
+      "model": "mobilenetv2-cifar10",
+      "ratio": "1%",
+      "seed": 42,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "mobilenetv2-cifar10",
+      "ratio": "1%",
+      "seed": 43,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "mobilenetv2-cifar10",
+      "ratio": "1%",
+      "seed": 44,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "mobilenetv2-cifar10",
+      "ratio": "FO",
+      "seed": 42,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "mobilenetv2-cifar10",
+      "ratio": "FO",
+      "seed": 43,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "mobilenetv2-cifar10",
+      "ratio": "FO",
+      "seed": 44,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "resnet10-cifar10",
+      "ratio": "FO",
+      "seed": 43,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "rnn-imdb",
+      "ratio": "1%",
+      "seed": 42,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "rnn-imdb",
+      "ratio": "1%",
+      "seed": 43,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "rnn-imdb",
+      "ratio": "1%",
+      "seed": 44,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "rnn-imdb",
+      "ratio": "3%",
+      "seed": 42,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "rnn-imdb",
+      "ratio": "3%",
+      "seed": 43,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "rnn-imdb",
+      "ratio": "3%",
+      "seed": 44,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "rnn-imdb",
+      "ratio": "5%",
+      "seed": 42,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "rnn-imdb",
+      "ratio": "5%",
+      "seed": 43,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "rnn-imdb",
+      "ratio": "5%",
+      "seed": 44,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "rnn-imdb",
+      "ratio": "FO",
+      "seed": 42,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "rnn-imdb",
+      "ratio": "FO",
+      "seed": 43,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "rnn-imdb",
+      "ratio": "FO",
+      "seed": 44,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "vit-cifar10",
+      "ratio": "1%",
+      "seed": 42,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "vit-cifar10",
+      "ratio": "1%",
+      "seed": 43,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "vit-cifar10",
+      "ratio": "1%",
+      "seed": 44,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "vit-cifar10",
+      "ratio": "3%",
+      "seed": 42,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "vit-cifar10",
+      "ratio": "3%",
+      "seed": 43,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "vit-cifar10",
+      "ratio": "3%",
+      "seed": 44,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "vit-cifar10",
+      "ratio": "5%",
+      "seed": 42,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "vit-cifar10",
+      "ratio": "5%",
+      "seed": 43,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "vit-cifar10",
+      "ratio": "5%",
+      "seed": 44,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "vit-cifar10",
+      "ratio": "FO",
+      "seed": 42,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "vit-cifar10",
+      "ratio": "FO",
+      "seed": 43,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    },
+    {
+      "model": "vit-cifar10",
+      "ratio": "FO",
+      "seed": 44,
+      "orig_device": "cpu",
+      "reverify_device": "cuda"
+    }
+  ],
+  "v2_inventory": {
+    "phase1_regression": {
+      "file_count": 1,
+      "recorded_errors": []
+    },
+    "phase2_pilot": {
+      "file_count": 13,
+      "recorded_errors": [
+        {
+          "file": "resnet10-cifar10_FO_s42_cuda.json",
+          "method": "Mure-Opt",
+          "error": "CUDA out of memory. Tried to allocate 64.00 MiB. GPU "
+        },
+        {
+          "file": "resnet10-cifar10_FO_s42_cuda.json",
+          "method": "Mure-Opt+Margin-ES",
+          "error": "CUDA out of memory. Tried to allocate 64.00 MiB. GPU "
+        }
+      ]
+    },
+    "phase3_prefix": {
+      "file_count": 6,
+      "recorded_errors": []
+    },
+    "phase3_witness": {
+      "file_count": 13,
+      "recorded_errors": []
+    },
+    "phase3_controlled": {
+      "file_count": 2,
+      "recorded_errors": []
+    },
+    "phase4_ablations": {
+      "file_count": 8,
+      "recorded_errors": []
+    },
+    "phase4_sensitivity": {
+      "file_count": 7,
+      "recorded_errors": []
+    },
+    "phase5_gpu_strong": {
+      "file_count": 6,
+      "recorded_errors": []
+    },
+    "phase5_memory": {
+      "file_count": 2,
+      "recorded_errors": []
+    },
+    "phase5_scaling": {
+      "file_count": 4,
+      "recorded_errors": []
+    },
+    "phase5_large_models": {
+      "file_count": 2,
+      "recorded_errors": []
+    },
+    "phase6_reverify": {
+      "file_count": 44,
+      "recorded_errors": []
+    },
+    "phase6_statistics": {
+      "file_count": 2,
+      "recorded_errors": []
+    },
+    "phase7_downstream": {
+      "file_count": 1,
+      "recorded_errors": []
+    }
+  },
+  "p0_1_repaired_runs_summary": {
+    "resnet10-cifar10_FO_s42_cuda": {
+      "Vanilla": {
+        "speedup": 1.0,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": 0
+      },
+      "Mure-Opt": {
+        "speedup": 0.3717,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": 0
+      },
+      "Vanilla+Margin-ES": {
+        "speedup": 2.5435,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "Mure-Opt+Margin-ES": {
+        "speedup": 2.8099,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "SIEVE-Lite": {
+        "speedup": 2.8143,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "SIEVE-Score": {
+        "speedup": 1.5628,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "SIEVE-Matrix": {
+        "speedup": 0.4216,
+        "exact_ok": false,
+        "D_diff": 0,
+        "K_diff": 1
+      }
+    },
+    "resnet10-cifar10_r1_s42_cuda": {
+      "Vanilla": {
+        "speedup": 1.0,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": 0
+      },
+      "Mure-Opt": {
+        "speedup": 0.3836,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": 0
+      },
+      "Vanilla+Margin-ES": {
+        "speedup": 12.9223,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "Mure-Opt+Margin-ES": {
+        "speedup": 5.4206,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "SIEVE-Lite": {
+        "speedup": 5.146,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "SIEVE-Score": {
+        "speedup": 1.8737,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "SIEVE-Matrix": {
+        "speedup": 0.2798,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": 0
+      }
+    },
+    "resnet10-cifar10_r1_s43_cuda": {
+      "Vanilla": {
+        "speedup": 1.0,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": 0
+      },
+      "Mure-Opt": {
+        "speedup": 0.3234,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": 0
+      },
+      "Vanilla+Margin-ES": {
+        "speedup": 10.8822,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "Mure-Opt+Margin-ES": {
+        "speedup": 7.8301,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "SIEVE-Lite": {
+        "speedup": 6.7604,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "SIEVE-Score": {
+        "speedup": 2.0203,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "SIEVE-Matrix": {
+        "speedup": 0.2465,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": 0
+      }
+    },
+    "resnet10-cifar10_r1_s44_cuda": {
+      "Vanilla": {
+        "speedup": 1.0,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": 0
+      },
+      "Mure-Opt": {
+        "speedup": 0.4118,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": 0
+      },
+      "Vanilla+Margin-ES": {
+        "speedup": 8.415,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "Mure-Opt+Margin-ES": {
+        "speedup": 4.8199,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "SIEVE-Lite": {
+        "speedup": 4.4925,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "SIEVE-Score": {
+        "speedup": 1.8488,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": null
+      },
+      "SIEVE-Matrix": {
+        "speedup": 0.2373,
+        "exact_ok": true,
+        "D_diff": 0,
+        "K_diff": 0
+      }
+    }
+  }
+}

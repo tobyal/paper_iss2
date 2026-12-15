@@ -1,0 +1,189 @@
+{
+  "point_id": "main_fcnn-fmnist_ts42_ms43_r3_cpu",
+  "axis": "main",
+  "model": "fcnn-fmnist",
+  "device": "cpu",
+  "train_seed": 42,
+  "mut_seed": 43,
+  "ratio": 0.03,
+  "ratio_tag": "r3",
+  "std_dev": 0.5,
+  "op_filter": null,
+  "num_mutants": 80,
+  "N": 10000,
+  "num_classes": 10,
+  "batch_size": 512,
+  "k_units": 4,
+  "total_mutable_units": 160,
+  "is_fo_collapse": false,
+  "ms_dm": 0.90875,
+  "ms_classic": 1.0,
+  "peak_rss_mb": 964.82,
+  "methods": {
+    "Vanilla-Score": {
+      "median_s": 1.88443,
+      "mean_s": 1.88098,
+      "iqr_s": 0.04156,
+      "cv_pct": 2.22,
+      "speedup": 1.0,
+      "raw_s": [
+        1.92081,
+        1.83769,
+        1.88443
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.90875,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "Mure-Opt": {
+      "median_s": 1.80689,
+      "mean_s": 1.80526,
+      "iqr_s": 0.03864,
+      "cv_pct": 2.14,
+      "speedup": 1.0429,
+      "raw_s": [
+        1.7658,
+        1.84308,
+        1.80689
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.90875,
+      "ms_classic": 1.0,
+      "extra": {
+        "num_clusters": 2
+      }
+    },
+    "Vanilla+Margin-ES": {
+      "median_s": 0.49099,
+      "mean_s": 0.47595,
+      "iqr_s": 0.02913,
+      "cv_pct": 6.7,
+      "speedup": 3.838,
+      "raw_s": [
+        0.49099,
+        0.4393,
+        0.49756
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.90875,
+      "ms_classic": 1.0,
+      "extra": {
+        "eval_inputs": 73335,
+        "fwd_calls": 443
+      }
+    },
+    "SIEVE-Lite": {
+      "median_s": 0.49597,
+      "mean_s": 0.4903,
+      "iqr_s": 0.00915,
+      "cv_pct": 2.12,
+      "speedup": 3.7995,
+      "raw_s": [
+        0.47831,
+        0.49661,
+        0.49597
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.90875,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Score": {
+      "median_s": 0.51547,
+      "mean_s": 0.52548,
+      "iqr_s": 0.01561,
+      "cv_pct": 3.4,
+      "speedup": 3.6558,
+      "raw_s": [
+        0.54609,
+        0.51547,
+        0.51488
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.90875,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Adapt": {
+      "median_s": 0.53768,
+      "mean_s": 0.53223,
+      "iqr_s": 0.01005,
+      "cv_pct": 2.09,
+      "speedup": 3.5047,
+      "raw_s": [
+        0.53955,
+        0.51945,
+        0.53768
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.90875,
+      "ms_classic": 1.0,
+      "extra": {
+        "selected_policy": "CPU-InRAM-Lite",
+        "pb_surv_pairs": 87,
+        "pb_surv_frac": 0.1087,
+        "selector_overhead_s": 0.00013
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "3847ebdc80abb7609c5417eb538c7d18ee3bcbf5",
+      "branch": "exp/v3-core-verify",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-15T18:21:44.308561+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": false,
+      "cuda_version": "11.8",
+      "cudnn_version": null,
+      "device": "cpu",
+      "num_threads": 2,
+      "num_interop_threads": 144,
+      "omp_num_threads": "2",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": null,
+      "cuda_matmul_allow_tf32": null,
+      "cudnn_deterministic": null,
+      "cudnn_benchmark": null,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    },
+    "dataset_sha256": "6cb7cc870a061ef7327f541a4b5038d334fac0ab65f5a74f860b74679dbc4e4f"
+  }
+}

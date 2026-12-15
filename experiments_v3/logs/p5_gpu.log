@@ -1,0 +1,74 @@
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet10-cifar10_ts42_ms42_FO_gpu   | k=  1/3018 MS=0.803 | Van=18.402s | Lite= 1.38x | Adapt= 8.54x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet10-cifar10_ts42_ms42_r1_gpu   | k= 30/3018 MS=0.990 | Van=20.755s | Lite= 4.16x | Adapt=12.46x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet10-cifar10_ts42_ms42_r3_gpu   | k= 90/3018 MS=1.000 | Van=21.570s | Lite= 6.99x | Adapt= 8.76x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet10-cifar10_ts42_ms43_FO_gpu   | k=  1/3018 MS=0.663 | Van=20.614s | Lite= 2.55x | Adapt= 7.65x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet10-cifar10_ts42_ms43_r1_gpu   | k= 30/3018 MS=0.987 | Van=82.111s | Lite= 4.48x | Adapt= 5.07x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet10-cifar10_ts42_ms43_r3_gpu   | k= 90/3018 MS=0.987 | Van=62.469s | Lite= 4.19x | Adapt= 5.78x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet10-cifar10_ts42_ms44_FO_gpu   | k=  1/3018 MS=0.643 | Van=55.370s | Lite= 3.02x | Adapt= 5.56x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet10-cifar10_ts42_ms44_r1_gpu   | k= 30/3018 MS=0.980 | Van=59.002s | Lite= 4.33x | Adapt= 5.92x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet10-cifar10_ts42_ms44_r3_gpu   | k= 90/3018 MS=0.997 | Van=59.443s | Lite= 6.73x | Adapt= 5.80x | exact=True
+  [SKIP CACHED] main_mobilenetv2-cifar10_ts42_ms42_FO_gpu
+  [SKIP CACHED] main_mobilenetv2-cifar10_ts42_ms42_r1_gpu
+  [SKIP CACHED] main_mobilenetv2-cifar10_ts42_ms42_r3_gpu
+  [SKIP CACHED] main_mobilenetv2-cifar10_ts42_ms43_FO_gpu
+  [SKIP CACHED] main_mobilenetv2-cifar10_ts42_ms43_r1_gpu
+  [SKIP CACHED] main_mobilenetv2-cifar10_ts42_ms43_r3_gpu
+  [SKIP CACHED] main_mobilenetv2-cifar10_ts42_ms44_FO_gpu
+  [SKIP CACHED] main_mobilenetv2-cifar10_ts42_ms44_r1_gpu
+  [SKIP CACHED] main_mobilenetv2-cifar10_ts42_ms44_r3_gpu
+  [SKIP CACHED] main_vit-cifar10_ts42_ms42_FO_gpu
+  [SKIP CACHED] main_vit-cifar10_ts42_ms42_r1_gpu
+  [SKIP CACHED] main_vit-cifar10_ts42_ms42_r3_gpu
+  [SKIP CACHED] main_vit-cifar10_ts42_ms43_FO_gpu
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vit-cifar10_ts42_ms43_r1_gpu        | k= 15/1546 MS=1.000 | Van=36.030s | Lite= 5.32x | Adapt= 4.92x | exact=True
+  [SKIP CACHED] main_vit-cifar10_ts42_ms43_r3_gpu
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vit-cifar10_ts42_ms44_FO_gpu        | k=  1/1546 MS=0.900 | Van=30.821s | Lite= 4.42x | Adapt= 5.99x | exact=True
+  [SKIP CACHED] main_vit-cifar10_ts42_ms44_r1_gpu
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vit-cifar10_ts42_ms44_r3_gpu        | k= 46/1546 MS=1.000 | Van=37.152s | Lite= 5.44x | Adapt= 5.22x | exact=True
+  [SKIP CACHED] main_resnet18_ts42_ms42_FO_gpu
+  [SKIP CACHED] main_resnet18_ts42_ms42_r1_gpu
+  [SKIP CACHED] main_resnet18_ts42_ms43_FO_gpu
+  [SKIP CACHED] main_resnet18_ts42_ms43_r1_gpu
+  [SKIP CACHED] main_vgg11_bn_ts42_ms42_FO_gpu
+  [SKIP CACHED] main_vgg11_bn_ts42_ms42_r1_gpu
+  [SKIP CACHED] main_vgg11_bn_ts42_ms43_FO_gpu
+  [SKIP CACHED] main_vgg11_bn_ts42_ms43_r1_gpu
+  [SKIP CACHED] hard_resnet10-cifar10_sd0.03_gpu
+  [SKIP CACHED] hard_mobilenetv2-cifar10_sd0.03_gpu
+  [SKIP CACHED] hard_vit-cifar10_sd0.03_gpu
+  [SKIP CACHED] hard_resnet18_sd0.03_gpu
+  [SKIP CACHED] hard_vgg11_bn_sd0.03_gpu
+  [SKIP CACHED] op_resnet10-cifar10_gf_gpu
+  [SKIP CACHED] op_resnet10-cifar10_ws_gpu
+  [SKIP CACHED] op_resnet10-cifar10_nai_gpu
+  [SKIP CACHED] op_resnet10-cifar10_neb_gpu
+  [SKIP CACHED] scaleN_mobilenetv2_N1000_gpu
+  [SKIP CACHED] scaleN_mobilenetv2_N5000_gpu
+  [SKIP CACHED] scaleN_mobilenetv2_N10000_gpu
+  [SKIP CACHED] scaleM_mobilenetv2_M10_gpu
+  [SKIP CACHED] scaleM_mobilenetv2_M30_gpu
+  [SKIP CACHED] scaleM_mobilenetv2_M80_gpu

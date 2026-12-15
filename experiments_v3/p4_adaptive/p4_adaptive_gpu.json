@@ -1,0 +1,918 @@
+{
+  "results": {
+    "resnet10-cifar10_locked_FO_s42_cuda": {
+      "model": "resnet10-cifar10",
+      "tag": "locked_FO_s42",
+      "device": "cuda",
+      "ms_dm": 0.80333,
+      "oracle_best_fixed": "Mure-GPU+Margin-ES(1GB)",
+      "oracle_best_s": 2.49571,
+      "adapt_vs_oracle_ratio": 1.3269,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 19.01377,
+          "speedup": 1.0,
+          "raw_s": [
+            18.81835,
+            35.5451,
+            37.53509,
+            19.01377,
+            17.00484
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8033333333333333,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 44.38768,
+          "speedup": 0.4284,
+          "raw_s": [
+            44.38768,
+            65.84935,
+            60.07415,
+            43.03406,
+            44.2649
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8033333333333333,
+          "extra": {
+            "num_clusters": 6
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 5.18248,
+          "speedup": 3.6689,
+          "raw_s": [
+            5.18248,
+            3.91581,
+            9.63263,
+            5.7096,
+            3.91772
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8033333333333333,
+          "extra": {
+            "eval_inputs": 53626,
+            "fwd_calls": 307
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 9.83472,
+          "speedup": 1.9333,
+          "raw_s": [
+            8.1904,
+            14.2038,
+            11.6572,
+            9.83472,
+            8.94474
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8033333333333333,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 18.69464,
+          "speedup": 1.0171,
+          "raw_s": [
+            29.50185,
+            25.31508,
+            18.69464,
+            16.96942,
+            16.15644
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8033333333333333,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 3.31145,
+          "speedup": 5.7418,
+          "raw_s": [
+            3.31145,
+            2.48623,
+            4.27565,
+            4.05,
+            2.03266
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8033333333333333,
+          "extra": {
+            "memo_mmi_map": {
+              "1": true,
+              "8": true,
+              "11": true,
+              "12": true,
+              "17": true,
+              "20": true
+            },
+            "mutants_using_memo_pct": 100.0,
+            "selected_policy": "GPU-Selective-Prefix-Margin-ES"
+          }
+        },
+        "Mure-GPU+Margin-ES(1GB)": {
+          "median_s": 2.49571,
+          "speedup": 7.6186,
+          "raw_s": [
+            2.84201,
+            2.0431,
+            4.84172,
+            2.49571,
+            1.98806
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8033333333333333,
+          "extra": null
+        }
+      }
+    },
+    "resnet10-cifar10_locked_r1_s43_cuda": {
+      "model": "resnet10-cifar10",
+      "tag": "locked_r1_s43",
+      "device": "cuda",
+      "ms_dm": 0.98667,
+      "oracle_best_fixed": "Vanilla+Margin-ES",
+      "oracle_best_s": 1.72362,
+      "adapt_vs_oracle_ratio": 3.1137,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 46.19707,
+          "speedup": 1.0,
+          "raw_s": [
+            18.30376,
+            17.77334,
+            46.19707,
+            48.39698,
+            57.41332
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9866666666666667,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 46.40571,
+          "speedup": 0.9955,
+          "raw_s": [
+            46.40571,
+            43.16043,
+            64.75629,
+            39.78517,
+            97.1127
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9866666666666667,
+          "extra": {
+            "num_clusters": 4
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 1.72362,
+          "speedup": 26.8024,
+          "raw_s": [
+            1.67197,
+            1.51416,
+            1.72362,
+            4.13068,
+            6.29403
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9866666666666667,
+          "extra": {
+            "eval_inputs": 5142,
+            "fwd_calls": 98
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 5.18509,
+          "speedup": 8.9096,
+          "raw_s": [
+            2.22166,
+            2.06907,
+            7.47836,
+            5.18509,
+            8.14668
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9866666666666667,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 10.53935,
+          "speedup": 4.3833,
+          "raw_s": [
+            7.72794,
+            6.89565,
+            11.68903,
+            10.53935,
+            17.04296
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9866666666666667,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 5.36682,
+          "speedup": 8.6079,
+          "raw_s": [
+            1.43769,
+            1.30166,
+            5.64754,
+            5.36682,
+            7.61182
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9866666666666667,
+          "extra": {
+            "memo_mmi_map": {
+              "0": false,
+              "1": false,
+              "2": false,
+              "4": true
+            },
+            "mutants_using_memo_pct": 33.3,
+            "selected_policy": "GPU-Selective-Prefix-Margin-ES"
+          }
+        },
+        "Mure-GPU+Margin-ES(1GB)": {
+          "median_s": 3.277,
+          "speedup": 14.0974,
+          "raw_s": [
+            1.21431,
+            1.2687,
+            8.07031,
+            3.69948,
+            3.277
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9866666666666667,
+          "extra": null
+        }
+      }
+    },
+    "resnet10-cifar10_hard_std0.03_cuda": {
+      "model": "resnet10-cifar10",
+      "tag": "hard_std0.03",
+      "device": "cuda",
+      "ms_dm": 0.71,
+      "oracle_best_fixed": "Mure-GPU+Margin-ES(1GB)",
+      "oracle_best_s": 6.99754,
+      "adapt_vs_oracle_ratio": 0.7821,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 37.18662,
+          "speedup": 1.0,
+          "raw_s": [
+            46.35287,
+            37.18662,
+            37.31541,
+            35.34407,
+            34.99843
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.71,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 36.11742,
+          "speedup": 1.0296,
+          "raw_s": [
+            37.11058,
+            36.87204,
+            33.89268,
+            36.11742,
+            32.26611
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.71,
+          "extra": {
+            "num_clusters": 5
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 11.60599,
+          "speedup": 3.2041,
+          "raw_s": [
+            16.92973,
+            11.60599,
+            11.39282,
+            11.09369,
+            11.89796
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.71,
+          "extra": {
+            "eval_inputs": 79014,
+            "fwd_calls": 406
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 18.50855,
+          "speedup": 2.0092,
+          "raw_s": [
+            23.42543,
+            17.26004,
+            18.50855,
+            15.9066,
+            18.88521
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.71,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 29.14577,
+          "speedup": 1.2759,
+          "raw_s": [
+            34.99187,
+            28.3507,
+            28.77754,
+            29.14577,
+            29.20158
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.71,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 5.47307,
+          "speedup": 6.7945,
+          "raw_s": [
+            5.24972,
+            5.76207,
+            4.93745,
+            5.5467,
+            5.47307
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.71,
+          "extra": {
+            "memo_mmi_map": {
+              "8": true,
+              "11": true,
+              "12": true,
+              "13": true,
+              "15": true
+            },
+            "mutants_using_memo_pct": 100.0,
+            "selected_policy": "GPU-Selective-Prefix-Margin-ES"
+          }
+        },
+        "Mure-GPU+Margin-ES(1GB)": {
+          "median_s": 6.99754,
+          "speedup": 5.3142,
+          "raw_s": [
+            8.00679,
+            9.28582,
+            6.99754,
+            6.47287,
+            6.47262
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.71,
+          "extra": null
+        }
+      }
+    },
+    "mobilenetv2-cifar10_locked_FO_s42_cuda": {
+      "model": "mobilenetv2-cifar10",
+      "tag": "locked_FO_s42",
+      "device": "cuda",
+      "ms_dm": 0.9075,
+      "oracle_best_fixed": "Mure-GPU+Margin-ES(1GB)",
+      "oracle_best_s": 1.53659,
+      "adapt_vs_oracle_ratio": 1.2045,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 9.26232,
+          "speedup": 1.0,
+          "raw_s": [
+            9.84421,
+            9.43227,
+            8.79476,
+            9.26232,
+            8.62748
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9075,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 17.17614,
+          "speedup": 0.5393,
+          "raw_s": [
+            14.76132,
+            18.67436,
+            19.51727,
+            17.17614,
+            16.58792
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9075,
+          "extra": {
+            "num_clusters": 7
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 1.97748,
+          "speedup": 4.6839,
+          "raw_s": [
+            2.60911,
+            1.74295,
+            1.66124,
+            2.08937,
+            1.97748
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9075,
+          "extra": {
+            "eval_inputs": 33338,
+            "fwd_calls": 237
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 2.68999,
+          "speedup": 3.4432,
+          "raw_s": [
+            2.62684,
+            2.74464,
+            2.68999,
+            2.78148,
+            1.97886
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9075,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 2.84002,
+          "speedup": 3.2614,
+          "raw_s": [
+            4.15752,
+            2.69533,
+            2.93215,
+            2.84002,
+            2.71417
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9075,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 1.85086,
+          "speedup": 5.0043,
+          "raw_s": [
+            1.94341,
+            1.91153,
+            1.4365,
+            1.44084,
+            1.85086
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9075,
+          "extra": {
+            "memo_mmi_map": {
+              "2": true,
+              "4": true,
+              "5": true,
+              "6": true,
+              "7": true,
+              "8": true,
+              "12": true
+            },
+            "mutants_using_memo_pct": 100.0,
+            "selected_policy": "GPU-Selective-Prefix-Margin-ES"
+          }
+        },
+        "Mure-GPU+Margin-ES(1GB)": {
+          "median_s": 1.53659,
+          "speedup": 6.0279,
+          "raw_s": [
+            1.02488,
+            1.53659,
+            1.19936,
+            2.00842,
+            1.91507
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.9075,
+          "extra": null
+        }
+      }
+    },
+    "mobilenetv2-cifar10_locked_r1_s43_cuda": {
+      "model": "mobilenetv2-cifar10",
+      "tag": "locked_r1_s43",
+      "device": "cuda",
+      "ms_dm": 1.0,
+      "oracle_best_fixed": "Vanilla+Margin-ES",
+      "oracle_best_s": 2.17986,
+      "adapt_vs_oracle_ratio": 1.0652,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 10.29296,
+          "speedup": 1.0,
+          "raw_s": [
+            10.46408,
+            10.37556,
+            10.18209,
+            10.29296,
+            9.61545
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 17.13857,
+          "speedup": 0.6006,
+          "raw_s": [
+            15.35505,
+            17.15674,
+            15.75142,
+            17.13857,
+            18.05786
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": {
+            "num_clusters": 5
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 2.17986,
+          "speedup": 4.7219,
+          "raw_s": [
+            2.16353,
+            1.80395,
+            2.23719,
+            2.17986,
+            2.28719
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": {
+            "eval_inputs": 1512,
+            "fwd_calls": 82
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 2.4429,
+          "speedup": 4.2134,
+          "raw_s": [
+            2.77333,
+            2.4429,
+            2.41303,
+            2.39677,
+            2.47366
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 2.80825,
+          "speedup": 3.6653,
+          "raw_s": [
+            3.07444,
+            2.51009,
+            2.89301,
+            2.80825,
+            2.67419
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 2.32209,
+          "speedup": 4.4326,
+          "raw_s": [
+            1.93003,
+            2.32209,
+            1.61672,
+            2.45793,
+            2.42188
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": {
+            "memo_mmi_map": {
+              "0": false,
+              "1": true,
+              "2": true,
+              "3": true,
+              "5": true
+            },
+            "mutants_using_memo_pct": 80.0,
+            "selected_policy": "GPU-Selective-Prefix-Margin-ES"
+          }
+        },
+        "Mure-GPU+Margin-ES(1GB)": {
+          "median_s": 2.22327,
+          "speedup": 4.6296,
+          "raw_s": [
+            2.22327,
+            1.39056,
+            2.77519,
+            2.24041,
+            2.1782
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": null
+        }
+      }
+    },
+    "vit-cifar10_locked_FO_s42_cuda": {
+      "model": "vit-cifar10",
+      "tag": "locked_FO_s42",
+      "device": "cuda",
+      "ms_dm": 0.865,
+      "oracle_best_fixed": "Mure-GPU+Margin-ES(1GB)",
+      "oracle_best_s": 2.88952,
+      "adapt_vs_oracle_ratio": 0.8833,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 22.85822,
+          "speedup": 1.0,
+          "raw_s": [
+            22.37129,
+            20.54877,
+            22.85822,
+            25.85841,
+            25.63394
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.865,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 19.36811,
+          "speedup": 1.1802,
+          "raw_s": [
+            19.36811,
+            21.65661,
+            18.30056,
+            22.24021,
+            18.94142
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.865,
+          "extra": {
+            "num_clusters": 5
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 3.59042,
+          "speedup": 6.3664,
+          "raw_s": [
+            3.59042,
+            3.11776,
+            3.34489,
+            3.93378,
+            3.76516
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.865,
+          "extra": {
+            "eval_inputs": 38201,
+            "fwd_calls": 260
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 4.93231,
+          "speedup": 4.6344,
+          "raw_s": [
+            4.37821,
+            4.86038,
+            5.79879,
+            4.93231,
+            5.67016
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.865,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 4.7603,
+          "speedup": 4.8018,
+          "raw_s": [
+            4.7603,
+            4.7041,
+            4.25148,
+            5.55819,
+            5.81265
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.865,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 2.55224,
+          "speedup": 8.9561,
+          "raw_s": [
+            2.44581,
+            2.4308,
+            2.55224,
+            3.64982,
+            4.4408
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.865,
+          "extra": {
+            "memo_mmi_map": {
+              "2": true,
+              "3": true,
+              "5": true,
+              "11": true,
+              "12": true
+            },
+            "mutants_using_memo_pct": 100.0,
+            "selected_policy": "GPU-Selective-Prefix-Margin-ES"
+          }
+        },
+        "Mure-GPU+Margin-ES(1GB)": {
+          "median_s": 2.88952,
+          "speedup": 7.9107,
+          "raw_s": [
+            2.88952,
+            2.68791,
+            2.65816,
+            4.20036,
+            3.75316
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.865,
+          "extra": null
+        }
+      }
+    },
+    "vit-cifar10_locked_r1_s43_cuda": {
+      "model": "vit-cifar10",
+      "tag": "locked_r1_s43",
+      "device": "cuda",
+      "ms_dm": 1.0,
+      "oracle_best_fixed": "Mure-GPU+Margin-ES(1GB)",
+      "oracle_best_s": 2.33345,
+      "adapt_vs_oracle_ratio": 1.3304,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 27.0522,
+          "speedup": 1.0,
+          "raw_s": [
+            26.3046,
+            27.0522,
+            28.52415,
+            26.72754,
+            27.46914
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 22.32955,
+          "speedup": 1.2115,
+          "raw_s": [
+            23.40288,
+            22.3559,
+            22.32955,
+            21.92605,
+            20.50535
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": {
+            "num_clusters": 1
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 3.47283,
+          "speedup": 7.7897,
+          "raw_s": [
+            3.34548,
+            3.64846,
+            3.50328,
+            2.44089,
+            3.47283
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": {
+            "eval_inputs": 1562,
+            "fwd_calls": 84
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 3.10458,
+          "speedup": 8.7136,
+          "raw_s": [
+            3.10458,
+            3.17717,
+            2.68323,
+            3.2728,
+            2.85254
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 2.6189,
+          "speedup": 10.3296,
+          "raw_s": [
+            3.03961,
+            2.6189,
+            1.99544,
+            3.51512,
+            2.39722
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 3.10432,
+          "speedup": 8.7144,
+          "raw_s": [
+            2.38299,
+            3.10432,
+            3.53273,
+            3.22898,
+            2.14847
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": {
+            "memo_mmi_map": {
+              "2": true
+            },
+            "mutants_using_memo_pct": 100.0,
+            "selected_policy": "GPU-Selective-Prefix-Margin-ES"
+          }
+        },
+        "Mure-GPU+Margin-ES(1GB)": {
+          "median_s": 2.33345,
+          "speedup": 11.5932,
+          "raw_s": [
+            2.79209,
+            2.33345,
+            1.05071,
+            1.67477,
+            2.86753
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": null
+        }
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "3847ebdc80abb7609c5417eb538c7d18ee3bcbf5",
+      "branch": "exp/v3-core-verify",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-15T18:58:33.655902+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": true,
+      "cuda_version": "11.8",
+      "cudnn_version": 8700,
+      "device": "cuda",
+      "num_threads": 4,
+      "num_interop_threads": 144,
+      "omp_num_threads": "4",
+      "omp_wait_policy": null,
+      "cudnn_allow_tf32": false,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_deterministic": true,
+      "cudnn_benchmark": false,
+      "gpu_name": "NVIDIA RTX A6000",
+      "gpu_total_mem_mb": 48541.4,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    }
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "results": {
+    "fcnn-fmnist_locked_FO_cpu": {
+      "model": "fcnn-fmnist",
+      "suite": "locked_FO",
+      "device": "cpu",
+      "cache_on_gpu": false,
+      "num_mutants": 80,
+      "phase_b_pairs": 242,
+      "seq_baseline": {
+        "median_s": 0.32985,
+        "fwd_calls": 470
+      },
+      "cmsb_grouped_sweep": {
+        "G=2": {
+          "median_s": 0.34317,
+          "speedup_phase_b": 0.9612,
+          "fwd_calls": 257,
+          "exact_diffs": 0
+        },
+        "G=4": {
+          "median_s": 0.27127,
+          "speedup_phase_b": 1.216,
+          "fwd_calls": 146,
+          "exact_diffs": 0
+        },
+        "G=8": {
+          "median_s": 0.23727,
+          "speedup_phase_b": 1.3902,
+          "fwd_calls": 98,
+          "exact_diffs": 0
+        },
+        "G=16": {
+          "median_s": 0.22157,
+          "speedup_phase_b": 1.4887,
+          "fwd_calls": 80,
+          "exact_diffs": 0
+        },
+        "G=32": {
+          "median_s": 0.22503,
+          "speedup_phase_b": 1.4658,
+          "fwd_calls": 76,
+          "exact_diffs": 0
+        }
+      },
+      "vmap_g8": {
+        "time_s": 0.67131,
+        "speedup_phase_b": 0.4914,
+        "fwd_calls": 98,
+        "exact_diffs": 0,
+        "error": null
+      }
+    },
+    "fcnn-fmnist_hard_std0.03_cpu": {
+      "model": "fcnn-fmnist",
+      "suite": "hard_std0.03",
+      "device": "cpu",
+      "cache_on_gpu": false,
+      "num_mutants": 60,
+      "phase_b_pairs": 290,
+      "seq_baseline": {
+        "median_s": 0.358,
+        "fwd_calls": 573
+      },
+      "cmsb_grouped_sweep": {
+        "G=2": {
+          "median_s": 0.34292,
+          "speedup_phase_b": 1.044,
+          "fwd_calls": 308,
+          "exact_diffs": 0
+        },
+        "G=4": {
+          "median_s": 0.2884,
+          "speedup_phase_b": 1.2413,
+          "fwd_calls": 178,
+          "exact_diffs": 0
+        },
+        "G=8": {
+          "median_s": 0.24489,
+          "speedup_phase_b": 1.4619,
+          "fwd_calls": 113,
+          "exact_diffs": 0
+        },
+        "G=16": {
+          "median_s": 0.23776,
+          "speedup_phase_b": 1.5057,
+          "fwd_calls": 77,
+          "exact_diffs": 0
+        },
+        "G=32": {
+          "median_s": 0.23798,
+          "speedup_phase_b": 1.5043,
+          "fwd_calls": 77,
+          "exact_diffs": 0
+        }
+      },
+      "vmap_g8": {
+        "time_s": 0.64422,
+        "speedup_phase_b": 0.5557,
+        "fwd_calls": 113,
+        "exact_diffs": 0,
+        "error": null
+      }
+    },
+    "lenet5-mnist_locked_FO_cpu": {
+      "model": "lenet5-mnist",
+      "suite": "locked_FO",
+      "device": "cpu",
+      "cache_on_gpu": false,
+      "num_mutants": 80,
+      "phase_b_pairs": 416,
+      "seq_baseline": {
+        "median_s": 0.78218,
+        "fwd_calls": 872
+      },
+      "cmsb_grouped_sweep": {
+        "G=2": {
+          "median_s": 0.88265,
+          "speedup_phase_b": 0.8862,
+          "fwd_calls": 451,
+          "exact_diffs": 0
+        },
+        "G=4": {
+          "median_s": 0.77762,
+          "speedup_phase_b": 1.0059,
+          "fwd_calls": 246,
+          "exact_diffs": 0
+        },
+        "G=8": {
+          "median_s": 0.74401,
+          "speedup_phase_b": 1.0513,
+          "fwd_calls": 145,
+          "exact_diffs": 0
+        },
+        "G=16": {
+          "median_s": 0.65074,
+          "speedup_phase_b": 1.202,
+          "fwd_calls": 98,
+          "exact_diffs": 0
+        },
+        "G=32": {
+          "median_s": 0.63266,
+          "speedup_phase_b": 1.2363,
+          "fwd_calls": 75,
+          "exact_diffs": 0
+        }
+      },
+      "vmap_g8": {
+        "time_s": 1.12765,
+        "speedup_phase_b": 0.6936,
+        "fwd_calls": 145,
+        "exact_diffs": 0,
+        "error": null
+      }
+    },
+    "lenet5-mnist_hard_std0.03_cpu": {
+      "model": "lenet5-mnist",
+      "suite": "hard_std0.03",
+      "device": "cpu",
+      "cache_on_gpu": false,
+      "num_mutants": 60,
+      "phase_b_pairs": 435,
+      "seq_baseline": {
+        "median_s": 0.70971,
+        "fwd_calls": 925
+      },
+      "cmsb_grouped_sweep": {
+        "G=2": {
+          "median_s": 0.76968,
+          "speedup_phase_b": 0.9221,
+          "fwd_calls": 474,
+          "exact_diffs": 0
+        },
+        "G=4": {
+          "median_s": 0.68661,
+          "speedup_phase_b": 1.0336,
+          "fwd_calls": 248,
+          "exact_diffs": 0
+        },
+        "G=8": {
+          "median_s": 0.60244,
+          "speedup_phase_b": 1.1781,
+          "fwd_calls": 136,
+          "exact_diffs": 0
+        },
+        "G=16": {
+          "median_s": 0.52847,
+          "speedup_phase_b": 1.343,
+          "fwd_calls": 77,
+          "exact_diffs": 0
+        },
+        "G=32": {
+          "median_s": 0.52863,
+          "speedup_phase_b": 1.3425,
+          "fwd_calls": 49,
+          "exact_diffs": 0
+        }
+      },
+      "vmap_g8": {
+        "time_s": 1.13444,
+        "speedup_phase_b": 0.6256,
+        "fwd_calls": 136,
+        "exact_diffs": 0,
+        "error": null
+      }
+    },
+    "lenet5-emnist_locked_FO_cpu": {
+      "model": "lenet5-emnist",
+      "suite": "locked_FO",
+      "device": "cpu",
+      "cache_on_gpu": false,
+      "num_mutants": 60,
+      "phase_b_pairs": 478,
+      "seq_baseline": {
+        "median_s": 0.6459,
+        "fwd_calls": 940
+      },
+      "cmsb_grouped_sweep": {
+        "G=2": {
+          "median_s": 0.81112,
+          "speedup_phase_b": 0.7963,
+          "fwd_calls": 519,
+          "exact_diffs": 0
+        },
+        "G=4": {
+          "median_s": 0.65006,
+          "speedup_phase_b": 0.9936,
+          "fwd_calls": 294,
+          "exact_diffs": 0
+        },
+        "G=8": {
+          "median_s": 0.55912,
+          "speedup_phase_b": 1.1552,
+          "fwd_calls": 203,
+          "exact_diffs": 0
+        },
+        "G=16": {
+          "median_s": 0.54674,
+          "speedup_phase_b": 1.1814,
+          "fwd_calls": 159,
+          "exact_diffs": 0
+        },
+        "G=32": {
+          "median_s": 0.53009,
+          "speedup_phase_b": 1.2185,
+          "fwd_calls": 155,
+          "exact_diffs": 0
+        }
+      },
+      "vmap_g8": {
+        "time_s": 1.13216,
+        "speedup_phase_b": 0.5705,
+        "fwd_calls": 203,
+        "exact_diffs": 0,
+        "error": null
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "3847ebdc80abb7609c5417eb538c7d18ee3bcbf5",
+      "branch": "exp/v3-core-verify",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-15T18:14:44.382664+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": false,
+      "cuda_version": "11.8",
+      "cudnn_version": null,
+      "device": "cpu",
+      "num_threads": 2,
+      "num_interop_threads": 144,
+      "omp_num_threads": "2",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": null,
+      "cuda_matmul_allow_tf32": null,
+      "cudnn_deterministic": null,
+      "cudnn_benchmark": null,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    }
+  }
+}

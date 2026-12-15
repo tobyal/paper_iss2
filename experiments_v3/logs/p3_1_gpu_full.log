@@ -1,0 +1,63 @@
+
+=== [P3.1 Batched Multi-Mutant] resnet10-cifar10 (locked_FO) dev=cuda gpu_cache=True ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Phase B surviving (m,c) pairs: 62 / 300 (20.7%)
+  [Seq-Mutant Baseline]   med=0.6239s | fwds= 238 | exact=REF
+  [CMSB+Grouped G= 2]     med=0.6755s |  0.92x | fwds= 149 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=0.6093s |  1.02x | fwds= 113 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=0.5748s |  1.09x | fwds= 109 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=0.5705s |  1.09x | fwds= 109 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=0.5341s |  1.17x | fwds= 109 | exact_diffs=0
+  [torch.vmap   G= 8]     time=2.2798s |  0.27x | fwds= 109 | exact_diffs=0
+
+=== [P3.1 Batched Multi-Mutant] resnet10-cifar10 (hard_std0.03) dev=cuda gpu_cache=True ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Phase B surviving (m,c) pairs: 155 / 400 (38.8%)
+  [Seq-Mutant Baseline]   med=1.4614s | fwds= 609 | exact=REF
+  [CMSB+Grouped G= 2]     med=1.5465s |  0.94x | fwds= 376 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=1.4475s |  1.01x | fwds= 257 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=1.4256s |  1.03x | fwds= 245 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=1.3830s |  1.06x | fwds= 245 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=1.4295s |  1.02x | fwds= 245 | exact_diffs=0
+  [torch.vmap   G= 8]     time=3.6577s |  0.40x | fwds= 245 | exact_diffs=0
+
+=== [P3.1 Batched Multi-Mutant] mobilenetv2-cifar10 (locked_FO) dev=cuda gpu_cache=True ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Phase B surviving (m,c) pairs: 39 / 400 (9.8%)
+  [Seq-Mutant Baseline]   med=0.1459s | fwds= 146 | exact=REF
+  [CMSB+Grouped G= 2]     med=0.2130s |  0.69x | fwds=  87 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=0.1683s |  0.87x | fwds=  60 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=0.1742s |  0.84x | fwds=  48 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=0.1705s |  0.86x | fwds=  48 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=0.2017s |  0.72x | fwds=  48 | exact_diffs=0
+  [torch.vmap   G= 8]     time=0.4554s |  0.32x | fwds=  48 | exact_diffs=0
+
+=== [P3.1 Batched Multi-Mutant] vit-cifar10 (locked_FO) dev=cuda gpu_cache=True ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Phase B surviving (m,c) pairs: 54 / 400 (13.5%)
+/mnt/sda/ubuntu/anaconda3/envs/lkx_torch2.1/lib/python3.10/site-packages/torch/nn/modules/activation.py:1221: UserWarning: There is a performance drop because we have not yet implemented the batching rule for aten::_native_multi_head_attention. Please file us an issue on GitHub so that we can prioritize its implementation. (Triggered internally at ../aten/src/ATen/functorch/BatchedFallback.cpp:81.)
+  return torch._native_multi_head_attention(
+  [Seq-Mutant Baseline]   med=0.3299s | fwds= 160 | exact=REF
+  [CMSB+Grouped G= 2]     med=0.3493s |  0.94x | fwds= 100 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=0.3253s |  1.01x | fwds=  79 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=0.3102s |  1.06x | fwds=  73 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=0.3232s |  1.02x | fwds=  73 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=0.3166s |  1.04x | fwds=  73 | exact_diffs=0
+  [torch.vmap   G= 8]     time=1.4721s |  0.22x | fwds=  73 | exact_diffs=0
+
+=== [P3.1 Batched Multi-Mutant] vit-cifar10 (hard_std0.03) dev=cuda gpu_cache=True ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Phase B surviving (m,c) pairs: 83 / 400 (20.8%)
+  [Seq-Mutant Baseline]   med=0.7151s | fwds= 232 | exact=REF
+  [CMSB+Grouped G= 2]     med=0.6682s |  1.07x | fwds= 160 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=0.6869s |  1.04x | fwds= 124 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=0.6909s |  1.04x | fwds= 115 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=0.6190s |  1.16x | fwds= 115 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=0.6136s |  1.17x | fwds= 115 | exact_diffs=0
+  [torch.vmap   G= 8]     time=1.4564s |  0.49x | fwds= 115 | exact_diffs=0
+[SAVED] P3.1 (gpu)

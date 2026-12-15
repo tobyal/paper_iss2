@@ -1,0 +1,189 @@
+{
+  "point_id": "main_fcnn-fmnist_ts42_ms42_r5_cpu",
+  "axis": "main",
+  "model": "fcnn-fmnist",
+  "device": "cpu",
+  "train_seed": 42,
+  "mut_seed": 42,
+  "ratio": 0.05,
+  "ratio_tag": "r5",
+  "std_dev": 0.5,
+  "op_filter": null,
+  "num_mutants": 80,
+  "N": 10000,
+  "num_classes": 10,
+  "batch_size": 512,
+  "k_units": 8,
+  "total_mutable_units": 160,
+  "is_fo_collapse": false,
+  "ms_dm": 0.95,
+  "ms_classic": 1.0,
+  "peak_rss_mb": 964.74,
+  "methods": {
+    "Vanilla-Score": {
+      "median_s": 1.80537,
+      "mean_s": 1.78336,
+      "iqr_s": 0.08084,
+      "cv_pct": 4.66,
+      "speedup": 1.0,
+      "raw_s": [
+        1.85319,
+        1.69152,
+        1.80537
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.95,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "Mure-Opt": {
+      "median_s": 1.91301,
+      "mean_s": 1.9281,
+      "iqr_s": 0.02735,
+      "cv_pct": 1.57,
+      "speedup": 0.9437,
+      "raw_s": [
+        1.963,
+        1.91301,
+        1.9083
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.95,
+      "ms_classic": 1.0,
+      "extra": {
+        "num_clusters": 2
+      }
+    },
+    "Vanilla+Margin-ES": {
+      "median_s": 0.36925,
+      "mean_s": 0.35958,
+      "iqr_s": 0.04096,
+      "cv_pct": 11.63,
+      "speedup": 4.8893,
+      "raw_s": [
+        0.39571,
+        0.31378,
+        0.36925
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.95,
+      "ms_classic": 1.0,
+      "extra": {
+        "eval_inputs": 42016,
+        "fwd_calls": 357
+      }
+    },
+    "SIEVE-Lite": {
+      "median_s": 0.37653,
+      "mean_s": 0.38595,
+      "iqr_s": 0.02462,
+      "cv_pct": 6.72,
+      "speedup": 4.7948,
+      "raw_s": [
+        0.41527,
+        0.37653,
+        0.36604
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.95,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Score": {
+      "median_s": 0.41454,
+      "mean_s": 0.41056,
+      "iqr_s": 0.01703,
+      "cv_pct": 4.23,
+      "speedup": 4.3551,
+      "raw_s": [
+        0.4256,
+        0.41454,
+        0.39154
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.95,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Adapt": {
+      "median_s": 0.36071,
+      "mean_s": 0.36766,
+      "iqr_s": 0.04869,
+      "cv_pct": 13.34,
+      "speedup": 5.0051,
+      "raw_s": [
+        0.41982,
+        0.36071,
+        0.32244
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.95,
+      "ms_classic": 1.0,
+      "extra": {
+        "selected_policy": "CPU-InRAM-Lite",
+        "pb_surv_pairs": 51,
+        "pb_surv_frac": 0.0638,
+        "selector_overhead_s": 8e-05
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "3847ebdc80abb7609c5417eb538c7d18ee3bcbf5",
+      "branch": "exp/v3-core-verify",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-15T18:21:05.464259+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": false,
+      "cuda_version": "11.8",
+      "cudnn_version": null,
+      "device": "cpu",
+      "num_threads": 2,
+      "num_interop_threads": 144,
+      "omp_num_threads": "2",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": null,
+      "cuda_matmul_allow_tf32": null,
+      "cudnn_deterministic": null,
+      "cudnn_benchmark": null,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    },
+    "dataset_sha256": "6cb7cc870a061ef7327f541a4b5038d334fac0ab65f5a74f860b74679dbc4e4f"
+  }
+}

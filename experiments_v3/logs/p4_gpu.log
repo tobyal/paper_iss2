@@ -1,0 +1,85 @@
+
+=== [P4 Adaptive Policy] resnet10-cifar10_locked_FO_s42_cuda (reps=5) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla-Score              | med=19.0138s |  1.00x | exact=True
+  Mure-Opt                   | med=44.3877s |  0.43x | exact=True
+  Vanilla+Margin-ES          | med= 5.1825s |  3.67x | exact=True
+  SIEVE-Lite                 | med= 9.8347s |  1.93x | exact=True
+  SIEVE-Score                | med=18.6946s |  1.02x | exact=True
+  SIEVE-Adapt                | med= 3.3115s |  5.74x | exact=True
+  Mure-GPU+Margin-ES(1GB)    | med= 2.4957s |  7.62x | exact=True
+  >>> SIEVE-Adapt Policy: {'memo_mmi_map': {'1': True, '8': True, '11': True, '12': True, '17': True, '20': True}, 'mutants_using_memo_pct': 100.0, 'selected_policy': 'GPU-Selective-Prefix-Margin-ES'} | Oracle-Fixed=Mure-GPU+Margin-ES(1GB) (2.4957s) | Adapt/Oracle=1.327x
+
+=== [P4 Adaptive Policy] resnet10-cifar10_locked_r1_s43_cuda (reps=5) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla-Score              | med=46.1971s |  1.00x | exact=True
+  Mure-Opt                   | med=46.4057s |  1.00x | exact=True
+  Vanilla+Margin-ES          | med= 1.7236s | 26.80x | exact=True
+  SIEVE-Lite                 | med= 5.1851s |  8.91x | exact=True
+  SIEVE-Score                | med=10.5394s |  4.38x | exact=True
+  SIEVE-Adapt                | med= 5.3668s |  8.61x | exact=True
+  Mure-GPU+Margin-ES(1GB)    | med= 3.2770s | 14.10x | exact=True
+  >>> SIEVE-Adapt Policy: {'memo_mmi_map': {'0': False, '1': False, '2': False, '4': True}, 'mutants_using_memo_pct': 33.3, 'selected_policy': 'GPU-Selective-Prefix-Margin-ES'} | Oracle-Fixed=Vanilla+Margin-ES (1.7236s) | Adapt/Oracle=3.114x
+
+=== [P4 Adaptive Policy] resnet10-cifar10_hard_std0.03_cuda (reps=5) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla-Score              | med=37.1866s |  1.00x | exact=True
+  Mure-Opt                   | med=36.1174s |  1.03x | exact=True
+  Vanilla+Margin-ES          | med=11.6060s |  3.20x | exact=True
+  SIEVE-Lite                 | med=18.5086s |  2.01x | exact=True
+  SIEVE-Score                | med=29.1458s |  1.28x | exact=True
+  SIEVE-Adapt                | med= 5.4731s |  6.79x | exact=True
+  Mure-GPU+Margin-ES(1GB)    | med= 6.9975s |  5.31x | exact=True
+  >>> SIEVE-Adapt Policy: {'memo_mmi_map': {'8': True, '11': True, '12': True, '13': True, '15': True}, 'mutants_using_memo_pct': 100.0, 'selected_policy': 'GPU-Selective-Prefix-Margin-ES'} | Oracle-Fixed=Mure-GPU+Margin-ES(1GB) (6.9975s) | Adapt/Oracle=0.782x
+
+=== [P4 Adaptive Policy] mobilenetv2-cifar10_locked_FO_s42_cuda (reps=5) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla-Score              | med= 9.2623s |  1.00x | exact=True
+  Mure-Opt                   | med=17.1761s |  0.54x | exact=True
+  Vanilla+Margin-ES          | med= 1.9775s |  4.68x | exact=True
+  SIEVE-Lite                 | med= 2.6900s |  3.44x | exact=True
+  SIEVE-Score                | med= 2.8400s |  3.26x | exact=True
+  SIEVE-Adapt                | med= 1.8509s |  5.00x | exact=True
+  Mure-GPU+Margin-ES(1GB)    | med= 1.5366s |  6.03x | exact=True
+  >>> SIEVE-Adapt Policy: {'memo_mmi_map': {'2': True, '4': True, '5': True, '6': True, '7': True, '8': True, '12': True}, 'mutants_using_memo_pct': 100.0, 'selected_policy': 'GPU-Selective-Prefix-Margin-ES'} | Oracle-Fixed=Mure-GPU+Margin-ES(1GB) (1.5366s) | Adapt/Oracle=1.205x
+
+=== [P4 Adaptive Policy] mobilenetv2-cifar10_locked_r1_s43_cuda (reps=5) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla-Score              | med=10.2930s |  1.00x | exact=True
+  Mure-Opt                   | med=17.1386s |  0.60x | exact=True
+  Vanilla+Margin-ES          | med= 2.1799s |  4.72x | exact=True
+  SIEVE-Lite                 | med= 2.4429s |  4.21x | exact=True
+  SIEVE-Score                | med= 2.8083s |  3.67x | exact=True
+  SIEVE-Adapt                | med= 2.3221s |  4.43x | exact=True
+  Mure-GPU+Margin-ES(1GB)    | med= 2.2233s |  4.63x | exact=True
+  >>> SIEVE-Adapt Policy: {'memo_mmi_map': {'0': False, '1': True, '2': True, '3': True, '5': True}, 'mutants_using_memo_pct': 80.0, 'selected_policy': 'GPU-Selective-Prefix-Margin-ES'} | Oracle-Fixed=Vanilla+Margin-ES (2.1799s) | Adapt/Oracle=1.065x
+
+=== [P4 Adaptive Policy] vit-cifar10_locked_FO_s42_cuda (reps=5) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla-Score              | med=22.8582s |  1.00x | exact=True
+  Mure-Opt                   | med=19.3681s |  1.18x | exact=True
+  Vanilla+Margin-ES          | med= 3.5904s |  6.37x | exact=True
+  SIEVE-Lite                 | med= 4.9323s |  4.63x | exact=True
+  SIEVE-Score                | med= 4.7603s |  4.80x | exact=True
+  SIEVE-Adapt                | med= 2.5522s |  8.96x | exact=True
+  Mure-GPU+Margin-ES(1GB)    | med= 2.8895s |  7.91x | exact=True
+  >>> SIEVE-Adapt Policy: {'memo_mmi_map': {'2': True, '3': True, '5': True, '11': True, '12': True}, 'mutants_using_memo_pct': 100.0, 'selected_policy': 'GPU-Selective-Prefix-Margin-ES'} | Oracle-Fixed=Mure-GPU+Margin-ES(1GB) (2.8895s) | Adapt/Oracle=0.883x
+
+=== [P4 Adaptive Policy] vit-cifar10_locked_r1_s43_cuda (reps=5) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Vanilla-Score              | med=27.0522s |  1.00x | exact=True
+  Mure-Opt                   | med=22.3295s |  1.21x | exact=True
+  Vanilla+Margin-ES          | med= 3.4728s |  7.79x | exact=True
+  SIEVE-Lite                 | med= 3.1046s |  8.71x | exact=True
+  SIEVE-Score                | med= 2.6189s | 10.33x | exact=True
+  SIEVE-Adapt                | med= 3.1043s |  8.71x | exact=True
+  Mure-GPU+Margin-ES(1GB)    | med= 2.3335s | 11.59x | exact=True
+  >>> SIEVE-Adapt Policy: {'memo_mmi_map': {'2': True}, 'mutants_using_memo_pct': 100.0, 'selected_policy': 'GPU-Selective-Prefix-Margin-ES'} | Oracle-Fixed=Mure-GPU+Margin-ES(1GB) (2.3335s) | Adapt/Oracle=1.330x
+[SAVED] /mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p4_adaptive/p4_adaptive_gpu.json

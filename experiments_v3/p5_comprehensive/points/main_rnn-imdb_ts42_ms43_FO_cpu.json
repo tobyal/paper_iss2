@@ -1,0 +1,186 @@
+{
+  "point_id": "main_rnn-imdb_ts42_ms43_FO_cpu",
+  "axis": "main",
+  "model": "rnn-imdb",
+  "device": "cpu",
+  "train_seed": 42,
+  "mut_seed": 43,
+  "ratio": 0.0,
+  "ratio_tag": "FO",
+  "std_dev": 0.5,
+  "op_filter": null,
+  "num_mutants": 30,
+  "N": 25000,
+  "num_classes": 2,
+  "batch_size": 512,
+  "k_units": 1,
+  "total_mutable_units": 130,
+  "is_fo_collapse": false,
+  "ms_dm": 0.9,
+  "ms_classic": 1.0,
+  "peak_rss_mb": 3963.16,
+  "methods": {
+    "Vanilla-Score": {
+      "median_s": 220.47105,
+      "mean_s": 227.94206,
+      "iqr_s": 22.19441,
+      "cv_pct": 10.14,
+      "speedup": 1.0,
+      "raw_s": [
+        253.87196,
+        209.48315,
+        220.47105
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.9,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "Mure-Opt": {
+      "median_s": 148.74982,
+      "mean_s": 151.03707,
+      "iqr_s": 5.05218,
+      "cv_pct": 3.59,
+      "speedup": 1.4822,
+      "raw_s": [
+        157.23288,
+        147.12852,
+        148.74982
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.9,
+      "ms_classic": 1.0,
+      "extra": {
+        "num_clusters": 2
+      }
+    },
+    "Vanilla+Margin-ES": {
+      "median_s": 28.87787,
+      "mean_s": 25.69776,
+      "iqr_s": 6.67884,
+      "cv_pct": 28.11,
+      "speedup": 7.6346,
+      "raw_s": [
+        30.78655,
+        17.42886,
+        28.87787
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.9,
+      "ms_classic": 1.0,
+      "extra": {
+        "eval_inputs": 62618,
+        "fwd_calls": 194
+      }
+    },
+    "SIEVE-Lite": {
+      "median_s": 22.16287,
+      "mean_s": 21.96314,
+      "iqr_s": 2.66093,
+      "cv_pct": 12.14,
+      "speedup": 9.9478,
+      "raw_s": [
+        24.52421,
+        19.20234,
+        22.16287
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.9,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Score": {
+      "median_s": 22.60249,
+      "mean_s": 23.01954,
+      "iqr_s": 1.32319,
+      "cv_pct": 5.96,
+      "speedup": 9.7543,
+      "raw_s": [
+        24.55125,
+        21.90487,
+        22.60249
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.9,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Adapt": {
+      "median_s": 21.8912,
+      "mean_s": 21.97937,
+      "iqr_s": 1.49882,
+      "cv_pct": 6.83,
+      "speedup": 10.0712,
+      "raw_s": [
+        23.52227,
+        20.52464,
+        21.8912
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.9,
+      "ms_classic": 1.0,
+      "extra": {
+        "selected_policy": "CPU-Streaming-Lite"
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "3847ebdc80abb7609c5417eb538c7d18ee3bcbf5",
+      "branch": "exp/v3-core-verify",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-15T20:39:08.655575+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": false,
+      "cuda_version": "11.8",
+      "cudnn_version": null,
+      "device": "cpu",
+      "num_threads": 2,
+      "num_interop_threads": 144,
+      "omp_num_threads": "2",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": null,
+      "cuda_matmul_allow_tf32": null,
+      "cudnn_deterministic": null,
+      "cudnn_benchmark": null,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    },
+    "dataset_sha256": "24d46cdff3eb99b4eaae49b5a5fafc16aa73c0bcb07c94fee97b2fff101382d2"
+  }
+}

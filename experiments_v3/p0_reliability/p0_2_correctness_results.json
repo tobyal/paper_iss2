@@ -1,0 +1,123 @@
+{
+  "part_a_synthetic_9scenarios": {
+    "synthetic_runs_passed": 78,
+    "diamond_dag_exact": true,
+    "numeric_edge_exact": true
+  },
+  "part_b_fp32_sparse_delta_and_live_fallback": {
+    "root_cause": {
+      "diff_conv_1ch_vs_64ch_at_node12": 3.457069396972656e-05,
+      "diff_64ch_vs_fp64_at_node12": 3.50365787102902e-05,
+      "diff_1ch_vs_fp64_at_node12": 2.7214460622815295e-06,
+      "node12_has_bias": true,
+      "diff_manual_bn_vs_cudnn_bn_same_z": 2.384185791015625e-07,
+      "diff_1ch_fbn_vs_full_fbn": 1.1999160051345825e-05,
+      "diff_1ch_manbn_vs_full_fbn": 1.1965632438659668e-05,
+      "pred_full_conv_full_bn": 9,
+      "pred_full_conv_manual_bn": 9,
+      "pred_1ch_conv_f_bn": 1,
+      "pred_1ch_conv_manual_bn": 1,
+      "margin_full": 9.5367431640625e-07,
+      "margin_full_manbn": 4.76837158203125e-07,
+      "margin_1ch_fbn": -4.76837158203125e-07,
+      "margin_1ch_manbn": -9.5367431640625e-07
+    },
+    "baseline_no_fallback": {
+      "ms_dm_diff": 0.0,
+      "ms_classic_diff": 0.0,
+      "per_mutant_count_diff": 0,
+      "mutant_kill_vector_diff": 0,
+      "class_matrix_diff": 0,
+      "class_fp": 0,
+      "class_fn": 0,
+      "kill_matrix_diff": 1,
+      "kill_fp": 0,
+      "kill_fn": 1,
+      "exact_class_ok": true,
+      "exact_ok": false
+    },
+    "live_fallback_sweep": [
+      {
+        "tau_fallback": 1e-05,
+        "triggered_cells": 1,
+        "trigger_rate_pct": 0.00033,
+        "ref_batches_executed": 1,
+        "actual_fallback_time_s": 0.01552,
+        "overhead_pct_of_sieve_matrix": 0.021,
+        "K_diff_before": 1,
+        "K_diff_after": 0,
+        "D_diff_after": 0
+      },
+      {
+        "tau_fallback": 0.0001,
+        "triggered_cells": 1,
+        "trigger_rate_pct": 0.00033,
+        "ref_batches_executed": 1,
+        "actual_fallback_time_s": 0.01477,
+        "overhead_pct_of_sieve_matrix": 0.02,
+        "K_diff_before": 1,
+        "K_diff_after": 0,
+        "D_diff_after": 0
+      },
+      {
+        "tau_fallback": 0.001,
+        "triggered_cells": 7,
+        "trigger_rate_pct": 0.00233,
+        "ref_batches_executed": 7,
+        "actual_fallback_time_s": 0.11418,
+        "overhead_pct_of_sieve_matrix": 0.154,
+        "K_diff_before": 1,
+        "K_diff_after": 0,
+        "D_diff_after": 0
+      }
+    ]
+  },
+  "provenance": {
+    "git": {
+      "commit": "3847ebdc80abb7609c5417eb538c7d18ee3bcbf5",
+      "branch": "exp/v3-core-verify",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-15T17:32:43.914783+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": true,
+      "cuda_version": "11.8",
+      "cudnn_version": 8700,
+      "device": "cuda",
+      "num_threads": 4,
+      "num_interop_threads": 144,
+      "omp_num_threads": "4",
+      "omp_wait_policy": null,
+      "cudnn_allow_tf32": false,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_deterministic": true,
+      "cudnn_benchmark": false,
+      "gpu_name": "NVIDIA RTX A6000",
+      "gpu_total_mem_mb": 48541.4,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    }
+  }
+}

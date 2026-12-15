@@ -1,0 +1,186 @@
+{
+  "point_id": "main_rnn-imdb_ts42_ms44_r3_cpu",
+  "axis": "main",
+  "model": "rnn-imdb",
+  "device": "cpu",
+  "train_seed": 42,
+  "mut_seed": 44,
+  "ratio": 0.03,
+  "ratio_tag": "r3",
+  "std_dev": 0.5,
+  "op_filter": null,
+  "num_mutants": 30,
+  "N": 25000,
+  "num_classes": 2,
+  "batch_size": 512,
+  "k_units": 3,
+  "total_mutable_units": 130,
+  "is_fo_collapse": false,
+  "ms_dm": 1.0,
+  "ms_classic": 1.0,
+  "peak_rss_mb": 3955.09,
+  "methods": {
+    "Vanilla-Score": {
+      "median_s": 108.39154,
+      "mean_s": 107.98579,
+      "iqr_s": 1.67502,
+      "cv_pct": 1.58,
+      "speedup": 1.0,
+      "raw_s": [
+        108.39154,
+        109.45793,
+        106.1079
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "Mure-Opt": {
+      "median_s": 98.99347,
+      "mean_s": 102.03192,
+      "iqr_s": 6.43198,
+      "cv_pct": 6.81,
+      "speedup": 1.0949,
+      "raw_s": [
+        109.98313,
+        98.99347,
+        97.11916
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": {
+        "num_clusters": 2
+      }
+    },
+    "Vanilla+Margin-ES": {
+      "median_s": 3.82998,
+      "mean_s": 3.84907,
+      "iqr_s": 0.13526,
+      "cv_pct": 3.54,
+      "speedup": 28.3008,
+      "raw_s": [
+        3.99387,
+        3.82998,
+        3.72336
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": {
+        "eval_inputs": 424,
+        "fwd_calls": 60
+      }
+    },
+    "SIEVE-Lite": {
+      "median_s": 3.83117,
+      "mean_s": 4.28845,
+      "iqr_s": 0.80869,
+      "cv_pct": 21.0,
+      "speedup": 28.2921,
+      "raw_s": [
+        5.32578,
+        3.83117,
+        3.70841
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Score": {
+      "median_s": 3.72592,
+      "mean_s": 3.79438,
+      "iqr_s": 0.14011,
+      "cv_pct": 4.01,
+      "speedup": 29.0912,
+      "raw_s": [
+        3.96872,
+        3.72592,
+        3.68851
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Adapt": {
+      "median_s": 3.87777,
+      "mean_s": 4.82699,
+      "iqr_s": 1.67101,
+      "cv_pct": 38.58,
+      "speedup": 27.9521,
+      "raw_s": [
+        6.97262,
+        3.87777,
+        3.63059
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": {
+        "selected_policy": "CPU-Streaming-Lite"
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "3847ebdc80abb7609c5417eb538c7d18ee3bcbf5",
+      "branch": "exp/v3-core-verify",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-15T21:19:10.805747+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": false,
+      "cuda_version": "11.8",
+      "cudnn_version": null,
+      "device": "cpu",
+      "num_threads": 2,
+      "num_interop_threads": 144,
+      "omp_num_threads": "2",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": null,
+      "cuda_matmul_allow_tf32": null,
+      "cudnn_deterministic": null,
+      "cudnn_benchmark": null,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    },
+    "dataset_sha256": "24d46cdff3eb99b4eaae49b5a5fafc16aa73c0bcb07c94fee97b2fff101382d2"
+  }
+}

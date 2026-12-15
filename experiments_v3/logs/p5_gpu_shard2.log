@@ -1,0 +1,60 @@
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet18_ts42_ms42_FO_gpu           | k=  1/4810 MS=0.744 | Van=23.524s | Lite= 2.10x | Adapt= 5.89x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet18_ts42_ms42_r1_gpu           | k= 48/4810 MS=0.984 | Van=58.942s | Lite=11.68x | Adapt=11.30x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet18_ts42_ms43_FO_gpu           | k=  1/4810 MS=0.724 | Van=46.099s | Lite= 3.59x | Adapt= 6.44x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_resnet18_ts42_ms43_r1_gpu           | k= 48/4810 MS=0.984 | Van=47.940s | Lite= 8.09x | Adapt= 8.98x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vgg11_bn_ts42_ms42_FO_gpu           | k=  1/3274 MS=0.652 | Van=18.268s | Lite= 3.30x | Adapt= 4.39x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vgg11_bn_ts42_ms42_r1_gpu           | k= 32/3274 MS=0.984 | Van=18.622s | Lite= 5.96x | Adapt= 7.54x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vgg11_bn_ts42_ms43_FO_gpu           | k=  1/3274 MS=0.536 | Van=17.044s | Lite= 3.03x | Adapt= 3.79x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 main  ] main_vgg11_bn_ts42_ms43_r1_gpu           | k= 32/3274 MS=0.956 | Van=17.351s | Lite= 5.04x | Adapt= 6.06x | exact=True
+  [SKIP CACHED] hard_resnet10-cifar10_sd0.03_gpu
+  [SKIP CACHED] hard_mobilenetv2-cifar10_sd0.03_gpu
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 hard  ] hard_vit-cifar10_sd0.03_gpu              | k=  1/1546 MS=0.808 | Van=12.111s | Lite= 3.92x | Adapt= 5.51x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 hard  ] hard_resnet18_sd0.03_gpu                 | k=  1/4810 MS=0.592 | Van=43.129s | Lite= 2.40x | Adapt= 5.39x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 hard  ] hard_vgg11_bn_sd0.03_gpu                 | k=  1/3274 MS=0.628 | Van=16.404s | Lite= 3.05x | Adapt= 4.01x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 op    ] op_resnet10-cifar10_gf_gpu               | k=  1/3018 MS=0.820 | Van=24.846s | Lite= 2.79x | Adapt= 7.38x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 op    ] op_resnet10-cifar10_ws_gpu               | k=  1/3018 MS=0.625 | Van=24.617s | Lite= 2.04x | Adapt= 5.98x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 op    ] op_resnet10-cifar10_nai_gpu              | k=  1/3018 MS=0.763 | Van=23.913s | Lite= 2.82x | Adapt= 5.78x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 op    ] op_resnet10-cifar10_neb_gpu              | k=  1/3018 MS=0.700 | Van=24.910s | Lite= 2.03x | Adapt= 6.07x | exact=True
+  [SKIP CACHED] scaleN_mobilenetv2_N1000_gpu
+  [SKIP CACHED] scaleN_mobilenetv2_N5000_gpu
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 scaleN] scaleN_mobilenetv2_N10000_gpu            | k=  1/2730 MS=0.923 | Van= 6.895s | Lite= 3.90x | Adapt= 8.20x | exact=True
+  [SKIP CACHED] scaleM_mobilenetv2_M10_gpu
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 scaleM] scaleM_mobilenetv2_M30_gpu               | k=  1/2730 MS=0.923 | Van= 6.406s | Lite= 3.73x | Adapt= 7.59x | exact=True
+Files already downloaded and verified
+Files already downloaded and verified
+  [P5 scaleM] scaleM_mobilenetv2_M80_gpu               | k=  1/2730 MS=0.890 | Van=21.380s | Lite= 4.04x | Adapt=11.83x | exact=True
+[DONE] P5 GPU Shard 2

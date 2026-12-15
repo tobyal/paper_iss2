@@ -1,0 +1,992 @@
+{
+  "results": {
+    "fcnn-fmnist_locked_FO_s42_cpu": {
+      "model": "fcnn-fmnist",
+      "tag": "locked_FO_s42",
+      "device": "cpu",
+      "ms_dm": 0.715,
+      "oracle_best_fixed": "SIEVE-Lite",
+      "oracle_best_s": 0.69172,
+      "adapt_vs_oracle_ratio": 1.0966,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 1.86698,
+          "speedup": 1.0,
+          "raw_s": [
+            1.86698,
+            1.83612,
+            1.55889,
+            2.48178,
+            2.25216
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.715,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 1.18712,
+          "speedup": 1.5727,
+          "raw_s": [
+            1.11125,
+            1.18712,
+            0.9895,
+            1.47396,
+            1.39816
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.715,
+          "extra": {
+            "num_clusters": 4
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 0.81462,
+          "speedup": 2.2918,
+          "raw_s": [
+            0.81462,
+            0.93256,
+            0.81269,
+            0.77849,
+            1.3838
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.715,
+          "extra": {
+            "eval_inputs": 216369,
+            "fwd_calls": 737
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 0.69172,
+          "speedup": 2.6991,
+          "raw_s": [
+            0.6541,
+            0.69172,
+            0.52564,
+            0.88974,
+            0.92991
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.715,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 0.71929,
+          "speedup": 2.5956,
+          "raw_s": [
+            0.71929,
+            0.75944,
+            0.53096,
+            0.51787,
+            1.0293
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.715,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 0.75855,
+          "speedup": 2.4612,
+          "raw_s": [
+            0.75855,
+            0.6336,
+            0.58942,
+            0.80702,
+            1.04542
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.715,
+          "extra": {
+            "selected_policy": "CPU-InRAM+LazySubspaceCert",
+            "pb_surv_pairs": 242,
+            "pb_surv_frac": 0.3025,
+            "selector_overhead_s": 0.01666
+          }
+        }
+      }
+    },
+    "fcnn-fmnist_locked_r3_s43_cpu": {
+      "model": "fcnn-fmnist",
+      "tag": "locked_r3_s43",
+      "device": "cpu",
+      "ms_dm": 0.90875,
+      "oracle_best_fixed": "Vanilla+Margin-ES",
+      "oracle_best_s": 0.67753,
+      "adapt_vs_oracle_ratio": 1.0183,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 2.61248,
+          "speedup": 1.0,
+          "raw_s": [
+            2.89276,
+            2.52782,
+            2.61248,
+            2.84432,
+            2.53117
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.90875,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 2.39598,
+          "speedup": 1.0904,
+          "raw_s": [
+            2.39598,
+            2.3381,
+            2.44115,
+            2.28438,
+            2.70746
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.90875,
+          "extra": {
+            "num_clusters": 2
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 0.67753,
+          "speedup": 3.8559,
+          "raw_s": [
+            0.54576,
+            0.67753,
+            0.67912,
+            0.65027,
+            0.76881
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.90875,
+          "extra": {
+            "eval_inputs": 73335,
+            "fwd_calls": 443
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 0.68798,
+          "speedup": 3.7973,
+          "raw_s": [
+            0.68567,
+            0.68798,
+            0.72107,
+            0.65708,
+            0.74942
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.90875,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 0.79775,
+          "speedup": 3.2748,
+          "raw_s": [
+            0.79775,
+            0.78071,
+            0.83259,
+            0.76284,
+            0.84913
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.90875,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 0.68992,
+          "speedup": 3.7866,
+          "raw_s": [
+            0.69983,
+            0.6839,
+            0.71746,
+            0.68992,
+            0.58932
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.90875,
+          "extra": {
+            "selected_policy": "CPU-InRAM-Lite",
+            "pb_surv_pairs": 87,
+            "pb_surv_frac": 0.1087,
+            "selector_overhead_s": 0.00022
+          }
+        }
+      }
+    },
+    "fcnn-fmnist_hard_std0.03_cpu": {
+      "model": "fcnn-fmnist",
+      "tag": "hard_std0.03",
+      "device": "cpu",
+      "ms_dm": 0.52833,
+      "oracle_best_fixed": "Mure-Opt",
+      "oracle_best_s": 1.07426,
+      "adapt_vs_oracle_ratio": 0.8961,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 1.97321,
+          "speedup": 1.0,
+          "raw_s": [
+            2.05468,
+            2.22188,
+            1.93319,
+            1.75845,
+            1.97321
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.5283333333333333,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 1.07426,
+          "speedup": 1.8368,
+          "raw_s": [
+            1.10333,
+            1.16278,
+            1.05562,
+            1.07426,
+            0.84873
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.5283333333333333,
+          "extra": {
+            "num_clusters": 4
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 1.68047,
+          "speedup": 1.1742,
+          "raw_s": [
+            1.68487,
+            1.7313,
+            1.68047,
+            1.6133,
+            1.50705
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.5283333333333333,
+          "extra": {
+            "eval_inputs": 258157,
+            "fwd_calls": 748
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 1.10244,
+          "speedup": 1.7899,
+          "raw_s": [
+            1.30191,
+            1.25353,
+            1.10244,
+            1.01471,
+            0.9281
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.5283333333333333,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 1.11038,
+          "speedup": 1.7771,
+          "raw_s": [
+            1.32041,
+            1.12594,
+            1.02358,
+            1.11038,
+            0.91286
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.5283333333333333,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 0.96269,
+          "speedup": 2.0497,
+          "raw_s": [
+            1.53008,
+            0.95438,
+            1.05817,
+            0.96269,
+            0.85216
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.5283333333333333,
+          "extra": {
+            "selected_policy": "CPU-InRAM+LazySubspaceCert",
+            "pb_surv_pairs": 290,
+            "pb_surv_frac": 0.4833,
+            "selector_overhead_s": 0.01539
+          }
+        }
+      }
+    },
+    "lenet5-mnist_locked_FO_s42_cpu": {
+      "model": "lenet5-mnist",
+      "tag": "locked_FO_s42",
+      "device": "cpu",
+      "ms_dm": 0.48625,
+      "oracle_best_fixed": "SIEVE-Lite",
+      "oracle_best_s": 1.84743,
+      "adapt_vs_oracle_ratio": 1.0671,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 42.5126,
+          "speedup": 1.0,
+          "raw_s": [
+            56.32434,
+            42.5126,
+            41.76179,
+            46.75055,
+            38.23736
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.48625,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 3.25017,
+          "speedup": 13.0801,
+          "raw_s": [
+            2.61616,
+            3.25017,
+            2.06412,
+            4.19142,
+            3.39914
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.48625,
+          "extra": {
+            "num_clusters": 4
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 23.15765,
+          "speedup": 1.8358,
+          "raw_s": [
+            16.41291,
+            19.44293,
+            24.20888,
+            24.36057,
+            23.15765
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.48625,
+          "extra": {
+            "eval_inputs": 406999,
+            "fwd_calls": 1104
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 1.84743,
+          "speedup": 23.0118,
+          "raw_s": [
+            1.23432,
+            1.84743,
+            2.0208,
+            2.04218,
+            1.35326
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.48625,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 2.08281,
+          "speedup": 20.4112,
+          "raw_s": [
+            2.1299,
+            1.98616,
+            2.08281,
+            2.10434,
+            1.92301
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.48625,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 1.97133,
+          "speedup": 21.5654,
+          "raw_s": [
+            2.66483,
+            1.40664,
+            1.22785,
+            2.14224,
+            1.97133
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.48625,
+          "extra": {
+            "selected_policy": "CPU-InRAM+LazySubspaceCert",
+            "pb_surv_pairs": 416,
+            "pb_surv_frac": 0.52,
+            "selector_overhead_s": 0.02641
+          }
+        }
+      }
+    },
+    "lenet5-mnist_locked_r1_s43_cpu": {
+      "model": "lenet5-mnist",
+      "tag": "locked_r1_s43",
+      "device": "cpu",
+      "ms_dm": 0.6375,
+      "oracle_best_fixed": "SIEVE-Lite",
+      "oracle_best_s": 1.76499,
+      "adapt_vs_oracle_ratio": 1.0195,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 40.17645,
+          "speedup": 1.0,
+          "raw_s": [
+            38.06351,
+            40.96716,
+            41.8391,
+            40.17645,
+            38.01404
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.6375,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 4.55782,
+          "speedup": 8.8148,
+          "raw_s": [
+            4.80183,
+            4.55782,
+            4.36353,
+            4.40347,
+            4.74889
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.6375,
+          "extra": {
+            "num_clusters": 4
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 16.38902,
+          "speedup": 2.4514,
+          "raw_s": [
+            16.38902,
+            15.07644,
+            15.96253,
+            16.50272,
+            17.11814
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.6375,
+          "extra": {
+            "eval_inputs": 286989,
+            "fwd_calls": 877
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 1.76499,
+          "speedup": 22.763,
+          "raw_s": [
+            1.76499,
+            1.79043,
+            1.74279,
+            1.9087,
+            1.45606
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.6375,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 1.92248,
+          "speedup": 20.8982,
+          "raw_s": [
+            2.0191,
+            1.92248,
+            1.88296,
+            1.90533,
+            2.1245
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.6375,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 1.79934,
+          "speedup": 22.3284,
+          "raw_s": [
+            1.92211,
+            1.91364,
+            1.79342,
+            1.79934,
+            1.55701
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.6375,
+          "extra": {
+            "selected_policy": "CPU-InRAM+LazySubspaceCert",
+            "pb_surv_pairs": 292,
+            "pb_surv_frac": 0.365,
+            "selector_overhead_s": 0.02173
+          }
+        }
+      }
+    },
+    "lenet5-mnist_hard_std0.03_cpu": {
+      "model": "lenet5-mnist",
+      "tag": "hard_std0.03",
+      "device": "cpu",
+      "ms_dm": 0.275,
+      "oracle_best_fixed": "Mure-Opt",
+      "oracle_best_s": 1.4028,
+      "adapt_vs_oracle_ratio": 0.9995,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 29.62834,
+          "speedup": 1.0,
+          "raw_s": [
+            29.62834,
+            28.62164,
+            30.89885,
+            31.95302,
+            26.46768
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.275,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 1.4028,
+          "speedup": 21.1208,
+          "raw_s": [
+            1.46104,
+            1.39281,
+            1.52467,
+            1.4028,
+            1.36572
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.275,
+          "extra": {
+            "num_clusters": 2
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 23.50851,
+          "speedup": 1.2603,
+          "raw_s": [
+            24.46227,
+            23.50851,
+            24.81066,
+            23.27471,
+            22.63908
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.275,
+          "extra": {
+            "eval_inputs": 432146,
+            "fwd_calls": 1065
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 1.59864,
+          "speedup": 18.5335,
+          "raw_s": [
+            1.73588,
+            1.47685,
+            1.59864,
+            1.73204,
+            1.34758
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.275,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 1.60914,
+          "speedup": 18.4126,
+          "raw_s": [
+            1.77911,
+            1.52728,
+            1.60914,
+            1.62578,
+            1.58516
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.275,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 1.40215,
+          "speedup": 21.1306,
+          "raw_s": [
+            1.52851,
+            1.32021,
+            1.40215,
+            1.58231,
+            1.374
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.275,
+          "extra": {
+            "selected_policy": "CPU-InRAM+LazySubspaceCert",
+            "pb_surv_pairs": 435,
+            "pb_surv_frac": 0.725,
+            "selector_overhead_s": 0.02368
+          }
+        }
+      }
+    },
+    "lenet5-emnist_locked_FO_s42_cpu": {
+      "model": "lenet5-emnist",
+      "tag": "locked_FO_s42",
+      "device": "cpu",
+      "ms_dm": 0.70385,
+      "oracle_best_fixed": "SIEVE-Lite",
+      "oracle_best_s": 2.06696,
+      "adapt_vs_oracle_ratio": 1.1421,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 61.74756,
+          "speedup": 1.0,
+          "raw_s": [
+            61.74756,
+            65.19995,
+            64.45341,
+            60.32454,
+            59.55607
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.7038461538461539,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 3.69146,
+          "speedup": 16.7272,
+          "raw_s": [
+            3.95426,
+            2.83505,
+            4.02051,
+            3.69146,
+            3.52015
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.7038461538461539,
+          "extra": {
+            "num_clusters": 4
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 21.00748,
+          "speedup": 2.9393,
+          "raw_s": [
+            21.00748,
+            20.32169,
+            22.23499,
+            21.65523,
+            20.2112
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.7038461538461539,
+          "extra": {
+            "eval_inputs": 358084,
+            "fwd_calls": 916
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 2.06696,
+          "speedup": 29.8736,
+          "raw_s": [
+            2.28297,
+            1.55506,
+            2.06696,
+            1.99798,
+            2.19452
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.7038461538461539,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 2.19929,
+          "speedup": 28.0761,
+          "raw_s": [
+            2.4085,
+            1.72327,
+            2.19929,
+            2.23242,
+            2.12327
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.7038461538461539,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 2.36068,
+          "speedup": 26.1567,
+          "raw_s": [
+            2.2882,
+            2.42558,
+            2.61409,
+            2.36068,
+            2.13924
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.7038461538461539,
+          "extra": {
+            "selected_policy": "CPU-InRAM+LazySubspaceCert",
+            "pb_surv_pairs": 478,
+            "pb_surv_frac": 0.3064,
+            "selector_overhead_s": 0.02722
+          }
+        }
+      }
+    },
+    "lenet5-emnist_locked_r1_s43_cpu": {
+      "model": "lenet5-emnist",
+      "tag": "locked_r1_s43",
+      "device": "cpu",
+      "ms_dm": 0.82244,
+      "oracle_best_fixed": "SIEVE-Lite",
+      "oracle_best_s": 1.76161,
+      "adapt_vs_oracle_ratio": 1.0497,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 61.21688,
+          "speedup": 1.0,
+          "raw_s": [
+            65.72161,
+            58.08855,
+            61.21688,
+            62.58526,
+            41.46635
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8224358974358974,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 7.34124,
+          "speedup": 8.3388,
+          "raw_s": [
+            7.34124,
+            7.37061,
+            7.35457,
+            6.76255,
+            4.16839
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8224358974358974,
+          "extra": {
+            "num_clusters": 4
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 12.942,
+          "speedup": 4.7301,
+          "raw_s": [
+            13.79729,
+            12.942,
+            13.1743,
+            12.80434,
+            7.50544
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8224358974358974,
+          "extra": {
+            "eval_inputs": 218054,
+            "fwd_calls": 632
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 1.76161,
+          "speedup": 34.7505,
+          "raw_s": [
+            1.71094,
+            1.83243,
+            1.76161,
+            1.84606,
+            1.71591
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8224358974358974,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 2.00792,
+          "speedup": 30.4877,
+          "raw_s": [
+            1.9127,
+            2.17894,
+            2.21387,
+            2.00792,
+            1.36978
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8224358974358974,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 1.84911,
+          "speedup": 33.1061,
+          "raw_s": [
+            2.06808,
+            1.81671,
+            1.97339,
+            1.81695,
+            1.84911
+          ],
+          "exact_ok": true,
+          "ms_dm": 0.8224358974358974,
+          "extra": {
+            "selected_policy": "CPU-InRAM+LazySubspaceCert",
+            "pb_surv_pairs": 289,
+            "pb_surv_frac": 0.1853,
+            "selector_overhead_s": 0.02679
+          }
+        }
+      }
+    },
+    "rnn-imdb_locked_FO_s42_cpu": {
+      "model": "rnn-imdb",
+      "tag": "locked_FO_s42",
+      "device": "cpu",
+      "ms_dm": 1.0,
+      "oracle_best_fixed": "Vanilla+Margin-ES",
+      "oracle_best_s": 6.89087,
+      "adapt_vs_oracle_ratio": 1.0522,
+      "methods": {
+        "Vanilla-Score": {
+          "median_s": 181.70012,
+          "speedup": 1.0,
+          "raw_s": [
+            178.78561,
+            214.89308,
+            191.95571,
+            172.46985,
+            181.70012
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": null
+        },
+        "Mure-Opt": {
+          "median_s": 188.75299,
+          "speedup": 0.9626,
+          "raw_s": [
+            145.77009,
+            194.23498,
+            191.0722,
+            181.69056,
+            188.75299
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": {
+            "num_clusters": 2
+          }
+        },
+        "Vanilla+Margin-ES": {
+          "median_s": 6.89087,
+          "speedup": 26.3682,
+          "raw_s": [
+            6.18578,
+            6.12503,
+            8.67424,
+            8.65929,
+            6.89087
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": {
+            "eval_inputs": 342,
+            "fwd_calls": 48
+          }
+        },
+        "SIEVE-Lite": {
+          "median_s": 8.22172,
+          "speedup": 22.1,
+          "raw_s": [
+            6.17888,
+            8.67599,
+            8.22172,
+            8.70312,
+            6.29709
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": null
+        },
+        "SIEVE-Score": {
+          "median_s": 7.26146,
+          "speedup": 25.0225,
+          "raw_s": [
+            5.82542,
+            6.21157,
+            8.53412,
+            8.1477,
+            7.26146
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": null
+        },
+        "SIEVE-Adapt": {
+          "median_s": 7.25023,
+          "speedup": 25.0613,
+          "raw_s": [
+            6.19472,
+            6.18565,
+            9.17374,
+            8.3209,
+            7.25023
+          ],
+          "exact_ok": true,
+          "ms_dm": 1.0,
+          "extra": {
+            "selected_policy": "CPU-Streaming-Lite"
+          }
+        }
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "3847ebdc80abb7609c5417eb538c7d18ee3bcbf5",
+      "branch": "exp/v3-core-verify",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-15T19:36:03.400781+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": false,
+      "cuda_version": "11.8",
+      "cudnn_version": null,
+      "device": "cpu",
+      "num_threads": 2,
+      "num_interop_threads": 144,
+      "omp_num_threads": "2",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": null,
+      "cuda_matmul_allow_tf32": null,
+      "cudnn_deterministic": null,
+      "cudnn_benchmark": null,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    }
+  }
+}

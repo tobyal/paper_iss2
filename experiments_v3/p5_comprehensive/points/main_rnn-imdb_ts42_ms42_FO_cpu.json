@@ -1,0 +1,186 @@
+{
+  "point_id": "main_rnn-imdb_ts42_ms42_FO_cpu",
+  "axis": "main",
+  "model": "rnn-imdb",
+  "device": "cpu",
+  "train_seed": 42,
+  "mut_seed": 42,
+  "ratio": 0.0,
+  "ratio_tag": "FO",
+  "std_dev": 0.5,
+  "op_filter": null,
+  "num_mutants": 30,
+  "N": 25000,
+  "num_classes": 2,
+  "batch_size": 512,
+  "k_units": 1,
+  "total_mutable_units": 130,
+  "is_fo_collapse": false,
+  "ms_dm": 1.0,
+  "ms_classic": 1.0,
+  "peak_rss_mb": 4192.5,
+  "methods": {
+    "Vanilla-Score": {
+      "median_s": 229.06472,
+      "mean_s": 226.93254,
+      "iqr_s": 9.62737,
+      "cv_pct": 4.32,
+      "speedup": 1.0,
+      "raw_s": [
+        216.23908,
+        229.06472,
+        235.49382
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "Mure-Opt": {
+      "median_s": 194.59051,
+      "mean_s": 191.0639,
+      "iqr_s": 5.32337,
+      "cv_pct": 3.21,
+      "speedup": 1.1772,
+      "raw_s": [
+        194.59051,
+        194.62397,
+        183.97722
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": {
+        "num_clusters": 2
+      }
+    },
+    "Vanilla+Margin-ES": {
+      "median_s": 7.98592,
+      "mean_s": 6.99046,
+      "iqr_s": 2.30445,
+      "cv_pct": 35.2,
+      "speedup": 28.6836,
+      "raw_s": [
+        7.98592,
+        4.18828,
+        8.79718
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": {
+        "eval_inputs": 342,
+        "fwd_calls": 48
+      }
+    },
+    "SIEVE-Lite": {
+      "median_s": 7.67026,
+      "mean_s": 6.51163,
+      "iqr_s": 1.94621,
+      "cv_pct": 33.63,
+      "speedup": 29.864,
+      "raw_s": [
+        7.87853,
+        3.98611,
+        7.67026
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Score": {
+      "median_s": 5.49513,
+      "mean_s": 5.78421,
+      "iqr_s": 1.96348,
+      "cv_pct": 34.22,
+      "speedup": 41.6851,
+      "raw_s": [
+        7.89223,
+        5.49513,
+        3.96527
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Adapt": {
+      "median_s": 4.63077,
+      "mean_s": 5.62091,
+      "iqr_s": 1.95753,
+      "cv_pct": 38.02,
+      "speedup": 49.4658,
+      "raw_s": [
+        8.07351,
+        4.63077,
+        4.15845
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": {
+        "selected_policy": "CPU-Streaming-Lite"
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "3847ebdc80abb7609c5417eb538c7d18ee3bcbf5",
+      "branch": "exp/v3-core-verify",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-15T20:31:57.247116+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": false,
+      "cuda_version": "11.8",
+      "cudnn_version": null,
+      "device": "cpu",
+      "num_threads": 2,
+      "num_interop_threads": 144,
+      "omp_num_threads": "2",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": null,
+      "cuda_matmul_allow_tf32": null,
+      "cudnn_deterministic": null,
+      "cudnn_benchmark": null,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    },
+    "dataset_sha256": "24d46cdff3eb99b4eaae49b5a5fafc16aa73c0bcb07c94fee97b2fff101382d2"
+  }
+}

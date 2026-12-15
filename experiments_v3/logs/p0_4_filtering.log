@@ -1,0 +1,40 @@
+  [Train Holdout-80%] fcnn-fmnist (n_fit=48000, n_val=12000, dev=cuda)...
+    done in 21.2s | unseen val_acc=0.8813 | test_acc=0.8682
+
+=== [P0.4 Filtering Protocols] fcnn-fmnist_FO_cpu (n_mut=40) ===
+  [S1 Locked Eval-Only]   Van=0.510s | Mure-Opt=0.439s (1.16x) | SIEVE-Lite=0.322s (1.58x)
+  [S2 Unseen-Val Filter]  gen+filt=0.777s (acc=93.02%, 40/43) | E2E Van=1.286s | E2E SIEVE-Lite=1.099s (1.17x)
+  [S3 Test-Filter+Reuse]  gen+filt=0.661s (acc=93.02%) | reuse_post=0.00225s | exact K_diff=0 D_diff=0 | S3_MS=0.7000 vs S2_MS=0.7000
+
+=== [P0.4 Filtering Protocols] fcnn-fmnist_r1_cpu (n_mut=40) ===
+  [S1 Locked Eval-Only]   Van=0.498s | Mure-Opt=0.353s (1.41x) | SIEVE-Lite=0.195s (2.56x)
+  [S2 Unseen-Val Filter]  gen+filt=0.685s (acc=93.02%, 40/43) | E2E Van=1.183s | E2E SIEVE-Lite=0.880s (1.34x)
+  [S3 Test-Filter+Reuse]  gen+filt=0.687s (acc=93.02%) | reuse_post=0.00194s | exact K_diff=0 D_diff=0 | S3_MS=0.7000 vs S2_MS=0.7000
+  [Train Holdout-80%] lenet5-mnist (n_fit=48000, n_val=12000, dev=cuda)...
+    done in 22.0s | unseen val_acc=0.9808 | test_acc=0.9815
+
+=== [P0.4 Filtering Protocols] lenet5-mnist_FO_cpu (n_mut=40) ===
+  [S1 Locked Eval-Only]   Van=17.829s | Mure-Opt=3.091s (5.77x) | SIEVE-Lite=1.199s (14.87x)
+  [S2 Unseen-Val Filter]  gen+filt=28.350s (acc=100.0%, 40/40) | E2E Van=46.180s | E2E SIEVE-Lite=29.549s (1.56x)
+  [S3 Test-Filter+Reuse]  gen+filt=9.493s (acc=100.0%) | reuse_post=0.00615s | exact K_diff=0 D_diff=0 | S3_MS=0.4675 vs S2_MS=0.4675
+
+=== [P0.4 Filtering Protocols] lenet5-mnist_r1_cpu (n_mut=40) ===
+  [S1 Locked Eval-Only]   Van=6.790s | Mure-Opt=1.149s (5.91x) | SIEVE-Lite=0.640s (10.61x)
+  [S2 Unseen-Val Filter]  gen+filt=8.748s (acc=93.02%, 40/43) | E2E Van=15.537s | E2E SIEVE-Lite=9.387s (1.66x)
+  [S3 Test-Filter+Reuse]  gen+filt=10.884s (acc=90.91%) | reuse_post=0.00277s | exact K_diff=0 D_diff=0 | S3_MS=0.6225 vs S2_MS=0.6275
+Files already downloaded and verified
+Files already downloaded and verified
+  [Train Holdout-80%] resnet10-cifar10 (n_fit=40000, n_val=10000, dev=cuda)...
+    done in 254.6s | unseen val_acc=0.8491 | test_acc=0.8415
+
+=== [P0.4 Filtering Protocols] resnet10-cifar10_FO_cuda (n_mut=30) ===
+  [S1 Locked Eval-Only]   Van=20.088s | Mure-Opt=60.171s (0.33x) | SIEVE-Lite=12.412s (1.62x)
+  [S2 Unseen-Val Filter]  gen+filt=23.657s (acc=83.33%, 30/36) | E2E Van=43.745s | E2E SIEVE-Lite=36.069s (1.21x)
+  [S3 Test-Filter+Reuse]  gen+filt=45.791s (acc=83.33%) | reuse_post=0.02058s | exact K_diff=0 D_diff=0 | S3_MS=0.8200 vs S2_MS=0.8200
+
+=== [P0.4 Filtering Protocols] resnet10-cifar10_r1_cuda (n_mut=30) ===
+  [S1 Locked Eval-Only]   Van=20.827s | Mure-Opt=66.432s (0.31x) | SIEVE-Lite=9.411s (2.21x)
+  [S2 Unseen-Val Filter]  gen+filt=73.092s (acc=48.39%, 30/62) | E2E Van=93.919s | E2E SIEVE-Lite=82.504s (1.14x)
+  [S3 Test-Filter+Reuse]  gen+filt=46.338s (acc=46.88%) | reuse_post=0.00782s | exact K_diff=0 D_diff=0 | S3_MS=0.9767 vs S2_MS=0.9800
+
+[SAVED] /mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p0_reliability/p0_4_filtering_protocols.json

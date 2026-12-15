@@ -1,0 +1,14 @@
+  [P5 main  ] main_lenet5-emnist_ts42_ms42_FO_cpu      | k=  1/ 252 MS=0.704 | Van=57.985s | Lite=30.77x | Adapt=28.68x | exact=True
+  [P5 main  ] main_lenet5-emnist_ts42_ms42_r3_cpu      | k=  7/ 252 MS=0.975 | Van=53.727s | Lite=36.38x | Adapt=37.55x | exact=True
+  [P5 main  ] main_lenet5-emnist_ts42_ms42_r5_cpu      | k= 12/ 252 MS=0.987 | Van=65.394s | Lite=42.82x | Adapt=43.91x | exact=True
+  [P5 main  ] main_lenet5-emnist_ts42_ms43_FO_cpu      | k=  1/ 252 MS=0.710 | Van=64.271s | Lite=24.36x | Adapt=23.19x | exact=True
+  [P5 main  ] main_lenet5-emnist_ts42_ms43_r3_cpu      | k=  7/ 252 MS=0.983 | Van=57.822s | Lite=64.75x | Adapt=64.65x | exact=True
+  [P5 main  ] main_lenet5-emnist_ts42_ms43_r5_cpu      | k= 12/ 252 MS=0.987 | Van=69.111s | Lite=48.46x | Adapt=50.09x | exact=True
+  [P5 main  ] main_lenet5-emnist_ts42_ms44_FO_cpu      | k=  1/ 252 MS=0.761 | Van=65.395s | Lite=32.48x | Adapt=29.66x | exact=True
+  [P5 main  ] main_lenet5-emnist_ts42_ms44_r3_cpu      | k=  7/ 252 MS=0.967 | Van=70.953s | Lite=40.50x | Adapt=38.62x | exact=True
+  [P5 main  ] main_lenet5-emnist_ts42_ms44_r5_cpu      | k= 12/ 252 MS=0.985 | Van=73.955s | Lite=35.88x | Adapt=38.93x | exact=True
+  [P5 main  ] main_rnn-imdb_ts42_ms42_FO_cpu           | k=  1/ 130 MS=1.000 | Van=229.065s | Lite=29.86x | Adapt=49.47x | exact=True
+  [P5 main  ] main_rnn-imdb_ts42_ms42_r1_cpu           | k=  1/ 130 MS=1.000 | Van=223.738s | Lite=28.92x | Adapt=25.21x | exact=True
+  [P5 main  ] main_rnn-imdb_ts42_ms42_r3_cpu           | k=  3/ 130 MS=1.000 | Van=110.552s | Lite=28.80x | Adapt=28.09x | exact=True
+  [SKIP CACHED] main_rnn-imdb_ts42_ms43_FO_cpu
+  [SKIP CACHED] main_rnn-imdb_ts42_ms43_r1_cpu

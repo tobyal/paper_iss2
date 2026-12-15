@@ -1,0 +1,40 @@
+
+=== [P0.2 Part A] 9-Scenario Adversarial Synthetic Correctness Suite ===
+  [PASS] dev=cpu  bs= 32 | ALL 13 lossless methods match exact expected_D (6/6 boundary/tail/dead/empty scenarios, D=0, K=0)
+  [PASS] dev=cpu  bs=128 | ALL 13 lossless methods match exact expected_D (6/6 boundary/tail/dead/empty scenarios, D=0, K=0)
+  [PASS] dev=cpu  bs=256 | ALL 13 lossless methods match exact expected_D (6/6 boundary/tail/dead/empty scenarios, D=0, K=0)
+  [PASS] dev=cuda bs= 32 | ALL 13 lossless methods match exact expected_D (6/6 boundary/tail/dead/empty scenarios, D=0, K=0)
+  [PASS] dev=cuda bs=128 | ALL 13 lossless methods match exact expected_D (6/6 boundary/tail/dead/empty scenarios, D=0, K=0)
+  [PASS] dev=cuda bs=256 | ALL 13 lossless methods match exact expected_D (6/6 boundary/tail/dead/empty scenarios, D=0, K=0)
+  [DAG] Testing multi-branch diamond residual DAG (2 parallel residual skips)...
+  [PASS] Diamond multi-branch residual DAG: single-cut & frontier cert both exact (FN=0, FP=0)
+  [NUM] Testing near-boundary (1e-7), exact tie (0.0), subnormal (1e-38), and NaN/Inf inputs...
+  [PASS] Near-boundary (1e-7), exact tie (0.0), subnormal (1e-38), NaN/Inf exact across CPU/GPU
+
+=== [P0.2 Part B] Strict FP32 Sparse-Delta Root Cause & Live Reference Fallback ===
+Files already downloaded and verified
+Files already downloaded and verified
+  [FP64 Truth Check] node12.conv.bias is None: False | max|64ch-FP64|=3.504e-05 | max|1ch-FP64|=2.721e-06
+  [Root Cause Dissection]: {
+  "diff_conv_1ch_vs_64ch_at_node12": 3.457069396972656e-05,
+  "diff_64ch_vs_fp64_at_node12": 3.50365787102902e-05,
+  "diff_1ch_vs_fp64_at_node12": 2.7214460622815295e-06,
+  "node12_has_bias": true,
+  "diff_manual_bn_vs_cudnn_bn_same_z": 2.384185791015625e-07,
+  "diff_1ch_fbn_vs_full_fbn": 1.1999160051345825e-05,
+  "diff_1ch_manbn_vs_full_fbn": 1.1965632438659668e-05,
+  "pred_full_conv_full_bn": 9,
+  "pred_full_conv_manual_bn": 9,
+  "pred_1ch_conv_f_bn": 1,
+  "pred_1ch_conv_manual_bn": 1,
+  "margin_full": 9.5367431640625e-07,
+  "margin_full_manbn": 4.76837158203125e-07,
+  "margin_1ch_fbn": -4.76837158203125e-07,
+  "margin_1ch_manbn": -9.5367431640625e-07
+}
+  [Baseline No-Fallback] time=74.134s | K_diff=1 D_diff=0
+  [LIVE FALLBACK tau=1e-05 ] trig=   1 (0.0003%) | ref_batches=  1 | actual_time=0.0155s (+0.021%) | K_diff: 1 -> 0, D_diff=0
+  [LIVE FALLBACK tau=0.0001] trig=   1 (0.0003%) | ref_batches=  1 | actual_time=0.0148s (+0.020%) | K_diff: 1 -> 0, D_diff=0
+  [LIVE FALLBACK tau=0.001 ] trig=   7 (0.0023%) | ref_batches=  7 | actual_time=0.1142s (+0.154%) | K_diff: 1 -> 0, D_diff=0
+
+[SAVED] /mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p0_reliability/p0_2_correctness_results.json

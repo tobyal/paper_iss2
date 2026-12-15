@@ -1,0 +1,206 @@
+{
+  "point_id": "main_mobilenetv2-cifar10_ts42_ms44_r3_gpu",
+  "axis": "main",
+  "model": "mobilenetv2-cifar10",
+  "device": "cuda",
+  "train_seed": 42,
+  "mut_seed": 44,
+  "ratio": 0.03,
+  "ratio_tag": "r3",
+  "std_dev": 0.5,
+  "op_filter": null,
+  "num_mutants": 40,
+  "N": 10000,
+  "num_classes": 10,
+  "batch_size": 256,
+  "k_units": 81,
+  "total_mutable_units": 2730,
+  "is_fo_collapse": false,
+  "ms_dm": 1.0,
+  "ms_classic": 1.0,
+  "peak_rss_mb": 2457.02,
+  "methods": {
+    "Vanilla-Score": {
+      "median_s": 11.00009,
+      "mean_s": 10.9407,
+      "iqr_s": 0.16467,
+      "cv_pct": 6.74,
+      "speedup": 1.0,
+      "raw_s": [
+        11.00009,
+        10.98026,
+        11.14493,
+        9.76837,
+        11.80985
+      ],
+      "peak_vram_mb": 153.15,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "Mure-Opt-GPU-Res(2GB)": {
+      "median_s": 9.86919,
+      "mean_s": 10.17654,
+      "iqr_s": 0.42211,
+      "cv_pct": 9.62,
+      "speedup": 1.1146,
+      "raw_s": [
+        11.83529,
+        9.28399,
+        9.73607,
+        9.86919,
+        10.15818
+      ],
+      "peak_vram_mb": 2120.42,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": {
+        "vram_budget_mb": 2048.0
+      }
+    },
+    "Vanilla+Margin-ES": {
+      "median_s": 2.77569,
+      "mean_s": 2.59967,
+      "iqr_s": 0.15795,
+      "cv_pct": 22.65,
+      "speedup": 3.963,
+      "raw_s": [
+        2.77569,
+        3.14083,
+        2.82244,
+        1.59487,
+        2.66449
+      ],
+      "peak_vram_mb": 153.11,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": {
+        "eval_inputs": 1304,
+        "fwd_calls": 77
+      }
+    },
+    "SIEVE-Lite": {
+      "median_s": 2.81293,
+      "mean_s": 3.02066,
+      "iqr_s": 0.1526,
+      "cv_pct": 51.01,
+      "speedup": 3.9105,
+      "raw_s": [
+        5.43498,
+        2.7849,
+        2.81293,
+        2.9375,
+        1.13299
+      ],
+      "peak_vram_mb": 153.13,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "Mure-GPU+Margin-ES(1GB)": {
+      "median_s": 2.485,
+      "mean_s": 2.53089,
+      "iqr_s": 0.47735,
+      "cv_pct": 15.76,
+      "speedup": 4.4266,
+      "raw_s": [
+        2.485,
+        2.24627,
+        2.0966,
+        3.10294,
+        2.72363
+      ],
+      "peak_vram_mb": 153.11,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Adapt": {
+      "median_s": 2.54678,
+      "mean_s": 2.59944,
+      "iqr_s": 0.83248,
+      "cv_pct": 27.84,
+      "speedup": 4.3192,
+      "raw_s": [
+        3.59669,
+        2.14315,
+        1.73497,
+        2.97563,
+        2.54678
+      ],
+      "peak_vram_mb": 187.61,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": {
+        "memo_mmi_map": {
+          "0": false,
+          "1": true,
+          "2": true
+        },
+        "mutants_using_memo_pct": 47.5,
+        "selected_policy": "GPU-Selective-Prefix-Margin-ES"
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "3847ebdc80abb7609c5417eb538c7d18ee3bcbf5",
+      "branch": "exp/v3-core-verify",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-15T19:27:17.953094+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": true,
+      "cuda_version": "11.8",
+      "cudnn_version": 8700,
+      "device": "cuda",
+      "num_threads": 4,
+      "num_interop_threads": 144,
+      "omp_num_threads": "4",
+      "omp_wait_policy": null,
+      "cudnn_allow_tf32": false,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_deterministic": true,
+      "cudnn_benchmark": false,
+      "gpu_name": "NVIDIA RTX A6000",
+      "gpu_total_mem_mb": 48541.4,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    },
+    "dataset_sha256": "ae146f877119993abc3a2362a6a8dfad18cb2939f865d8dd576d3b6502108cb1"
+  }
+}

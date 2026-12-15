@@ -1,0 +1,22 @@
+
+=== [P3.3 Tail & Cache Org] fcnn-fmnist (locked_FO) dev=cpu ===
+  Vanilla+Margin-ES(Direct)    | med= 0.9325s |  1.91x | exact=True
+  CPU-Cache-ClassOuter         | med= 0.6463s |  2.76x | exact=True
+  Selective-Prefix(thr=0.25)   | med= 0.5345s |  3.33x | exact=True
+  Selective-Prefix(thr=0.50)   | med= 0.4631s |  3.85x | exact=True
+  CPU-Cache-InRAM              | med= 0.5581s |  3.19x | exact=True
+
+=== [P3.3 Tail & Cache Org] lenet5-mnist (locked_FO) dev=cpu ===
+  Vanilla+Margin-ES(Direct)    | med=20.2740s |  1.70x | exact=True
+  CPU-Cache-ClassOuter         | med= 2.4491s | 14.09x | exact=True
+  Selective-Prefix(thr=0.25)   | med= 2.2420s | 15.39x | exact=True
+  Selective-Prefix(thr=0.50)   | med= 2.1984s | 15.69x | exact=True
+  CPU-Cache-InRAM              | med= 1.6511s | 20.89x | exact=True
+
+=== [P3.3 Tail & Cache Org] lenet5-mnist (hard_std0.03) dev=cpu ===
+  Vanilla+Margin-ES(Direct)    | med=22.7914s |  2.44x | exact=True
+  CPU-Cache-ClassOuter         | med= 2.4431s | 22.78x | exact=True
+  Selective-Prefix(thr=0.25)   | med= 2.2341s | 24.91x | exact=True
+  Selective-Prefix(thr=0.50)   | med= 2.2130s | 25.15x | exact=True
+  CPU-Cache-InRAM              | med= 1.6523s | 33.68x | exact=True
+[SAVED] P3.3 (cpu)

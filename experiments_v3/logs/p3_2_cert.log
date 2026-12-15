@@ -1,0 +1,65 @@
+
+=== [P3.2 Tighter Sound Certification] fcnn-fmnist (locked_FO) dev=cpu ===
+  Phase B surviving (m,c) pairs: 242 / 800
+  Oracle build=0.0115s | Column-Subspace Tightening Factor: median=2.78x (n=59 eligible mutants)
+  [No-Cert Baseline]         t=1.0387s | tot_in=211895
+  [Global-Spec (L<=25)     ] t=0.7421s (1.40x; w/orac 1.38x) | cert= 23.8% (elig  26.9%) zero=42.2% | ovh=0.263s | FN=0 FP=0
+  [Global-Spec (L<=100)    ] t=0.6951s (1.49x; w/orac 1.47x) | cert= 23.8% (elig  26.9%) zero=42.2% | ovh=0.265s | FN=0 FP=0
+  [Subspace-Col (L<=25)    ] t=0.5507s (1.89x; w/orac 1.85x) | cert= 32.9% (elig  37.2%) zero=42.2% | ovh=0.227s | FN=0 FP=0
+  [Subspace-Col (L<=100)   ] t=0.6822s (1.52x; w/orac 1.50x) | cert= 32.9% (elig  37.2%) zero=42.2% | ovh=0.340s | FN=0 FP=0
+  [Subspace+ReLU-Look(100) ] t=0.6868s (1.51x; w/orac 1.49x) | cert= 35.0% (elig  39.5%) zero=42.2% | ovh=0.363s | FN=0 FP=0
+
+=== [P3.2 Tighter Sound Certification] fcnn-fmnist (hard_std0.03) dev=cpu ===
+  Phase B surviving (m,c) pairs: 290 / 600
+  Oracle build=0.0109s | Column-Subspace Tightening Factor: median=3.25x (n=41 eligible mutants)
+  [No-Cert Baseline]         t=0.6005s | tot_in=251479
+  [Global-Spec (L<=25)     ] t=0.4358s (1.38x; w/orac 1.34x) | cert= 16.4% (elig  17.4%) zero=68.3% | ovh=0.226s | FN=0 FP=0
+  [Global-Spec (L<=100)    ] t=0.3802s (1.58x; w/orac 1.54x) | cert= 16.4% (elig  17.4%) zero=68.3% | ovh=0.199s | FN=0 FP=0
+  [Subspace-Col (L<=25)    ] t=0.4339s (1.38x; w/orac 1.35x) | cert= 21.3% (elig  22.6%) zero=68.3% | ovh=0.243s | FN=0 FP=0
+  [Subspace-Col (L<=100)   ] t=0.4864s (1.23x; w/orac 1.21x) | cert= 21.3% (elig  22.6%) zero=68.3% | ovh=0.270s | FN=0 FP=0
+  [Subspace+ReLU-Look(100) ] t=0.4807s (1.25x; w/orac 1.22x) | cert= 21.9% (elig  23.3%) zero=68.3% | ovh=0.294s | FN=0 FP=0
+
+=== [P3.2 Tighter Sound Certification] lenet5-mnist (locked_FO) dev=cpu ===
+  Phase B surviving (m,c) pairs: 416 / 800
+  Oracle build=0.0245s | Column-Subspace Tightening Factor: median=3.89x (n=43 eligible mutants)
+  [No-Cert Baseline]         t=1.2467s | tot_in=396165
+  [Global-Spec (L<=25)     ] t=1.3027s (0.96x; w/orac 0.94x) | cert= 36.0% (elig  37.6%) zero=38.6% | ovh=0.488s | FN=0 FP=0
+  [Global-Spec (L<=100)    ] t=1.4395s (0.87x; w/orac 0.85x) | cert= 36.0% (elig  37.6%) zero=38.6% | ovh=0.521s | FN=0 FP=0
+  [Subspace-Col (L<=25)    ] t=1.0393s (1.20x; w/orac 1.17x) | cert= 50.8% (elig  53.1%) zero=38.6% | ovh=0.477s | FN=0 FP=0
+  [Subspace-Col (L<=100)   ] t=1.1231s (1.11x; w/orac 1.09x) | cert= 50.8% (elig  53.1%) zero=38.6% | ovh=0.500s | FN=0 FP=0
+  [Subspace+ReLU-Look(100) ] t=1.1814s (1.06x; w/orac 1.03x) | cert= 51.6% (elig  53.9%) zero=38.6% | ovh=0.611s | FN=0 FP=0
+
+=== [P3.2 Tighter Sound Certification] lenet5-mnist (hard_std0.03) dev=cpu ===
+  Phase B surviving (m,c) pairs: 435 / 600
+  Oracle build=0.0200s | Column-Subspace Tightening Factor: median=4.06x (n=40 eligible mutants)
+  [No-Cert Baseline]         t=1.7550s | tot_in=419498
+  [Global-Spec (L<=25)     ] t=1.0785s (1.63x; w/orac 1.60x) | cert= 44.5% (elig  44.5%) zero=42.4% | ovh=0.480s | FN=0 FP=0
+  [Global-Spec (L<=100)    ] t=0.9939s (1.77x; w/orac 1.73x) | cert= 44.5% (elig  44.5%) zero=42.4% | ovh=0.442s | FN=0 FP=0
+  [Subspace-Col (L<=25)    ] t=0.7913s (2.22x; w/orac 2.16x) | cert= 56.4% (elig  56.4%) zero=42.4% | ovh=0.450s | FN=0 FP=0
+  [Subspace-Col (L<=100)   ] t=0.7718s (2.27x; w/orac 2.22x) | cert= 56.4% (elig  56.4%) zero=42.4% | ovh=0.436s | FN=0 FP=0
+  [Subspace+ReLU-Look(100) ] t=0.9078s (1.93x; w/orac 1.89x) | cert= 56.8% (elig  56.8%) zero=42.4% | ovh=0.564s | FN=0 FP=0
+
+=== [P3.2 Tighter Sound Certification] resnet10-cifar10 (locked_FO) dev=cuda ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Phase B surviving (m,c) pairs: 62 / 300
+  Oracle build=4.9559s | Column-Subspace Tightening Factor: median=2.96x (n=8 eligible mutants)
+  [No-Cert Baseline]         t=5.2558s | tot_in=51500
+  [Global-Spec (L<=25)     ] t=5.6552s (0.93x; w/orac 0.50x) | cert= 40.8% (elig  86.3%) zero= 0.0% | ovh=2.079s | FN=0 FP=0
+  [Global-Spec (L<=100)    ] t=3.8777s (1.36x; w/orac 0.59x) | cert= 40.8% (elig  86.3%) zero= 0.0% | ovh=1.161s | FN=0 FP=0
+  [Subspace-Col (L<=25)    ] t=3.5956s (1.46x; w/orac 0.61x) | cert= 40.8% (elig  86.3%) zero= 0.0% | ovh=1.086s | FN=0 FP=0
+  [Subspace-Col (L<=100)   ] t=2.9336s (1.79x; w/orac 0.67x) | cert= 40.8% (elig  86.3%) zero= 0.0% | ovh=0.898s | FN=0 FP=0
+  [Subspace+ReLU-Look(100) ] t=2.8680s (1.83x; w/orac 0.67x) | cert= 40.8% (elig  86.3%) zero= 0.0% | ovh=0.881s | FN=0 FP=0
+
+=== [P3.2 Tighter Sound Certification] resnet10-cifar10 (hard_std0.03) dev=cuda ===
+Files already downloaded and verified
+Files already downloaded and verified
+  Phase B surviving (m,c) pairs: 88 / 300
+  Oracle build=4.8123s | Column-Subspace Tightening Factor: median=3.76x (n=10 eligible mutants)
+  [No-Cert Baseline]         t=7.1472s | tot_in=75884
+  [Global-Spec (L<=25)     ] t=11.1737s (0.64x; w/orac 0.45x) | cert=  5.1% (elig  40.6%) zero= 0.1% | ovh=0.921s | FN=0 FP=0
+  [Global-Spec (L<=100)    ] t=13.5381s (0.53x; w/orac 0.39x) | cert=  5.1% (elig  40.6%) zero= 0.1% | ovh=0.923s | FN=0 FP=0
+  [Subspace-Col (L<=25)    ] t=15.7146s (0.45x; w/orac 0.35x) | cert= 11.3% (elig  90.3%) zero= 0.1% | ovh=1.054s | FN=0 FP=0
+  [Subspace-Col (L<=100)   ] t=13.0264s (0.55x; w/orac 0.40x) | cert= 11.3% (elig  90.3%) zero= 0.1% | ovh=0.868s | FN=0 FP=0
+  [Subspace+ReLU-Look(100) ] t=12.1641s (0.59x; w/orac 0.42x) | cert= 11.3% (elig  90.3%) zero= 0.1% | ovh=0.957s | FN=0 FP=0
+[SAVED] /mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p3_survival_methods/p3_2_certification_results.json

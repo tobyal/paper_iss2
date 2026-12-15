@@ -1,0 +1,186 @@
+{
+  "point_id": "main_rnn-imdb_ts42_ms44_r1_cpu",
+  "axis": "main",
+  "model": "rnn-imdb",
+  "device": "cpu",
+  "train_seed": 42,
+  "mut_seed": 44,
+  "ratio": 0.01,
+  "ratio_tag": "r1",
+  "std_dev": 0.5,
+  "op_filter": null,
+  "num_mutants": 30,
+  "N": 25000,
+  "num_classes": 2,
+  "batch_size": 512,
+  "k_units": 1,
+  "total_mutable_units": 130,
+  "is_fo_collapse": true,
+  "ms_dm": 1.0,
+  "ms_classic": 1.0,
+  "peak_rss_mb": 3953.55,
+  "methods": {
+    "Vanilla-Score": {
+      "median_s": 208.71145,
+      "mean_s": 219.53106,
+      "iqr_s": 18.06163,
+      "cv_pct": 9.27,
+      "speedup": 1.0,
+      "raw_s": [
+        208.71145,
+        206.87923,
+        243.0025
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "Mure-Opt": {
+      "median_s": 133.86648,
+      "mean_s": 141.98061,
+      "iqr_s": 43.67681,
+      "cv_pct": 31.16,
+      "speedup": 1.5591,
+      "raw_s": [
+        102.36086,
+        133.86648,
+        189.71448
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": {
+        "num_clusters": 2
+      }
+    },
+    "Vanilla+Margin-ES": {
+      "median_s": 5.74924,
+      "mean_s": 6.80571,
+      "iqr_s": 1.64231,
+      "cv_pct": 27.62,
+      "speedup": 36.3024,
+      "raw_s": [
+        8.97625,
+        5.74924,
+        5.69162
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": {
+        "eval_inputs": 268,
+        "fwd_calls": 48
+      }
+    },
+    "SIEVE-Lite": {
+      "median_s": 9.94367,
+      "mean_s": 9.20424,
+      "iqr_s": 3.13464,
+      "cv_pct": 34.76,
+      "speedup": 20.9894,
+      "raw_s": [
+        11.96916,
+        5.69988,
+        9.94367
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Score": {
+      "median_s": 9.29613,
+      "mean_s": 8.06618,
+      "iqr_s": 2.52987,
+      "cv_pct": 34.03,
+      "speedup": 22.4514,
+      "raw_s": [
+        9.29613,
+        4.92134,
+        9.98107
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": null
+    },
+    "SIEVE-Adapt": {
+      "median_s": 8.40608,
+      "mean_s": 7.4665,
+      "iqr_s": 2.40594,
+      "cv_pct": 34.02,
+      "speedup": 24.8286,
+      "raw_s": [
+        8.40608,
+        4.59077,
+        9.40265
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 1.0,
+      "ms_classic": 1.0,
+      "extra": {
+        "selected_policy": "CPU-Streaming-Lite"
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "3847ebdc80abb7609c5417eb538c7d18ee3bcbf5",
+      "branch": "exp/v3-core-verify",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-15T21:04:00.959195+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": false,
+      "cuda_version": "11.8",
+      "cudnn_version": null,
+      "device": "cpu",
+      "num_threads": 2,
+      "num_interop_threads": 144,
+      "omp_num_threads": "2",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": null,
+      "cuda_matmul_allow_tf32": null,
+      "cudnn_deterministic": null,
+      "cudnn_benchmark": null,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    },
+    "dataset_sha256": "24d46cdff3eb99b4eaae49b5a5fafc16aa73c0bcb07c94fee97b2fff101382d2"
+  }
+}

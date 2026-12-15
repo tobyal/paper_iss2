@@ -1,0 +1,186 @@
+{
+  "point_id": "main_lenet5-emnist_ts42_ms44_FO_cpu",
+  "axis": "main",
+  "model": "lenet5-emnist",
+  "device": "cpu",
+  "train_seed": 42,
+  "mut_seed": 44,
+  "ratio": 0.0,
+  "ratio_tag": "FO",
+  "std_dev": 0.5,
+  "op_filter": null,
+  "num_mutants": 60,
+  "N": 20800,
+  "num_classes": 26,
+  "batch_size": 512,
+  "k_units": 1,
+  "total_mutable_units": 252,
+  "is_fo_collapse": false,
+  "ms_dm": 0.7609,
+  "ms_classic": 0.93333,
+  "peak_rss_mb": 1751.29,
+  "methods": {
+    "Vanilla-Score": {
+      "median_s": 65.39455,
+      "mean_s": 66.1588,
+      "iqr_s": 3.85891,
+      "cv_pct": 5.92,
+      "speedup": 1.0,
+      "raw_s": [
+        65.39455,
+        70.39985,
+        62.68202
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.7609,
+      "ms_classic": 0.93333,
+      "extra": null
+    },
+    "Mure-Opt": {
+      "median_s": 5.25038,
+      "mean_s": 4.69811,
+      "iqr_s": 1.04804,
+      "cv_pct": 24.52,
+      "speedup": 12.4552,
+      "raw_s": [
+        3.37392,
+        5.25038,
+        5.47001
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.7609,
+      "ms_classic": 0.93333,
+      "extra": {
+        "num_clusters": 4
+      }
+    },
+    "Vanilla+Margin-ES": {
+      "median_s": 17.61198,
+      "mean_s": 17.65913,
+      "iqr_s": 0.37619,
+      "cv_pct": 2.14,
+      "speedup": 3.7131,
+      "raw_s": [
+        17.61198,
+        17.30651,
+        18.05889
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.7609,
+      "ms_classic": 0.93333,
+      "extra": {
+        "eval_inputs": 290212,
+        "fwd_calls": 776
+      }
+    },
+    "SIEVE-Lite": {
+      "median_s": 2.01363,
+      "mean_s": 1.84659,
+      "iqr_s": 0.32653,
+      "cv_pct": 19.34,
+      "speedup": 32.4759,
+      "raw_s": [
+        2.01363,
+        2.0896,
+        1.43655
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.7609,
+      "ms_classic": 0.93333,
+      "extra": null
+    },
+    "SIEVE-Score": {
+      "median_s": 3.72451,
+      "mean_s": 3.49315,
+      "iqr_s": 0.57033,
+      "cv_pct": 17.31,
+      "speedup": 17.5579,
+      "raw_s": [
+        3.94779,
+        3.72451,
+        2.80713
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.7609,
+      "ms_classic": 0.93333,
+      "extra": null
+    },
+    "SIEVE-Adapt": {
+      "median_s": 2.20445,
+      "mean_s": 1.9894,
+      "iqr_s": 0.40862,
+      "cv_pct": 22.57,
+      "speedup": 29.6647,
+      "raw_s": [
+        1.47326,
+        2.2905,
+        2.20445
+      ],
+      "peak_vram_mb": 0.0,
+      "exact_ok": true,
+      "D_diff": 0,
+      "ms_dm": 0.7609,
+      "ms_classic": 0.93333,
+      "extra": {
+        "selected_policy": "CPU-Streaming-Lite"
+      }
+    }
+  },
+  "provenance": {
+    "git": {
+      "commit": "3847ebdc80abb7609c5417eb538c7d18ee3bcbf5",
+      "branch": "exp/v3-core-verify",
+      "dirty": true
+    },
+    "env": {
+      "timestamp_utc": "2026-12-15T19:48:48.417074+00:00",
+      "hostname": "ubuntu",
+      "os": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+      "python": "3.10.17",
+      "torch": "2.3.1+cu118",
+      "numpy": "2.2.6",
+      "cuda_available": false,
+      "cuda_version": "11.8",
+      "cudnn_version": null,
+      "device": "cpu",
+      "num_threads": 2,
+      "num_interop_threads": 144,
+      "omp_num_threads": "2",
+      "omp_wait_policy": "PASSIVE",
+      "cudnn_allow_tf32": null,
+      "cuda_matmul_allow_tf32": null,
+      "cudnn_deterministic": null,
+      "cudnn_benchmark": null,
+      "cpu_affinity": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cpu_affinity_count": 144
+    },
+    "dataset_sha256": "b8d3c43703354de8be1b0ef137d572ef6433711230047e4c3ea5f6d32c09be13"
+  }
+}

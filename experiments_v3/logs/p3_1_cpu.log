@@ -1,0 +1,51 @@
+
+=== [P3.1 Batched Multi-Mutant] fcnn-fmnist (locked_FO) dev=cpu gpu_cache=False ===
+  Phase B surviving (m,c) pairs: 242 / 800 (30.2%)
+  [Seq-Mutant Baseline]   med=0.3299s | fwds= 470 | exact=REF
+  [CMSB+Grouped G= 2]     med=0.3432s |  0.96x | fwds= 257 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=0.2713s |  1.22x | fwds= 146 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=0.2373s |  1.39x | fwds=  98 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=0.2216s |  1.49x | fwds=  80 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=0.2250s |  1.47x | fwds=  76 | exact_diffs=0
+  [torch.vmap   G= 8]     time=0.6713s |  0.49x | fwds=  98 | exact_diffs=0
+
+=== [P3.1 Batched Multi-Mutant] fcnn-fmnist (hard_std0.03) dev=cpu gpu_cache=False ===
+  Phase B surviving (m,c) pairs: 290 / 600 (48.3%)
+  [Seq-Mutant Baseline]   med=0.3580s | fwds= 573 | exact=REF
+  [CMSB+Grouped G= 2]     med=0.3429s |  1.04x | fwds= 308 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=0.2884s |  1.24x | fwds= 178 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=0.2449s |  1.46x | fwds= 113 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=0.2378s |  1.51x | fwds=  77 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=0.2380s |  1.50x | fwds=  77 | exact_diffs=0
+  [torch.vmap   G= 8]     time=0.6442s |  0.56x | fwds= 113 | exact_diffs=0
+
+=== [P3.1 Batched Multi-Mutant] lenet5-mnist (locked_FO) dev=cpu gpu_cache=False ===
+  Phase B surviving (m,c) pairs: 416 / 800 (52.0%)
+  [Seq-Mutant Baseline]   med=0.7822s | fwds= 872 | exact=REF
+  [CMSB+Grouped G= 2]     med=0.8827s |  0.89x | fwds= 451 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=0.7776s |  1.01x | fwds= 246 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=0.7440s |  1.05x | fwds= 145 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=0.6507s |  1.20x | fwds=  98 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=0.6327s |  1.24x | fwds=  75 | exact_diffs=0
+  [torch.vmap   G= 8]     time=1.1276s |  0.69x | fwds= 145 | exact_diffs=0
+
+=== [P3.1 Batched Multi-Mutant] lenet5-mnist (hard_std0.03) dev=cpu gpu_cache=False ===
+  Phase B surviving (m,c) pairs: 435 / 600 (72.5%)
+  [Seq-Mutant Baseline]   med=0.7097s | fwds= 925 | exact=REF
+  [CMSB+Grouped G= 2]     med=0.7697s |  0.92x | fwds= 474 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=0.6866s |  1.03x | fwds= 248 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=0.6024s |  1.18x | fwds= 136 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=0.5285s |  1.34x | fwds=  77 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=0.5286s |  1.34x | fwds=  49 | exact_diffs=0
+  [torch.vmap   G= 8]     time=1.1344s |  0.63x | fwds= 136 | exact_diffs=0
+
+=== [P3.1 Batched Multi-Mutant] lenet5-emnist (locked_FO) dev=cpu gpu_cache=False ===
+  Phase B surviving (m,c) pairs: 478 / 1560 (30.6%)
+  [Seq-Mutant Baseline]   med=0.6459s | fwds= 940 | exact=REF
+  [CMSB+Grouped G= 2]     med=0.8111s |  0.80x | fwds= 519 | exact_diffs=0
+  [CMSB+Grouped G= 4]     med=0.6501s |  0.99x | fwds= 294 | exact_diffs=0
+  [CMSB+Grouped G= 8]     med=0.5591s |  1.16x | fwds= 203 | exact_diffs=0
+  [CMSB+Grouped G=16]     med=0.5467s |  1.18x | fwds= 159 | exact_diffs=0
+  [CMSB+Grouped G=32]     med=0.5301s |  1.22x | fwds= 155 | exact_diffs=0
+  [torch.vmap   G= 8]     time=1.1322s |  0.57x | fwds= 203 | exact_diffs=0
+[SAVED] P3.1 (cpu)

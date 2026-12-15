@@ -1,0 +1,170 @@
+
+=== [P0.3 GPU Audit] mobilenetv2-cifar10 r1 s42 (base_reps=7) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  [Pre-Run Telemetry] {'gpu_id': '2', 'util_gpu_pct': 35, 'util_mem_pct': 8, 'mem_used_mib': 23993, 'mem_free_mib': 24550, 'temp_c': 45, 'clock_mhz': 1800}
+  [Rep 1/7 done] Van=6.147s | Mure-GPU+ES(1G)=0.607s | SIEVE-Hyb(1G)=0.678s
+  [Rep 2/7 done] Van=6.381s | Mure-GPU+ES(1G)=0.700s | SIEVE-Hyb(1G)=0.668s
+  [Rep 3/7 done] Van=6.038s | Mure-GPU+ES(1G)=0.450s | SIEVE-Hyb(1G)=0.595s
+  [Rep 4/7 done] Van=6.164s | Mure-GPU+ES(1G)=0.657s | SIEVE-Hyb(1G)=0.720s
+  [Rep 5/7 done] Van=6.330s | Mure-GPU+ES(1G)=0.779s | SIEVE-Hyb(1G)=0.684s
+  [Rep 6/7 done] Van=6.488s | Mure-GPU+ES(1G)=0.616s | SIEVE-Hyb(1G)=0.581s
+  [Rep 7/7 done] Van=6.911s | Mure-GPU+ES(1G)=0.636s | SIEVE-Hyb(1G)=0.690s
+  [Auto-Escalating] Methods with CV > 5%: ['Vanilla+Margin-ES-GPU', 'Mure-Opt-GPU-Res(2GB)', 'Mure-GPU+Margin-ES(512MB)', 'Mure-GPU+Margin-ES(1GB)', 'Mure-GPU+Margin-ES(2GB)', 'SIEVE-Hybrid-GPU(512MB)', 'SIEVE-Hybrid-GPU(1GB)', 'SIEVE-Hybrid-GPU(2GB)', 'SIEVE-Lite-CPU-Cache', 'SIEVE-Score-CPU-Cache'] -> running 4 extra randomized reps...
+
+  Method                       |  Med(s) |  IQR(s) |  CV(%) | Spd(med) |  PeakMB | Exact
+  ------------------------------------------------------------------------------------
+  Vanilla-GPU                  |  6.3304 |  0.2786 |   4.58 |    1.00x |   157.1 |  True
+  Vanilla+Margin-ES-GPU        |  0.8107 |  0.1232 |  17.24 |    7.81x |   157.1 |  True
+  Mure-Opt-GPU-Res(2GB)        |  4.7378 |  0.4587 |   7.25 |    1.34x |  3292.3 |  True
+  Mure-GPU+Margin-ES(512MB)    |  0.6516 |  0.1912 |  38.12 |    9.72x |   157.1 |  True
+  Mure-GPU+Margin-ES(1GB)      |  0.6406 |  0.0677 |  12.87 |    9.88x |   157.1 |  True
+  Mure-GPU+Margin-ES(2GB)      |  0.6139 |  0.2316 |  27.19 |   10.31x |   157.1 |  True
+  SIEVE-Hybrid-GPU(512MB)      |  0.6094 |  0.1238 |  17.42 |   10.39x |   157.1 |  True
+  SIEVE-Hybrid-GPU(1GB)        |  0.6724 |  0.0562 |  14.98 |    9.41x |   157.1 |  True
+  SIEVE-Hybrid-GPU(2GB)        |  0.6781 |  0.0935 |  17.46 |    9.34x |   157.1 |  True
+  SIEVE-Lite-CPU-Cache         |  0.7386 |  0.1574 |  24.57 |    8.57x |   157.1 |  True
+  SIEVE-Score-CPU-Cache        |  0.8973 |  0.3170 |  33.30 |    7.05x |   157.1 |  True
+  [Anomaly Check] Ratio SIEVE-Hybrid/Mure-GPU+ES: @1GB=1.0497x, @2GB=1.1046x
+
+=== [P0.3 GPU Audit] mobilenetv2-cifar10 FO s42 (base_reps=7) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  [Pre-Run Telemetry] {'gpu_id': '2', 'util_gpu_pct': 19, 'util_mem_pct': 13, 'mem_used_mib': 27179, 'mem_free_mib': 21364, 'temp_c': 52, 'clock_mhz': 1800}
+  [Rep 1/7 done] Van=6.159s | Mure-GPU+ES(1G)=0.787s | SIEVE-Hyb(1G)=1.375s
+  [Rep 2/7 done] Van=5.386s | Mure-GPU+ES(1G)=0.645s | SIEVE-Hyb(1G)=1.154s
+  [Rep 3/7 done] Van=5.226s | Mure-GPU+ES(1G)=0.612s | SIEVE-Hyb(1G)=1.278s
+  [Rep 4/7 done] Van=6.224s | Mure-GPU+ES(1G)=0.974s | SIEVE-Hyb(1G)=1.177s
+  [Rep 5/7 done] Van=6.815s | Mure-GPU+ES(1G)=0.671s | SIEVE-Hyb(1G)=1.528s
+  [Rep 6/7 done] Van=6.057s | Mure-GPU+ES(1G)=0.740s | SIEVE-Hyb(1G)=1.705s
+  [Rep 7/7 done] Van=6.717s | Mure-GPU+ES(1G)=0.894s | SIEVE-Hyb(1G)=1.711s
+  [Auto-Escalating] Methods with CV > 5%: ['Vanilla-GPU', 'Vanilla+Margin-ES-GPU', 'Mure-Opt-GPU-Res(2GB)', 'Mure-GPU+Margin-ES(512MB)', 'Mure-GPU+Margin-ES(1GB)', 'Mure-GPU+Margin-ES(2GB)', 'SIEVE-Hybrid-GPU(512MB)', 'SIEVE-Hybrid-GPU(1GB)', 'SIEVE-Hybrid-GPU(2GB)', 'SIEVE-Lite-CPU-Cache', 'SIEVE-Score-CPU-Cache'] -> running 4 extra randomized reps...
+
+  Method                       |  Med(s) |  IQR(s) |  CV(%) | Spd(med) |  PeakMB | Exact
+  ------------------------------------------------------------------------------------
+  Vanilla-GPU                  |  6.2042 |  0.7226 |  23.86 |    1.00x |   157.1 |  True
+  Vanilla+Margin-ES-GPU        |  1.4031 |  0.3712 |  21.37 |    4.42x |   157.1 |  True
+  Mure-Opt-GPU-Res(2GB)        |  2.7719 |  0.5342 |  13.05 |    2.24x |  3842.1 |  True
+  Mure-GPU+Margin-ES(512MB)    |  0.8627 |  0.3229 |  28.62 |    7.19x |   299.2 |  True
+  Mure-GPU+Margin-ES(1GB)      |  0.8026 |  0.2029 |  21.87 |    7.73x |   299.2 |  True
+  Mure-GPU+Margin-ES(2GB)      |  0.6938 |  0.2920 |  30.05 |    8.94x |   299.2 |  True
+  SIEVE-Hybrid-GPU(512MB)      |  1.2987 |  0.3270 |  23.33 |    4.78x |   299.2 |  True
+  SIEVE-Hybrid-GPU(1GB)        |  1.3750 |  0.4673 |  21.99 |    4.51x |   299.2 |  True
+  SIEVE-Hybrid-GPU(2GB)        |  1.3064 |  0.4882 |  25.10 |    4.75x |   299.2 |  True
+  SIEVE-Lite-CPU-Cache         |  1.9566 |  0.8043 |  34.98 |    3.17x |   157.1 |  True
+  SIEVE-Score-CPU-Cache        |  2.2490 |  1.2034 |  32.60 |    2.76x |   157.1 |  True
+  [Anomaly Check] Ratio SIEVE-Hybrid/Mure-GPU+ES: @1GB=1.7131x, @2GB=1.8829x
+
+=== [P0.3 GPU Audit] resnet10-cifar10 FO s42 (base_reps=7) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  [Pre-Run Telemetry] {'gpu_id': '2', 'util_gpu_pct': 17, 'util_mem_pct': 9, 'mem_used_mib': 29863, 'mem_free_mib': 18680, 'temp_c': 56, 'clock_mhz': 1800}
+  [Rep 1/7 done] Van=36.501s | Mure-GPU+ES(1G)=5.012s | SIEVE-Hyb(1G)=14.747s
+  [Rep 2/7 done] Van=26.894s | Mure-GPU+ES(1G)=5.392s | SIEVE-Hyb(1G)=7.646s
+  [Rep 3/7 done] Van=27.376s | Mure-GPU+ES(1G)=3.765s | SIEVE-Hyb(1G)=8.234s
+  [Rep 4/7 done] Van=20.215s | Mure-GPU+ES(1G)=3.025s | SIEVE-Hyb(1G)=13.103s
+  [Rep 5/7 done] Van=23.381s | Mure-GPU+ES(1G)=2.868s | SIEVE-Hyb(1G)=8.270s
+  [Rep 6/7 done] Van=19.563s | Mure-GPU+ES(1G)=2.018s | SIEVE-Hyb(1G)=7.072s
+  [Rep 7/7 done] Van=21.424s | Mure-GPU+ES(1G)=2.860s | SIEVE-Hyb(1G)=5.743s
+  [Auto-Escalating] Methods with CV > 5%: ['Vanilla-GPU', 'Vanilla+Margin-ES-GPU', 'Mure-Opt-GPU-Res(2GB)', 'Mure-GPU+Margin-ES(512MB)', 'Mure-GPU+Margin-ES(1GB)', 'Mure-GPU+Margin-ES(2GB)', 'SIEVE-Hybrid-GPU(512MB)', 'SIEVE-Hybrid-GPU(1GB)', 'SIEVE-Hybrid-GPU(2GB)', 'SIEVE-Lite-CPU-Cache', 'SIEVE-Score-CPU-Cache'] -> running 4 extra randomized reps...
+
+  Method                       |  Med(s) |  IQR(s) |  CV(%) | Spd(med) |  PeakMB | Exact
+  ------------------------------------------------------------------------------------
+  Vanilla-GPU                  | 21.4236 |  7.5332 |  28.26 |    1.00x |   954.7 |  True
+  Vanilla+Margin-ES-GPU        |  5.9202 |  2.2504 |  38.74 |    3.62x |   954.7 |  True
+  Mure-Opt-GPU-Res(2GB)        |  9.4610 |  3.0821 |  37.18 |    2.26x |  3338.2 |  True
+  Mure-GPU+Margin-ES(512MB)    |  3.2169 |  0.7428 |  41.17 |    6.66x |  1433.0 |  True
+  Mure-GPU+Margin-ES(1GB)      |  3.0247 |  1.1752 |  35.91 |    7.08x |  1710.7 |  True
+  Mure-GPU+Margin-ES(2GB)      |  2.7841 |  0.9960 |  32.41 |    7.69x |  1710.7 |  True
+  SIEVE-Hybrid-GPU(512MB)      |  8.8898 |  4.1023 |  29.36 |    2.41x |  1710.7 |  True
+  SIEVE-Hybrid-GPU(1GB)        |  8.2696 |  1.3532 |  35.76 |    2.59x |  1710.7 |  True
+  SIEVE-Hybrid-GPU(2GB)        |  8.7296 |  1.7510 |  17.45 |    2.45x |  1710.7 |  True
+  SIEVE-Lite-CPU-Cache         | 11.7237 |  4.3370 |  29.33 |    1.83x |   955.7 |  True
+  SIEVE-Score-CPU-Cache        | 20.7816 |  7.8684 |  31.36 |    1.03x |  1017.7 |  True
+  [Anomaly Check] Ratio SIEVE-Hybrid/Mure-GPU+ES: @1GB=2.7340x, @2GB=3.1355x
+
+=== [P0.3 GPU Audit] resnet10-cifar10 r1 s42 (base_reps=7) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  [Pre-Run Telemetry] {'gpu_id': '2', 'util_gpu_pct': 99, 'util_mem_pct': 83, 'mem_used_mib': 24785, 'mem_free_mib': 23758, 'temp_c': 54, 'clock_mhz': 1725}
+  [Rep 1/7 done] Van=18.852s | Mure-GPU+ES(1G)=1.268s | SIEVE-Hyb(1G)=1.744s
+  [Rep 2/7 done] Van=18.371s | Mure-GPU+ES(1G)=1.165s | SIEVE-Hyb(1G)=3.165s
+  [Rep 3/7 done] Van=18.376s | Mure-GPU+ES(1G)=1.631s | SIEVE-Hyb(1G)=2.908s
+  [Rep 4/7 done] Van=30.443s | Mure-GPU+ES(1G)=2.910s | SIEVE-Hyb(1G)=4.523s
+  [Rep 5/7 done] Van=36.174s | Mure-GPU+ES(1G)=3.050s | SIEVE-Hyb(1G)=3.150s
+  [Rep 6/7 done] Van=21.022s | Mure-GPU+ES(1G)=1.796s | SIEVE-Hyb(1G)=3.404s
+  [Rep 7/7 done] Van=21.304s | Mure-GPU+ES(1G)=2.238s | SIEVE-Hyb(1G)=4.964s
+  [Auto-Escalating] Methods with CV > 5%: ['Vanilla-GPU', 'Vanilla+Margin-ES-GPU', 'Mure-Opt-GPU-Res(2GB)', 'Mure-GPU+Margin-ES(512MB)', 'Mure-GPU+Margin-ES(1GB)', 'Mure-GPU+Margin-ES(2GB)', 'SIEVE-Hybrid-GPU(512MB)', 'SIEVE-Hybrid-GPU(1GB)', 'SIEVE-Hybrid-GPU(2GB)', 'SIEVE-Lite-CPU-Cache', 'SIEVE-Score-CPU-Cache'] -> running 4 extra randomized reps...
+
+  Method                       |  Med(s) |  IQR(s) |  CV(%) | Spd(med) |  PeakMB | Exact
+  ------------------------------------------------------------------------------------
+  Vanilla-GPU                  | 22.0181 |  9.0453 |  26.35 |    1.00x |   955.0 |  True
+  Vanilla+Margin-ES-GPU        |  1.7700 |  2.1993 |  57.15 |   12.44x |   954.9 |  True
+  Mure-Opt-GPU-Res(2GB)        | 21.6089 |  7.8094 |  30.31 |    1.02x |  3872.7 |  True
+  Mure-GPU+Margin-ES(512MB)    |  1.9120 |  1.4605 |  38.41 |   11.52x |  1201.9 |  True
+  Mure-GPU+Margin-ES(1GB)      |  1.7955 |  0.8915 |  33.10 |   12.26x |  1224.4 |  True
+  Mure-GPU+Margin-ES(2GB)      |  1.7754 |  0.9559 |  46.73 |   12.40x |  1224.4 |  True
+  SIEVE-Hybrid-GPU(512MB)      |  3.8018 |  0.8288 |  18.55 |    5.79x |   954.7 |  True
+  SIEVE-Hybrid-GPU(1GB)        |  3.3634 |  0.3921 |  26.49 |    6.55x |   954.7 |  True
+  SIEVE-Hybrid-GPU(2GB)        |  3.2746 |  0.6113 |  23.26 |    6.72x |   954.7 |  True
+  SIEVE-Lite-CPU-Cache         |  5.5148 |  1.7136 |  37.68 |    3.99x |   954.7 |  True
+  SIEVE-Score-CPU-Cache        | 12.7086 |  2.3614 |  18.11 |    1.73x |  1021.9 |  True
+  [Anomaly Check] Ratio SIEVE-Hybrid/Mure-GPU+ES: @1GB=1.8732x, @2GB=1.8444x
+
+=== [P0.3 GPU Audit] vit-cifar10 FO s42 (base_reps=7) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  [Pre-Run Telemetry] {'gpu_id': '2', 'util_gpu_pct': 0, 'util_mem_pct': 0, 'mem_used_mib': 28447, 'mem_free_mib': 20096, 'temp_c': 56, 'clock_mhz': 1800}
+  [Rep 1/7 done] Van=17.964s | Mure-GPU+ES(1G)=1.560s | SIEVE-Hyb(1G)=3.121s
+  [Rep 2/7 done] Van=19.810s | Mure-GPU+ES(1G)=2.403s | SIEVE-Hyb(1G)=4.631s
+  [Rep 3/7 done] Van=19.244s | Mure-GPU+ES(1G)=1.846s | SIEVE-Hyb(1G)=3.006s
+  [Rep 4/7 done] Van=14.371s | Mure-GPU+ES(1G)=1.196s | SIEVE-Hyb(1G)=2.349s
+  [Rep 5/7 done] Van=10.418s | Mure-GPU+ES(1G)=1.298s | SIEVE-Hyb(1G)=2.229s
+  [Rep 6/7 done] Van=10.994s | Mure-GPU+ES(1G)=1.115s | SIEVE-Hyb(1G)=1.797s
+  [Rep 7/7 done] Van=11.558s | Mure-GPU+ES(1G)=1.184s | SIEVE-Hyb(1G)=2.083s
+  [Auto-Escalating] Methods with CV > 5%: ['Vanilla-GPU', 'Vanilla+Margin-ES-GPU', 'Mure-Opt-GPU-Res(2GB)', 'Mure-GPU+Margin-ES(512MB)', 'Mure-GPU+Margin-ES(1GB)', 'Mure-GPU+Margin-ES(2GB)', 'SIEVE-Hybrid-GPU(512MB)', 'SIEVE-Hybrid-GPU(1GB)', 'SIEVE-Hybrid-GPU(2GB)', 'SIEVE-Lite-CPU-Cache', 'SIEVE-Score-CPU-Cache'] -> running 4 extra randomized reps...
+
+  Method                       |  Med(s) |  IQR(s) |  CV(%) | Spd(med) |  PeakMB | Exact
+  ------------------------------------------------------------------------------------
+  Vanilla-GPU                  | 11.5575 |  5.0483 |  26.56 |    1.00x |   172.5 |  True
+  Vanilla+Margin-ES-GPU        |  2.2714 |  0.8237 |  33.88 |    5.09x |   172.5 |  True
+  Mure-Opt-GPU-Res(2GB)        |  5.6791 |  2.2526 |  32.31 |    2.04x |  3352.8 |  True
+  Mure-GPU+Margin-ES(512MB)    |  1.3536 |  0.6043 |  48.61 |    8.54x |   256.5 |  True
+  Mure-GPU+Margin-ES(1GB)      |  1.2125 |  0.2520 |  29.80 |    9.53x |   256.5 |  True
+  Mure-GPU+Margin-ES(2GB)      |  1.2795 |  0.8090 |  44.28 |    9.03x |   256.5 |  True
+  SIEVE-Hybrid-GPU(512MB)      |  2.1978 |  0.6676 |  35.35 |    5.26x |   255.9 |  True
+  SIEVE-Hybrid-GPU(1GB)        |  2.2290 |  0.7467 |  33.90 |    5.19x |   255.9 |  True
+  SIEVE-Hybrid-GPU(2GB)        |  2.1701 |  1.0243 |  35.21 |    5.33x |   255.9 |  True
+  SIEVE-Lite-CPU-Cache         |  2.3738 |  0.9292 |  38.72 |    4.87x |   173.2 |  True
+  SIEVE-Score-CPU-Cache        |  2.5229 |  1.3464 |  41.09 |    4.58x |   173.2 |  True
+  [Anomaly Check] Ratio SIEVE-Hybrid/Mure-GPU+ES: @1GB=1.8383x, @2GB=1.6960x
+
+=== [P0.3 GPU Audit] vit-cifar10 r1 s42 (base_reps=7) ===
+Files already downloaded and verified
+Files already downloaded and verified
+  [Pre-Run Telemetry] {'gpu_id': '2', 'util_gpu_pct': 58, 'util_mem_pct': 38, 'mem_used_mib': 27715, 'mem_free_mib': 20828, 'temp_c': 51, 'clock_mhz': 1800}
+  [Rep 1/7 done] Van=11.958s | Mure-GPU+ES(1G)=0.971s | SIEVE-Hyb(1G)=0.847s
+  [Rep 2/7 done] Van=12.791s | Mure-GPU+ES(1G)=0.952s | SIEVE-Hyb(1G)=0.903s
+  [Rep 3/7 done] Van=11.650s | Mure-GPU+ES(1G)=0.870s | SIEVE-Hyb(1G)=0.868s
+  [Rep 4/7 done] Van=10.036s | Mure-GPU+ES(1G)=0.862s | SIEVE-Hyb(1G)=0.918s
+  [Rep 5/7 done] Van=14.438s | Mure-GPU+ES(1G)=0.949s | SIEVE-Hyb(1G)=0.841s
+  [Rep 6/7 done] Van=10.784s | Mure-GPU+ES(1G)=0.690s | SIEVE-Hyb(1G)=0.850s
+  [Rep 7/7 done] Van=11.803s | Mure-GPU+ES(1G)=0.993s | SIEVE-Hyb(1G)=0.986s
+  [Auto-Escalating] Methods with CV > 5%: ['Vanilla-GPU', 'Vanilla+Margin-ES-GPU', 'Mure-GPU+Margin-ES(512MB)', 'Mure-GPU+Margin-ES(1GB)', 'Mure-GPU+Margin-ES(2GB)', 'SIEVE-Hybrid-GPU(512MB)', 'SIEVE-Hybrid-GPU(1GB)', 'SIEVE-Hybrid-GPU(2GB)', 'SIEVE-Lite-CPU-Cache', 'SIEVE-Score-CPU-Cache'] -> running 4 extra randomized reps...
+
+  Method                       |  Med(s) |  IQR(s) |  CV(%) | Spd(med) |  PeakMB | Exact
+  ------------------------------------------------------------------------------------
+  Vanilla-GPU                  | 11.6496 |  1.3248 |  10.36 |    1.00x |   172.5 |  True
+  Vanilla+Margin-ES-GPU        |  0.8909 |  0.0763 |  13.22 |   13.08x |   172.5 |  True
+  Mure-Opt-GPU-Res(2GB)        |  8.0460 |  0.1667 |   3.97 |    1.45x |  1920.3 |  True
+  Mure-GPU+Margin-ES(512MB)    |  0.8277 |  0.1226 |  18.52 |   14.07x |   172.5 |  True
+  Mure-GPU+Margin-ES(1GB)      |  0.8703 |  0.2454 |  16.97 |   13.39x |   172.5 |  True
+  Mure-GPU+Margin-ES(2GB)      |  0.7639 |  0.1723 |  28.09 |   15.25x |   172.5 |  True
+  SIEVE-Hybrid-GPU(512MB)      |  0.7812 |  0.1577 |  14.97 |   14.91x |   172.5 |  True
+  SIEVE-Hybrid-GPU(1GB)        |  0.8500 |  0.0678 |  14.61 |   13.70x |   172.5 |  True
+  SIEVE-Hybrid-GPU(2GB)        |  0.7689 |  0.1880 |  24.96 |   15.15x |   172.5 |  True
+  SIEVE-Lite-CPU-Cache         |  0.9268 |  0.1815 |  25.50 |   12.57x |   172.5 |  True
+  SIEVE-Score-CPU-Cache        |  0.9290 |  0.2467 |  18.37 |   12.54x |   172.5 |  True
+  [Anomaly Check] Ratio SIEVE-Hybrid/Mure-GPU+ES: @1GB=0.9767x, @2GB=1.0065x
+
+[SAVED] /mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p0_reliability/p0_3_gpu_timing_audit.json

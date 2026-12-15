@@ -1,0 +1,30 @@
+Files already downloaded and verified
+Files already downloaded and verified
+  [P2 GPU] resnet10-cifar10     FO | MS=0.803 | Tot=16.070s | Orig= 4.7% Cache=54.6% PhA= 9.7% PhB-Kill= 0.3% PhB-Surv=30.8% | LB(Ord)=1.10x LB(Cert)=1.44x | G_avg=2.1
+Files already downloaded and verified
+Files already downloaded and verified
+  [P2 GPU] resnet10-cifar10     r1 | MS=0.990 | Tot=6.805s | Orig= 9.4% Cache=67.1% PhA= 9.4% PhB-Kill= 1.0% PhB-Surv=13.1% | LB(Ord)=1.09x LB(Cert)=1.15x | G_avg=1.0
+Files already downloaded and verified
+Files already downloaded and verified
+  [P2 GPU] resnet10-cifar10     r3 | MS=1.000 | Tot=4.082s | Orig=19.5% Cache=63.4% PhA= 9.2% PhB-Kill= 7.8% PhB-Surv= 0.0% | LB(Ord)=1.18x LB(Cert)=1.00x | G_avg=1.7
+Files already downloaded and verified
+Files already downloaded and verified
+  [P2 GPU] mobilenetv2-cifar10  FO | MS=0.907 | Tot=3.251s | Orig=12.0% Cache=38.5% PhA=29.8% PhB-Kill= 0.4% PhB-Surv=19.4% | LB(Ord)=1.35x LB(Cert)=1.24x | G_avg=2.8
+Files already downloaded and verified
+Files already downloaded and verified
+  [P2 GPU] mobilenetv2-cifar10  r1 | MS=1.000 | Tot=1.105s | Orig=21.7% Cache= 3.1% PhA=75.2% PhB-Kill= 0.0% PhB-Surv= 0.0% | LB(Ord)=2.17x LB(Cert)=1.00x | G_avg=0.0
+Files already downloaded and verified
+Files already downloaded and verified
+  [P2 GPU] vit-cifar10          FO | MS=0.865 | Tot=3.016s | Orig=17.5% Cache=28.5% PhA=16.8% PhB-Kill= 0.0% PhB-Surv=37.3% | LB(Ord)=1.18x LB(Cert)=1.59x | G_avg=2.2
+Files already downloaded and verified
+Files already downloaded and verified
+  [P2 GPU] vit-cifar10          r1 | MS=0.998 | Tot=1.309s | Orig=40.0% Cache= 4.2% PhA=54.2% PhB-Kill= 0.0% PhB-Surv= 1.6% | LB(Ord)=1.67x LB(Cert)=1.02x | G_avg=1.0
+Files already downloaded and verified
+Files already downloaded and verified
+  [P2 GPU HARD] resnet10-cifar10 tiny_std0.01_allsurv   | MS=0.650 | Tot=20.177s | PhB-Surv=45.9% | LB(Ord)=1.12x LB(Cert)=1.85x | G_avg=2.3
+  [P2 GPU HARD] resnet10-cifar10 low_std0.05_hard       | MS=0.727 | Tot=23.870s | PhB-Surv=38.9% | LB(Ord)=1.09x LB(Cert)=1.64x | G_avg=2.1
+Files already downloaded and verified
+Files already downloaded and verified
+  [P2 GPU HARD] vit-cifar10      tiny_std0.01_allsurv   | MS=0.720 | Tot=7.212s | PhB-Surv=34.8% | LB(Ord)=1.32x LB(Cert)=1.53x | G_avg=2.4
+  [P2 GPU HARD] vit-cifar10      low_std0.05_hard       | MS=0.867 | Tot=1.537s | PhB-Surv=38.4% | LB(Ord)=1.20x LB(Cert)=1.62x | G_avg=1.9
+[SAVED] /mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p2_phaseb_bottleneck/p2_phaseb_gpu.json

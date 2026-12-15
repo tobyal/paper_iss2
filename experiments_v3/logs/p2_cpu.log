@@ -1,0 +1,16 @@
+  [P2 CPU] fcnn-fmnist    FO | MS=0.715 | Tot=1.261s | Orig= 3.0% Cache= 2.7% PhA=21.1% PhB-Kill= 1.7% PhB-Surv=71.5% | LB(Ord)=1.27x LB(Cert)=3.51x | G_avg=6.4
+  [P2 CPU] fcnn-fmnist    r1 | MS=0.715 | Tot=1.275s | Orig= 3.7% Cache= 2.6% PhA=25.1% PhB-Kill= 1.2% PhB-Surv=67.4% | LB(Ord)=1.33x LB(Cert)=3.07x | G_avg=6.4
+  [P2 CPU] fcnn-fmnist    r3 | MS=0.927 | Tot=0.804s | Orig= 5.2% Cache= 1.3% PhA=45.1% PhB-Kill= 5.2% PhB-Surv=43.2% | LB(Ord)=1.76x LB(Cert)=1.76x | G_avg=3.9
+  [P2 CPU] lenet5-mnist   FO | MS=0.486 | Tot=2.980s | Orig=21.8% Cache= 3.7% PhA= 6.4% PhB-Kill= 1.1% PhB-Surv=67.1% | LB(Ord)=1.08x LB(Cert)=3.04x | G_avg=12.2
+  [P2 CPU] lenet5-mnist   r1 | MS=0.641 | Tot=2.960s | Orig=20.9% Cache= 8.6% PhA= 7.8% PhB-Kill= 2.1% PhB-Surv=60.6% | LB(Ord)=1.11x LB(Cert)=2.54x | G_avg=9.8
+  [P2 CPU] lenet5-emnist  FO | MS=0.704 | Tot=2.744s | Orig=44.2% Cache= 9.7% PhA= 6.9% PhB-Kill= 1.9% PhB-Surv=37.3% | LB(Ord)=1.09x LB(Cert)=1.59x | G_avg=6.1
+  [P2 CPU] lenet5-emnist  r1 | MS=0.865 | Tot=2.423s | Orig=49.4% Cache=10.8% PhA= 7.6% PhB-Kill= 2.8% PhB-Surv=29.4% | LB(Ord)=1.11x LB(Cert)=1.42x | G_avg=5.5
+  [P2 CPU] rnn-imdb       FO | MS=1.000 | Tot=7.483s | Orig=87.7% Cache= 5.9% PhA= 4.2% PhB-Kill= 2.2% PhB-Surv= 0.0% | LB(Ord)=1.06x LB(Cert)=1.00x | G_avg=1.0
+  [P2 CPU] rnn-imdb       r1 | MS=1.000 | Tot=6.090s | Orig=87.1% Cache= 5.8% PhA= 4.8% PhB-Kill= 2.4% PhB-Surv= 0.0% | LB(Ord)=1.06x LB(Cert)=1.00x | G_avg=1.0
+  [P2 HARD] fcnn-fmnist  tiny_std0.005_allsurv  | MS=0.525 | Tot=0.341s | PhB-Surv=78.1% | LB(Ord)=1.15x LB(Cert)=4.57x | G_avg=5.0
+  [P2 HARD] fcnn-fmnist  low_std0.03_hard       | MS=0.588 | Tot=0.322s | PhB-Surv=76.2% | LB(Ord)=1.15x LB(Cert)=4.20x | G_avg=4.4
+  [P2 HARD] fcnn-fmnist  med_std0.12_mixed      | MS=0.655 | Tot=0.386s | PhB-Surv=63.8% | LB(Ord)=1.25x LB(Cert)=2.76x | G_avg=3.8
+  [P2 HARD] lenet5-mnist tiny_std0.005_allsurv  | MS=0.237 | Tot=1.633s | PhB-Surv=64.4% | LB(Ord)=1.04x LB(Cert)=2.81x | G_avg=15.2
+  [P2 HARD] lenet5-mnist low_std0.03_hard       | MS=0.258 | Tot=1.241s | PhB-Surv=54.2% | LB(Ord)=1.05x LB(Cert)=2.18x | G_avg=14.8
+  [P2 HARD] lenet5-mnist med_std0.12_mixed      | MS=0.300 | Tot=1.257s | PhB-Surv=65.5% | LB(Ord)=1.04x LB(Cert)=2.90x | G_avg=14.0
+[SAVED] /mnt/sda/ubuntu/lkx/papers/paper_dmt/experiments_v3/p2_phaseb_bottleneck/p2_phaseb_cpu.json
